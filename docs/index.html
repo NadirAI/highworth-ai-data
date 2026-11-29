@@ -1,0 +1,788 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Highworth AI — Open Dataset: Worth-It Scores for AI Models</title>
+<meta name="description" content="Open dataset of worth-it scores for mainstream AI models, built from real community reviews on highworth.ai. 83 models, 2,147 reviews, updated weekly.">
+<meta property="og:title" content="Highworth AI — Open Model Dataset">
+<meta property="og:description" content="Worth-it scores for mainstream AI models, built from real community reviews. 83 models, 2,147 reviews.">
+<meta property="og:image" content="https://images.highworth.ai/directory/highworth-homepage.png">
+<meta property="og:url" content="https://nadirai.github.io/highworth-ai-data/">
+<link rel="canonical" href="https://nadirai.github.io/highworth-ai-data/">
+<style>
+:root{--bg:#fafafa;--card:#fff;--ink:#18181b;--mut:#71717a;--line:#e4e4e7;--green:#059669;--amber:#d97706;--red:#dc2626;--violet:#7c3aed}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--bg)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{background:linear-gradient(135deg,#faf5ff 0%,#fff 60%);border-bottom:1px solid var(--line);padding:56px 0 40px}
+.badge{display:inline-block;background:#f3e8ff;color:var(--violet);font-size:12px;font-weight:700;letter-spacing:.04em;padding:5px 11px;border-radius:999px;margin-bottom:16px}
+h1{font-size:40px;line-height:1.15;margin:0 0 14px;letter-spacing:-.02em}
+h1 span{color:var(--violet)}
+.sub{font-size:18px;color:var(--mut);max-width:720px;margin:0 0 22px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:10px 18px;border-radius:10px;font-weight:600;font-size:14px;text-decoration:none;color:#fff;background:var(--ink)}
+.btn.alt{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:36px 0 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.stat b{display:block;font-size:28px;letter-spacing:-.02em}
+.stat span{font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.06em}
+section{padding:44px 0}
+h2{font-size:24px;margin:0 0 6px;letter-spacing:-.01em}
+.lede{color:var(--mut);margin:0 0 22px;max-width:760px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.cnum{font-size:24px;font-weight:800}
+.cname{font-weight:600;margin-top:2px}
+.cavg{font-size:12px;color:var(--mut);margin-top:4px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:14px}
+th{text-align:left;padding:12px 14px;background:#f4f4f5;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--mut);font-weight:600;white-space:nowrap}
+td{padding:11px 14px;border-top:1px solid var(--line);vertical-align:middle}
+tr:hover td{background:#fafafa}
+.rank{color:var(--mut);font-variant-numeric:tabular-nums;width:44px}
+.name a{color:var(--ink);font-weight:600;text-decoration:none}
+.name a:hover{color:var(--violet)}
+.cat{display:inline-block;margin-left:8px;font-size:11px;color:var(--mut);background:#f4f4f5;padding:2px 7px;border-radius:999px}
+.pct{font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pct.hi{color:var(--green)} .pct.mid{color:var(--amber)} .pct.lo{color:var(--red)}
+.num{color:var(--mut);font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+.rev{color:var(--mut);font-variant-numeric:tabular-nums;white-space:nowrap}
+.price{color:var(--mut);font-size:12px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.panel h3{margin:0 0 10px;font-size:16px}
+.panel p,.panel li{color:#3f3f46;font-size:14px}
+.panel ul{margin:0;padding-left:18px}
+code{background:#f4f4f5;padding:2px 6px;border-radius:5px;font-size:13px}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mut);font-size:13px}
+footer a{color:var(--violet);text-decoration:none}
+@media(max-width:820px){.stats{grid-template-columns:1fr 1fr}.two{grid-template-columns:1fr}h1{font-size:30px}.hide{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="badge">OPEN DATASET · CC BY 4.0</div>
+<h1>Worth-it scores for <span>mainstream AI models</span></h1>
+<p class="sub">A public snapshot of the model dataset behind <strong>highworth.ai</strong> — community reviews turned into one transparent worth-it percentage. Benchmarks tell you who scores highest; this tells you what users who <em>paid</em> actually thought.</p>
+<div class="btns">
+<a class="btn" href="https://highworth.ai">Explore highworth.ai →</a>
+<a class="btn alt" href="https://github.com/NadirAI/highworth-ai-data">Get the raw data (JSON / CSV)</a>
+</div>
+<div class="stats">
+<div class="stat"><b>83</b><span>Models</span></div>
+<div class="stat"><b>2,147</b><span>Reviews</span></div>
+<div class="stat"><b>7</b><span>Categories</span></div>
+<div class="stat"><b>14,362</b><span>Community votes</span></div>
+</div>
+</div></header>
+
+<section><div class="wrap">
+<h2>Ranked by worth-it score</h2>
+<p class="lede">Every model with enough data, highest worth-it percentage first. Ties broken by vote count. Click a model to open its full page on highworth.ai — score, price, and every quote behind it.</p>
+<table>
+<thead><tr><th>#</th><th>Model</th><th>Worth-it</th><th style="text-align:right">👍</th><th style="text-align:right">👎</th><th>Reviews</th><th class="hide">Price</th></tr></thead>
+<tbody>
+<tr>
+<td class="rank">1</td>
+<td class="name"><a href="https://highworth.ai/models/deepseek-harness" target="_blank" rel="noopener">DeepSeek Harness</a><span class="cat">Agent</span></td>
+<td class="pct hi">76%</td>
+<td class="num">308</td>
+<td class="num">98</td>
+<td class="rev">38</td>
+<td class="price">Free (open-source)</td>
+</tr><tr>
+<td class="rank">2</td>
+<td class="name"><a href="https://highworth.ai/models/minimax-speech-2-8" target="_blank" rel="noopener">MiniMax Speech 2.8</a><span class="cat">Audio</span></td>
+<td class="pct hi">73%</td>
+<td class="num">378</td>
+<td class="num">140</td>
+<td class="rev">28</td>
+<td class="price">¥3.5/10K chars</td>
+</tr><tr>
+<td class="rank">3</td>
+<td class="name"><a href="https://highworth.ai/models/claude-opus-5-5" target="_blank" rel="noopener">Claude Opus 5.5</a><span class="cat">Chat</span></td>
+<td class="pct hi">70%</td>
+<td class="num">402</td>
+<td class="num">176</td>
+<td class="rev">42</td>
+<td class="price">$4/$20 per 1M tokens</td>
+</tr><tr>
+<td class="rank">4</td>
+<td class="name"><a href="https://highworth.ai/models/qwen-3-8-flash" target="_blank" rel="noopener">Qwen 3.8 Flash</a><span class="cat">Chat</span></td>
+<td class="pct hi">70%</td>
+<td class="num">229</td>
+<td class="num">97</td>
+<td class="rev">27</td>
+<td class="price">$0.11 / $0.38 per 1M tokens</td>
+</tr><tr>
+<td class="rank">5</td>
+<td class="name"><a href="https://highworth.ai/models/grok-bot" target="_blank" rel="noopener">Grok Bot</a><span class="cat">Agent</span></td>
+<td class="pct hi">68%</td>
+<td class="num">115</td>
+<td class="num">55</td>
+<td class="rev">20</td>
+<td class="price">Included with SuperGrok ($30/mo)</td>
+</tr><tr>
+<td class="rank">6</td>
+<td class="name"><a href="https://highworth.ai/models/hunyuan-hy4-flash" target="_blank" rel="noopener">Hunyuan Hy4 Flash</a><span class="cat">Chat</span></td>
+<td class="pct hi">68%</td>
+<td class="num">70</td>
+<td class="num">33</td>
+<td class="rev">11</td>
+<td class="price">¥0.5/¥2 per 1M tokens</td>
+</tr><tr>
+<td class="rank">7</td>
+<td class="name"><a href="https://highworth.ai/models/gpt-6-2-sol" target="_blank" rel="noopener">GPT-6.2 Sol</a><span class="cat">Chat</span></td>
+<td class="pct hi">66%</td>
+<td class="num">322</td>
+<td class="num">168</td>
+<td class="rev">30</td>
+<td class="price">$2/$10 per 1M (cached $0.10)</td>
+</tr><tr>
+<td class="rank">8</td>
+<td class="name"><a href="https://highworth.ai/models/seedream-4-0" target="_blank" rel="noopener">Seedream 4.0</a><span class="cat">Image</span></td>
+<td class="pct hi">66%</td>
+<td class="num">164</td>
+<td class="num">85</td>
+<td class="rev">18</td>
+<td class="price">$0.03/image</td>
+</tr><tr>
+<td class="rank">9</td>
+<td class="name"><a href="https://highworth.ai/models/cohere-rerank-5" target="_blank" rel="noopener">Cohere Rerank 5</a><span class="cat">Retrieval</span></td>
+<td class="pct hi">66%</td>
+<td class="num">118</td>
+<td class="num">60</td>
+<td class="rev">20</td>
+<td class="price">$2/1K searches</td>
+</tr><tr>
+<td class="rank">10</td>
+<td class="name"><a href="https://highworth.ai/models/gemini-4-neon" target="_blank" rel="noopener">Gemini 4 Neon</a><span class="cat">Chat</span></td>
+<td class="pct hi">65%</td>
+<td class="num">448</td>
+<td class="num">238</td>
+<td class="rev">36</td>
+<td class="price">$3/$15 per 1M (cached $0.15)</td>
+</tr><tr>
+<td class="rank">11</td>
+<td class="name"><a href="https://highworth.ai/models/nano-banana-2-1" target="_blank" rel="noopener">Nano Banana 2.1</a><span class="cat">Image</span></td>
+<td class="pct hi">65%</td>
+<td class="num">238</td>
+<td class="num">130</td>
+<td class="rev">26</td>
+<td class="price">$0.134/image (1K/2K) · $0.24/image (4K)</td>
+</tr><tr>
+<td class="rank">12</td>
+<td class="name"><a href="https://highworth.ai/models/deepseek-super-agent" target="_blank" rel="noopener">DeepSeek Super Agent</a><span class="cat">Agent</span></td>
+<td class="pct hi">64%</td>
+<td class="num">195</td>
+<td class="num">112</td>
+<td class="rev">27</td>
+<td class="price">Free (MIT)</td>
+</tr><tr>
+<td class="rank">13</td>
+<td class="name"><a href="https://highworth.ai/models/qwen-3-8-max" target="_blank" rel="noopener">Qwen 3.8 Max</a><span class="cat">Chat</span></td>
+<td class="pct hi">63%</td>
+<td class="num">189</td>
+<td class="num">111</td>
+<td class="rev">25</td>
+<td class="price">$2/$6 per 1M tokens</td>
+</tr><tr>
+<td class="rank">14</td>
+<td class="name"><a href="https://highworth.ai/models/glm-5-3" target="_blank" rel="noopener">GLM-5.3</a><span class="cat">Chat</span></td>
+<td class="pct hi">62%</td>
+<td class="num">270</td>
+<td class="num">165</td>
+<td class="rev">25</td>
+<td class="price">$1.4/$4.4 per 1M</td>
+</tr><tr>
+<td class="rank">15</td>
+<td class="name"><a href="https://highworth.ai/models/gpt-6-1-terra" target="_blank" rel="noopener">GPT-6.1 Terra</a><span class="cat">Chat</span></td>
+<td class="pct hi">61%</td>
+<td class="num">285</td>
+<td class="num">182</td>
+<td class="rev">35</td>
+<td class="price">$1/$5 per 1M tokens</td>
+</tr><tr>
+<td class="rank">16</td>
+<td class="name"><a href="https://highworth.ai/models/claude-code" target="_blank" rel="noopener">Claude Code</a><span class="cat">Agent</span></td>
+<td class="pct hi">61%</td>
+<td class="num">166</td>
+<td class="num">108</td>
+<td class="rev">35</td>
+<td class="price">Included in Pro/Max/Ultra</td>
+</tr><tr>
+<td class="rank">17</td>
+<td class="name"><a href="https://highworth.ai/models/magi-2" target="_blank" rel="noopener">MAGI-2</a><span class="cat">Video</span></td>
+<td class="pct mid">59%</td>
+<td class="num">202</td>
+<td class="num">140</td>
+<td class="rev">38</td>
+<td class="price">1080p ¥0.5/s</td>
+</tr><tr>
+<td class="rank">18</td>
+<td class="name"><a href="https://highworth.ai/models/heygen-avatar-6" target="_blank" rel="noopener">HeyGen Avatar 6</a><span class="cat">Video</span></td>
+<td class="pct mid">59%</td>
+<td class="num">118</td>
+<td class="num">82</td>
+<td class="rev">22</td>
+<td class="price">$0.10/s (API)</td>
+</tr><tr>
+<td class="rank">19</td>
+<td class="name"><a href="https://highworth.ai/models/muse-wonder-full" target="_blank" rel="noopener">Muse Wonder Full</a><span class="cat">Chat</span></td>
+<td class="pct mid">58%</td>
+<td class="num">188</td>
+<td class="num">135</td>
+<td class="rev">18</td>
+<td class="price">$50/mo</td>
+</tr><tr>
+<td class="rank">20</td>
+<td class="name"><a href="https://highworth.ai/models/claude-sonnet-5-5" target="_blank" rel="noopener">Claude Sonnet 5.5</a><span class="cat">Chat</span></td>
+<td class="pct mid">58%</td>
+<td class="num">182</td>
+<td class="num">133</td>
+<td class="rev">29</td>
+<td class="price">$2/$10 per 1M tokens</td>
+</tr><tr>
+<td class="rank">21</td>
+<td class="name"><a href="https://highworth.ai/models/hailuo-2-3" target="_blank" rel="noopener">Hailuo 2.3</a><span class="cat">Video</span></td>
+<td class="pct mid">58%</td>
+<td class="num">80</td>
+<td class="num">58</td>
+<td class="rev">12</td>
+<td class="price">unknown</td>
+</tr><tr>
+<td class="rank">22</td>
+<td class="name"><a href="https://highworth.ai/models/seedream-5-5" target="_blank" rel="noopener">Seedream 5.5</a><span class="cat">Image</span></td>
+<td class="pct mid">58%</td>
+<td class="num">77</td>
+<td class="num">55</td>
+<td class="rev">12</td>
+<td class="price">$0.03/image</td>
+</tr><tr>
+<td class="rank">23</td>
+<td class="name"><a href="https://highworth.ai/models/gemini-4-hydrogen" target="_blank" rel="noopener">Gemini 4 Hydrogen</a><span class="cat">Chat</span></td>
+<td class="pct mid">57%</td>
+<td class="num">402</td>
+<td class="num">306</td>
+<td class="rev">43</td>
+<td class="price">$1.50/$7.50 per 1M (flat to 1M)</td>
+</tr><tr>
+<td class="rank">24</td>
+<td class="name"><a href="https://highworth.ai/models/eleven-v4" target="_blank" rel="noopener">Eleven v4</a><span class="cat">Audio</span></td>
+<td class="pct mid">55%</td>
+<td class="num">293</td>
+<td class="num">238</td>
+<td class="rev">31</td>
+<td class="price">$0.08/1K chars (v4) · $0.04/1K (v4 Turbo)</td>
+</tr><tr>
+<td class="rank">25</td>
+<td class="name"><a href="https://highworth.ai/models/manus-ai" target="_blank" rel="noopener">Manus AI</a><span class="cat">Agent</span></td>
+<td class="pct mid">55%</td>
+<td class="num">186</td>
+<td class="num">153</td>
+<td class="rev">27</td>
+<td class="price">From $20/mo (credit)</td>
+</tr><tr>
+<td class="rank">26</td>
+<td class="name"><a href="https://highworth.ai/models/deepseek-v4-pro" target="_blank" rel="noopener">DeepSeek V4 Pro</a><span class="cat">Chat</span></td>
+<td class="pct mid">55%</td>
+<td class="num">161</td>
+<td class="num">131</td>
+<td class="rev">25</td>
+<td class="price">$0.66/$1.98 per 1M (off-peak)</td>
+</tr><tr>
+<td class="rank">27</td>
+<td class="name"><a href="https://highworth.ai/models/claude-haiku-5-5" target="_blank" rel="noopener">Claude Haiku 5.5</a><span class="cat">Chat</span></td>
+<td class="pct mid">55%</td>
+<td class="num">149</td>
+<td class="num">124</td>
+<td class="rev">19</td>
+<td class="price">$0.10/$0.50 per 1M (≤100k)</td>
+</tr><tr>
+<td class="rank">28</td>
+<td class="name"><a href="https://highworth.ai/models/windsurf" target="_blank" rel="noopener">Windsurf</a><span class="cat">Agent</span></td>
+<td class="pct mid">54%</td>
+<td class="num">127</td>
+<td class="num">110</td>
+<td class="rev">24</td>
+<td class="price">Free · Pro $20/mo</td>
+</tr><tr>
+<td class="rank">29</td>
+<td class="name"><a href="https://highworth.ai/models/wan-3-0" target="_blank" rel="noopener">Wan 3.0</a><span class="cat">Video</span></td>
+<td class="pct mid">54%</td>
+<td class="num">89</td>
+<td class="num">75</td>
+<td class="rev">12</td>
+<td class="price">unknown</td>
+</tr><tr>
+<td class="rank">30</td>
+<td class="name"><a href="https://highworth.ai/models/minimax-h3-image" target="_blank" rel="noopener">MiniMax H3 Image</a><span class="cat">Image</span></td>
+<td class="pct mid">53%</td>
+<td class="num">232</td>
+<td class="num">205</td>
+<td class="rev">24</td>
+<td class="price">Open weights · API $2.3/$3.8 per 1M tokens</td>
+</tr><tr>
+<td class="rank">31</td>
+<td class="name"><a href="https://highworth.ai/models/glm-5-3-flash" target="_blank" rel="noopener">GLM-5.3 Flash</a><span class="cat">Chat</span></td>
+<td class="pct mid">52%</td>
+<td class="num">172</td>
+<td class="num">161</td>
+<td class="rev">30</td>
+<td class="price">$0.03/$0.08 per 1M tokens</td>
+</tr><tr>
+<td class="rank">32</td>
+<td class="name"><a href="https://highworth.ai/models/mistral" target="_blank" rel="noopener">Mistral Large 4</a><span class="cat">Chat</span></td>
+<td class="pct mid">52%</td>
+<td class="num">146</td>
+<td class="num">134</td>
+<td class="rev">16</td>
+<td class="price">$0.70/$2.10 per 1M</td>
+</tr><tr>
+<td class="rank">33</td>
+<td class="name"><a href="https://highworth.ai/models/deepseek-v4-1-flash" target="_blank" rel="noopener">DeepSeek V4.1 Flash</a><span class="cat">Chat</span></td>
+<td class="pct mid">52%</td>
+<td class="num">121</td>
+<td class="num">111</td>
+<td class="rev">33</td>
+<td class="price">$0.15/$0.60 per 1M</td>
+</tr><tr>
+<td class="rank">34</td>
+<td class="name"><a href="https://highworth.ai/models/midjourney-v8" target="_blank" rel="noopener">Midjourney V8</a><span class="cat">Image</span></td>
+<td class="pct mid">51%</td>
+<td class="num">196</td>
+<td class="num">186</td>
+<td class="rev">31</td>
+<td class="price">From $10/mo</td>
+</tr><tr>
+<td class="rank">35</td>
+<td class="name"><a href="https://highworth.ai/models/gemini-4-argon" target="_blank" rel="noopener">Gemini 4 Argon</a><span class="cat">Chat</span></td>
+<td class="pct mid">50%</td>
+<td class="num">238</td>
+<td class="num">239</td>
+<td class="rev">26</td>
+<td class="price">$2/$10 per 1M (→$4/$20 Dec 1)</td>
+</tr><tr>
+<td class="rank">36</td>
+<td class="name"><a href="https://highworth.ai/models/workbuddy" target="_blank" rel="noopener">WorkBuddy</a><span class="cat">Agent</span></td>
+<td class="pct mid">50%</td>
+<td class="num">191</td>
+<td class="num">191</td>
+<td class="rev">25</td>
+<td class="price">Pro $10/mo</td>
+</tr><tr>
+<td class="rank">37</td>
+<td class="name"><a href="https://highworth.ai/models/happy-horse-1-1" target="_blank" rel="noopener">Happy Horse 1.1</a><span class="cat">Video</span></td>
+<td class="pct mid">50%</td>
+<td class="num">70</td>
+<td class="num">70</td>
+<td class="rev">10</td>
+<td class="price">$0.06/s (720p)</td>
+</tr><tr>
+<td class="rank">38</td>
+<td class="name"><a href="https://highworth.ai/models/kling-omni-o3" target="_blank" rel="noopener">Kling Omni O3</a><span class="cat">Video</span></td>
+<td class="pct mid">50%</td>
+<td class="num">33</td>
+<td class="num">33</td>
+<td class="rev">8</td>
+<td class="price">unknown</td>
+</tr><tr>
+<td class="rank">39</td>
+<td class="name"><a href="https://highworth.ai/models/minimax-h3" target="_blank" rel="noopener">MiniMax H3</a><span class="cat">Video</span></td>
+<td class="pct mid">49%</td>
+<td class="num">202</td>
+<td class="num">213</td>
+<td class="rev">33</td>
+<td class="price">$0.08/s (768P) · $0.13/s (2K)</td>
+</tr><tr>
+<td class="rank">40</td>
+<td class="name"><a href="https://highworth.ai/models/cursor" target="_blank" rel="noopener">Cursor</a><span class="cat">Agent</span></td>
+<td class="pct mid">48%</td>
+<td class="num">173</td>
+<td class="num">191</td>
+<td class="rev">38</td>
+<td class="price">Free · $8 Plus · $30 Premium · $100 Super · $2</td>
+</tr><tr>
+<td class="rank">41</td>
+<td class="name"><a href="https://highworth.ai/models/kling-4-0" target="_blank" rel="noopener">Kling 4.0</a><span class="cat">Video</span></td>
+<td class="pct mid">48%</td>
+<td class="num">169</td>
+<td class="num">181</td>
+<td class="rev">21</td>
+<td class="price">$0.157/s (720p)</td>
+</tr><tr>
+<td class="rank">42</td>
+<td class="name"><a href="https://highworth.ai/models/reflection-beam" target="_blank" rel="noopener">Reflection Beam</a><span class="cat">Chat</span></td>
+<td class="pct mid">48%</td>
+<td class="num">132</td>
+<td class="num">145</td>
+<td class="rev">19</td>
+<td class="price">$0.40/$1.20 per 1M</td>
+</tr><tr>
+<td class="rank">43</td>
+<td class="name"><a href="https://highworth.ai/models/minimax-m3-1-flash" target="_blank" rel="noopener">MiniMax M3.1 Flash</a><span class="cat">Chat</span></td>
+<td class="pct mid">48%</td>
+<td class="num">130</td>
+<td class="num">139</td>
+<td class="rev">22</td>
+<td class="price">$0.15/$0.60 per 1M</td>
+</tr><tr>
+<td class="rank">44</td>
+<td class="name"><a href="https://highworth.ai/models/kimi-k2-7-code" target="_blank" rel="noopener">Kimi K2.7 Code</a><span class="cat">Coding</span></td>
+<td class="pct mid">48%</td>
+<td class="num">126</td>
+<td class="num">137</td>
+<td class="rev">25</td>
+<td class="price">$0.95/$4.00 per 1M tokens</td>
+</tr><tr>
+<td class="rank">45</td>
+<td class="name"><a href="https://highworth.ai/models/ltx-2-5" target="_blank" rel="noopener">LTX-2.5</a><span class="cat">Video</span></td>
+<td class="pct mid">47%</td>
+<td class="num">209</td>
+<td class="num">236</td>
+<td class="rev">25</td>
+<td class="price">Open weights · API $0.09/s (720p fast)</td>
+</tr><tr>
+<td class="rank">46</td>
+<td class="name"><a href="https://highworth.ai/models/gpt-6-astra" target="_blank" rel="noopener">GPT-6 Astra</a><span class="cat">Chat</span></td>
+<td class="pct mid">46%</td>
+<td class="num">321</td>
+<td class="num">380</td>
+<td class="rev">33</td>
+<td class="price">$10/$50 per 1M tokens</td>
+</tr><tr>
+<td class="rank">47</td>
+<td class="name"><a href="https://highworth.ai/models/gpt-6-1-sol" target="_blank" rel="noopener">GPT 6.1 Sol</a><span class="cat">Chat</span></td>
+<td class="pct mid">46%</td>
+<td class="num">221</td>
+<td class="num">258</td>
+<td class="rev">28</td>
+<td class="price">$2/$10 per 1M tokens</td>
+</tr><tr>
+<td class="rank">48</td>
+<td class="name"><a href="https://highworth.ai/models/openai-dots" target="_blank" rel="noopener">OpenAI dots</a><span class="cat">Agent</span></td>
+<td class="pct mid">46%</td>
+<td class="num">218</td>
+<td class="num">256</td>
+<td class="rev">39</td>
+<td class="price">Included in Pro ($100–500/mo)</td>
+</tr><tr>
+<td class="rank">49</td>
+<td class="name"><a href="https://highworth.ai/models/seedance-2-5" target="_blank" rel="noopener">Seedance 2.5</a><span class="cat">Video</span></td>
+<td class="pct mid">46%</td>
+<td class="num">197</td>
+<td class="num">234</td>
+<td class="rev">25</td>
+<td class="price">$10.70/1M video tokens</td>
+</tr><tr>
+<td class="rank">50</td>
+<td class="name"><a href="https://highworth.ai/models/glm-5-4" target="_blank" rel="noopener">GLM-5.4</a><span class="cat">Chat</span></td>
+<td class="pct mid">46%</td>
+<td class="num">59</td>
+<td class="num">69</td>
+<td class="rev">13</td>
+<td class="price">Coding Plan subscription (1.5x quota)</td>
+</tr><tr>
+<td class="rank">51</td>
+<td class="name"><a href="https://highworth.ai/models/inkling-2-mini" target="_blank" rel="noopener">Inkling 2 Mini</a><span class="cat">Chat</span></td>
+<td class="pct mid">46%</td>
+<td class="num">59</td>
+<td class="num">70</td>
+<td class="rev">12</td>
+<td class="price">Open-source (Apache 2.0)</td>
+</tr><tr>
+<td class="rank">52</td>
+<td class="name"><a href="https://highworth.ai/models/hunyuan-hy4" target="_blank" rel="noopener">Hunyuan Hy4</a><span class="cat">Chat</span></td>
+<td class="pct mid">45%</td>
+<td class="num">254</td>
+<td class="num">316</td>
+<td class="rev">46</td>
+<td class="price">¥6/¥18 per 1M ($0.83/$2.50)</td>
+</tr><tr>
+<td class="rank">53</td>
+<td class="name"><a href="https://highworth.ai/models/meta-muse" target="_blank" rel="noopener">Meta Muse</a><span class="cat">Agent</span></td>
+<td class="pct mid">45%</td>
+<td class="num">221</td>
+<td class="num">267</td>
+<td class="rev">32</td>
+<td class="price">Free · Power $20/mo</td>
+</tr><tr>
+<td class="rank">54</td>
+<td class="name"><a href="https://highworth.ai/models/claude-max" target="_blank" rel="noopener">Claude Max</a><span class="cat">Chat</span></td>
+<td class="pct mid">45%</td>
+<td class="num">219</td>
+<td class="num">270</td>
+<td class="rev">28</td>
+<td class="price">$100/mo</td>
+</tr><tr>
+<td class="rank">55</td>
+<td class="name"><a href="https://highworth.ai/models/runway-gen-4-5" target="_blank" rel="noopener">Runway Gen-4.5</a><span class="cat">Video</span></td>
+<td class="pct mid">44%</td>
+<td class="num">223</td>
+<td class="num">283</td>
+<td class="rev">25</td>
+<td class="price">$0.12/sec</td>
+</tr><tr>
+<td class="rank">56</td>
+<td class="name"><a href="https://highworth.ai/models/claude-duet" target="_blank" rel="noopener">Claude Duet</a><span class="cat">Agent</span></td>
+<td class="pct mid">44%</td>
+<td class="num">172</td>
+<td class="num">222</td>
+<td class="rev">31</td>
+<td class="price">Included in Pro/Max/Ultra (US)</td>
+</tr><tr>
+<td class="rank">57</td>
+<td class="name"><a href="https://highworth.ai/models/claude-fable-5-2" target="_blank" rel="noopener">Claude Fable 5.2</a><span class="cat">Coding</span></td>
+<td class="pct mid">44%</td>
+<td class="num">167</td>
+<td class="num">211</td>
+<td class="rev">24</td>
+<td class="price">$8/$40 per 1M tokens</td>
+</tr><tr>
+<td class="rank">58</td>
+<td class="name"><a href="https://highworth.ai/models/doubao-2-1-pro" target="_blank" rel="noopener">Doubao 2.1 Pro</a><span class="cat">Chat</span></td>
+<td class="pct mid">44%</td>
+<td class="num">137</td>
+<td class="num">174</td>
+<td class="rev">25</td>
+<td class="price">¥3/¥15 per 1M</td>
+</tr><tr>
+<td class="rank">59</td>
+<td class="name"><a href="https://highworth.ai/models/antigravity-cli" target="_blank" rel="noopener">Antigravity CLI</a><span class="cat">Agent</span></td>
+<td class="pct mid">44%</td>
+<td class="num">121</td>
+<td class="num">152</td>
+<td class="rev">26</td>
+<td class="price">Free · Enterprise via Gemini Enterprise Agent </td>
+</tr><tr>
+<td class="rank">60</td>
+<td class="name"><a href="https://highworth.ai/models/perplexity" target="_blank" rel="noopener">Perplexity</a><span class="cat">Agent</span></td>
+<td class="pct mid">43%</td>
+<td class="num">190</td>
+<td class="num">250</td>
+<td class="rev">32</td>
+<td class="price">Free · Pro $20/mo · Max $200/mo</td>
+</tr><tr>
+<td class="rank">61</td>
+<td class="name"><a href="https://highworth.ai/models/gemini-4-carbon" target="_blank" rel="noopener">Gemini 4 Carbon</a><span class="cat">Chat</span></td>
+<td class="pct mid">43%</td>
+<td class="num">138</td>
+<td class="num">185</td>
+<td class="rev">31</td>
+<td class="price">$2/$10 per 1M (→$4/$20 Dec 1)</td>
+</tr><tr>
+<td class="rank">62</td>
+<td class="name"><a href="https://highworth.ai/models/cartesia-sonic-3-6" target="_blank" rel="noopener">Cartesia Sonic 3.6</a><span class="cat">Audio</span></td>
+<td class="pct mid">43%</td>
+<td class="num">69</td>
+<td class="num">92</td>
+<td class="rev">12</td>
+<td class="price">~$0.03/min (from $5/mo)</td>
+</tr><tr>
+<td class="rank">63</td>
+<td class="name"><a href="https://highworth.ai/models/gpt-6-2-astra" target="_blank" rel="noopener">GPT-6.2 Astra</a><span class="cat">Chat</span></td>
+<td class="pct mid">42%</td>
+<td class="num">180</td>
+<td class="num">252</td>
+<td class="rev">29</td>
+<td class="price">$8/$40 per 1M (cached $0.40)</td>
+</tr><tr>
+<td class="rank">64</td>
+<td class="name"><a href="https://highworth.ai/models/codex" target="_blank" rel="noopener">Codex</a><span class="cat">Agent</span></td>
+<td class="pct mid">42%</td>
+<td class="num">169</td>
+<td class="num">236</td>
+<td class="rev">25</td>
+<td class="price">Free · Plus $20/mo · API $1.75/$14</td>
+</tr><tr>
+<td class="rank">65</td>
+<td class="name"><a href="https://highworth.ai/models/gpt-image-2-6" target="_blank" rel="noopener">GPT Image 2.6</a><span class="cat">Image</span></td>
+<td class="pct mid">42%</td>
+<td class="num">74</td>
+<td class="num">103</td>
+<td class="rev">12</td>
+<td class="price">$0.02–$0.19/image</td>
+</tr><tr>
+<td class="rank">66</td>
+<td class="name"><a href="https://highworth.ai/models/kimi-k3-1-pro" target="_blank" rel="noopener">Kimi K3.1 Pro</a><span class="cat">Chat</span></td>
+<td class="pct mid">41%</td>
+<td class="num">202</td>
+<td class="num">285</td>
+<td class="rev">36</td>
+<td class="price">$2/$10 per 1M</td>
+</tr><tr>
+<td class="rank">67</td>
+<td class="name"><a href="https://highworth.ai/models/devin" target="_blank" rel="noopener">Devin</a><span class="cat">Agent</span></td>
+<td class="pct mid">41%</td>
+<td class="num">145</td>
+<td class="num">206</td>
+<td class="rev">24</td>
+<td class="price">Free · Pro $20/mo · Max $200/mo</td>
+</tr><tr>
+<td class="rank">68</td>
+<td class="name"><a href="https://highworth.ai/models/qwen-4-max" target="_blank" rel="noopener">Qwen4-Max</a><span class="cat">Chat</span></td>
+<td class="pct mid">41%</td>
+<td class="num">126</td>
+<td class="num">182</td>
+<td class="rev">24</td>
+<td class="price">$0.075/M input (cache hit)</td>
+</tr><tr>
+<td class="rank">69</td>
+<td class="name"><a href="https://highworth.ai/models/nemotron-3-5-super-vl" target="_blank" rel="noopener">Nemotron 3.5 Super VL</a><span class="cat">Chat</span></td>
+<td class="pct mid">41%</td>
+<td class="num">123</td>
+<td class="num">179</td>
+<td class="rev">23</td>
+<td class="price">$0.15/$0.50 per 1M</td>
+</tr><tr>
+<td class="rank">70</td>
+<td class="name"><a href="https://highworth.ai/models/kimi-code" target="_blank" rel="noopener">Kimi Code</a><span class="cat">Agent</span></td>
+<td class="pct mid">40%</td>
+<td class="num">204</td>
+<td class="num">307</td>
+<td class="rev">25</td>
+<td class="price">$15–$159/mo</td>
+</tr><tr>
+<td class="rank">71</td>
+<td class="name"><a href="https://highworth.ai/models/grok-4-7" target="_blank" rel="noopener">Grok 4.7</a><span class="cat">Chat</span></td>
+<td class="pct lo">36%</td>
+<td class="num">158</td>
+<td class="num">284</td>
+<td class="rev">42</td>
+<td class="price">$30/mo (SuperGrok Premium); free tier</td>
+</tr><tr>
+<td class="rank">72</td>
+<td class="name"><a href="https://highworth.ai/models/veo-3-1" target="_blank" rel="noopener">Veo 3.1</a><span class="cat">Video</span></td>
+<td class="pct lo">36%</td>
+<td class="num">100</td>
+<td class="num">181</td>
+<td class="rev">20</td>
+<td class="price">$0.40/sec (audio)</td>
+</tr><tr>
+<td class="rank">73</td>
+<td class="name"><a href="https://highworth.ai/models/seedance-2-5-flash" target="_blank" rel="noopener">Seedance 2.5 Flash</a><span class="cat">Video</span></td>
+<td class="pct lo">34%</td>
+<td class="num">122</td>
+<td class="num">240</td>
+<td class="rev">23</td>
+<td class="price">¥0.99/s (720P)</td>
+</tr><tr>
+<td class="rank">74</td>
+<td class="name"><a href="https://highworth.ai/models/qwen-image-3-0" target="_blank" rel="noopener">Qwen Image 3.0</a><span class="cat">Image</span></td>
+<td class="pct lo">32%</td>
+<td class="num">36</td>
+<td class="num">77</td>
+<td class="rev">11</td>
+<td class="price">unknown</td>
+</tr><tr>
+<td class="rank">75</td>
+<td class="name"><a href="https://highworth.ai/models/zcode" target="_blank" rel="noopener">Zcode</a><span class="cat">Agent</span></td>
+<td class="pct lo">31%</td>
+<td class="num">146</td>
+<td class="num">330</td>
+<td class="rev">32</td>
+<td class="price">From $18/mo</td>
+</tr><tr>
+<td class="rank">76</td>
+<td class="name"><a href="https://highworth.ai/models/qoder-cn" target="_blank" rel="noopener">Qoder CN</a><span class="cat">Agent</span></td>
+<td class="pct lo">31%</td>
+<td class="num">113</td>
+<td class="num">254</td>
+<td class="rev">26</td>
+<td class="price">¥59/¥169/mo</td>
+</tr><tr>
+<td class="rank">77</td>
+<td class="name"><a href="https://highworth.ai/models/happyhorse-1-0" target="_blank" rel="noopener">Happy Horse 1.0</a><span class="cat">Video</span></td>
+<td class="pct lo">30%</td>
+<td class="num">165</td>
+<td class="num">389</td>
+<td class="rev">32</td>
+<td class="price">$0.06/s (720p)</td>
+</tr><tr>
+<td class="rank">78</td>
+<td class="name"><a href="https://highworth.ai/models/cline" target="_blank" rel="noopener">Cline</a><span class="cat">Agent</span></td>
+<td class="pct lo">30%</td>
+<td class="num">135</td>
+<td class="num">318</td>
+<td class="rev">32</td>
+<td class="price">Free / BYO key</td>
+</tr><tr>
+<td class="rank">79</td>
+<td class="name"><a href="https://highworth.ai/models/gemini-agent" target="_blank" rel="noopener">Gemini Agent</a><span class="cat">Agent</span></td>
+<td class="pct lo">25%</td>
+<td class="num">154</td>
+<td class="num">463</td>
+<td class="rev">31</td>
+<td class="price">Private preview</td>
+</tr><tr>
+<td class="rank">80</td>
+<td class="name"><a href="https://highworth.ai/models/gemini-omni-1-2-flash" target="_blank" rel="noopener">Gemini Omni 1.2 Flash</a><span class="cat">Video</span></td>
+<td class="pct lo">25%</td>
+<td class="num">39</td>
+<td class="num">117</td>
+<td class="rev">12</td>
+<td class="price">$0.07/s (720p video)</td>
+</tr><tr>
+<td class="rank">81</td>
+<td class="name"><a href="https://highworth.ai/models/gpt-6-cyber" target="_blank" rel="noopener">GPT-6 Cyber</a><span class="cat">Chat</span></td>
+<td class="pct lo">24%</td>
+<td class="num">86</td>
+<td class="num">270</td>
+<td class="rev">25</td>
+<td class="price">$20/$100 per 1M tokens</td>
+</tr><tr>
+<td class="rank">82</td>
+<td class="name"><a href="https://highworth.ai/models/github-copilot" target="_blank" rel="noopener">GitHub Copilot</a><span class="cat">Agent</span></td>
+<td class="pct lo">23%</td>
+<td class="num">107</td>
+<td class="num">352</td>
+<td class="rev">35</td>
+<td class="price">Pro $10/mo · Pro+ $39/mo</td>
+</tr><tr>
+<td class="rank">83</td>
+<td class="name"><a href="https://highworth.ai/models/flux-3" target="_blank" rel="noopener">FLUX 3</a><span class="cat">Image</span></td>
+<td class="pct lo">23%</td>
+<td class="num">101</td>
+<td class="num">343</td>
+<td class="rev">25</td>
+<td class="price">$0.048/image</td>
+</tr>
+</tbody>
+</table>
+</div></section>
+
+<section style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap">
+<h2>Coverage by category</h2>
+<p class="lede">Curated, not exhaustive — models people actually use.</p>
+<div class="cards">
+<div class="card"><div class="cnum">33</div><div class="cname">Chat</div><div class="cavg">51% avg worth-it</div></div><div class="card"><div class="cnum">21</div><div class="cname">Agent</div><div class="cavg">46% avg worth-it</div></div><div class="card"><div class="cnum">15</div><div class="cname">Video</div><div class="cavg">46% avg worth-it</div></div><div class="card"><div class="cnum">8</div><div class="cname">Image</div><div class="cavg">49% avg worth-it</div></div><div class="card"><div class="cnum">3</div><div class="cname">Audio</div><div class="cavg">57% avg worth-it</div></div><div class="card"><div class="cnum">2</div><div class="cname">Coding</div><div class="cavg">46% avg worth-it</div></div><div class="card"><div class="cnum">1</div><div class="cname">Retrieval</div><div class="cavg">66% avg worth-it</div></div>
+</div>
+</div></section>
+
+<section><div class="wrap two">
+<div class="panel">
+<h3>How the worth-it score works</h3>
+<p>Two inputs, one number:</p>
+<ul>
+<li><strong>Community votes</strong> — the on-site 👍 / 👎 counts.</li>
+<li><strong>Collected reviews</strong> — verbatim quotes from Reddit, Hacker News, YouTube, V2EX, Bilibili, blogs and vendor forums, each tagged positive / negative / mixed and linked to its source.</li>
+</ul>
+<p style="margin-top:10px"><code>worth_pct = worth_votes / (worth_votes + not_worth_votes) × 100</code></p>
+<p>It is <strong>not</strong> a capability benchmark. It measures whether users considered the model worth what they paid.</p>
+</div>
+<div class="panel">
+<h3>Use the data</h3>
+<p>Everything on this page comes from two files in the repo:</p>
+<ul>
+<li><code>models.json</code> — 83 objects, one per model</li>
+<li><code>models.csv</code> — same data for spreadsheets / pandas</li>
+</ul>
+<p>Licensed <strong>CC BY 4.0</strong> — quote it, chart it, build on it. Attribution to <a href="https://highworth.ai">highworth.ai</a> required.</p>
+<p style="margin-top:10px">Fields: <code>name</code>, <code>slug</code>, <code>category</code>, <code>price</code>, <code>worth_pct</code>, <code>worth_votes</code>, <code>not_worth_votes</code>, <code>reviews_positive/negative/mixed</code>, <code>last_updated</code>, <code>tags</code>.</p>
+</div>
+</div></section>
+
+<footer><div class="wrap">
+Data snapshot 2026-11-29 · <a href="https://highworth.ai">highworth.ai</a> · <a href="https://github.com/NadirAI/highworth-ai-data">GitHub</a> · <a href="https://highworth.ai/methodology">Methodology</a> · CC BY 4.0
+</div></footer>
+</body></html>
