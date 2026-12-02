@@ -1,165 +1,24 @@
 [
  {
-  "name": "Aion Labs Aion 3.5",
-  "slug": "aion-labs-aion-3-5",
-  "category": "Chat",
-  "price": "$3.00/$6.00 per 1M",
-  "worth_it_pct": 56,
-  "total_votes": 82,
-  "released": "2026-09-23"
- },
- {
-  "name": "Antigravity CLI",
-  "slug": "antigravity-cli",
+  "name": "DeepSeek Harness",
+  "slug": "deepseek-harness",
   "category": "Agent",
-  "price": "Free · Enterprise via Gemini Enterprise Agent Platform",
-  "worth_it_pct": 49,
-  "total_votes": 410,
-  "released": "2026-05-19"
- },
- {
-  "name": "Baidu ERNIE 5.5 Flash Preview",
-  "slug": "baidu-ernie-5-5-flash-preview",
-  "category": "Chat",
-  "price": "$0.28/$1.13 每百万 tokens (cached $0.028)",
-  "worth_it_pct": 0,
-  "total_votes": 0,
-  "released": "2026-11-10"
- },
- {
-  "name": "Baidu ERNIE Light DT 1.0",
-  "slug": "baidu-ernie-light-dt-1",
-  "category": "Chat",
-  "price": "$1.10/$4.40 per 1M (intl)",
-  "worth_it_pct": 17,
-  "total_votes": 24,
-  "released": "2026-11-10"
- },
- {
-  "name": "ByteDance Seed 2.1 Turbo",
-  "slug": "bytedance-seed-2-1-turbo",
-  "category": "Chat",
-  "price": "$0.50/$2.00 per 1M",
-  "worth_it_pct": 59,
-  "total_votes": 68,
-  "released": "2026-07-13"
- },
- {
-  "name": "Cartesia Sonic 3.6",
-  "slug": "cartesia-sonic-3-6",
-  "category": "Audio",
-  "price": "~$0.03/min (from $5/mo)",
-  "worth_it_pct": 44,
-  "total_votes": 199,
-  "released": "2026-08-27"
- },
- {
-  "name": "Claude Code",
-  "slug": "claude-code",
-  "category": "Agent",
-  "price": "Included in Pro/Max/Ultra",
-  "worth_it_pct": 61,
-  "total_votes": 357,
-  "released": "2025-05-22"
- },
- {
-  "name": "Claude Duet",
-  "slug": "claude-duet",
-  "category": "Agent",
-  "price": "Included in Pro/Max/Ultra (US)",
-  "worth_it_pct": 49,
-  "total_votes": 505,
-  "released": "2026-10-21"
- },
- {
-  "name": "Claude Fable 5.2",
-  "slug": "claude-fable-5-2",
-  "category": "Coding",
-  "price": "$8/$40 per 1M tokens",
-  "worth_it_pct": 50,
-  "total_votes": 595,
-  "released": "2026-11-09"
- },
- {
-  "name": "Claude Haiku 5.5",
-  "slug": "claude-haiku-5-5",
-  "category": "Chat",
-  "price": "$0.10/$0.50 per 1M (≤100k)",
-  "worth_it_pct": 53,
-  "total_votes": 359,
-  "released": "2026-10-07"
- },
- {
-  "name": "Claude Max",
-  "slug": "claude-max",
-  "category": "Chat",
-  "price": "$100/mo",
-  "worth_it_pct": 52,
-  "total_votes": 631,
-  "released": "2025-04-09"
- },
- {
-  "name": "Claude Opus 5.5",
-  "slug": "claude-opus-5-5",
-  "category": "Chat",
-  "price": "$4/$20 per 1M tokens",
-  "worth_it_pct": 63,
-  "total_votes": 733,
-  "released": "2026-09-22"
- },
- {
-  "name": "Claude Sonnet 5.5",
-  "slug": "claude-sonnet-5-5",
-  "category": "Chat",
-  "price": "$2/$10 per 1M tokens",
-  "worth_it_pct": 54,
-  "total_votes": 396,
-  "released": "2026-09-28"
- },
- {
-  "name": "Cline",
-  "slug": "cline",
-  "category": "Agent",
-  "price": "Free / BYO key",
-  "worth_it_pct": 29,
-  "total_votes": 496,
-  "released": "2024-09-01"
- },
- {
-  "name": "Codestral 2508",
-  "slug": "codestral-2508",
-  "category": "Coding",
-  "price": "$0.30/$0.90 per 1M",
-  "worth_it_pct": 43,
-  "total_votes": 201,
-  "released": "2025-07-30"
- },
- {
-  "name": "Codex",
-  "slug": "codex",
-  "category": "Agent",
-  "price": "Free · Plus $20/mo · API $1.75/$14",
-  "worth_it_pct": 39,
-  "total_votes": 539,
-  "released": "2025-10-06"
- },
- {
-  "name": "Cohere Command A",
-  "slug": "cohere-command-a",
-  "category": "Chat",
-  "price": "$2.50/$10.00 per 1M",
-  "worth_it_pct": 41,
-  "total_votes": 160,
-  "released": "2025-05-14"
- },
- {
-  "name": "Cohere Embed 4",
-  "slug": "cohere-embed-4",
-  "category": "Retrieval",
-  "price": "$0.12/1M tokens",
-  "worth_it_pct": 65,
-  "total_votes": 131,
-  "released": "2025-04-15"
+  "price": "Free (open-source)",
+  "worth_it_pct": 73,
+  "worth_votes": 352,
+  "not_worth_votes": 131,
+  "review_count": 45,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-01-15",
+  "tags": [
+   "Open-source",
+   "CLI",
+   "framework"
+  ],
+  "description": "Open-source agent framework — everything is a plugin",
+  "url": "https://highworth.ai/en/models/deepseek-harness"
  },
  {
   "name": "Cohere Embed 5",
@@ -167,476 +26,21 @@
   "category": "Retrieval",
   "price": "$0.08/1M tokens (Fast)",
   "worth_it_pct": 72,
-  "total_votes": 78,
-  "released": "2026-09-30"
- },
- {
-  "name": "Cohere Rerank 5",
-  "slug": "cohere-rerank-5",
-  "category": "Retrieval",
-  "price": "$2/1K searches",
-  "worth_it_pct": 64,
-  "total_votes": 202,
-  "released": "2026-10-21"
- },
- {
-  "name": "Cursor",
-  "slug": "cursor",
-  "category": "Agent",
-  "price": "Free · $8 Plus · $30 Premium · $100 Super · $200 Ultra",
-  "worth_it_pct": 46,
-  "total_votes": 429,
-  "released": "2023-03-01"
- },
- {
-  "name": "DeepSeek Harness",
-  "slug": "deepseek-harness",
-  "category": "Agent",
-  "price": "Free (open-source)",
-  "worth_it_pct": 73,
-  "total_votes": 483,
-  "released": "2026-01-15"
- },
- {
-  "name": "DeepSeek Super Agent",
-  "slug": "deepseek-super-agent",
-  "category": "Agent",
-  "price": "Free (MIT)",
-  "worth_it_pct": 58,
-  "total_votes": 415,
-  "released": "2026-11-01"
- },
- {
-  "name": "DeepSeek V4 Pro",
-  "slug": "deepseek-v4-pro",
-  "category": "Chat",
-  "price": "$0.66/$1.98 per 1M (off-peak)",
-  "worth_it_pct": 49,
-  "total_votes": 413,
-  "released": "2026-08-13"
- },
- {
-  "name": "DeepSeek V4.1 Flash",
-  "slug": "deepseek-v4-1-flash",
-  "category": "Chat",
-  "price": "$0.15/$0.60 per 1M",
-  "worth_it_pct": 64,
-  "total_votes": 363,
-  "released": "2026-09-10"
- },
- {
-  "name": "Devin",
-  "slug": "devin",
-  "category": "Agent",
-  "price": "Free · Pro $20/mo · Max $200/mo",
-  "worth_it_pct": 43,
-  "total_votes": 581,
-  "released": "2024-03-12"
- },
- {
-  "name": "Doubao 2.1 Pro",
-  "slug": "doubao-2-1-pro",
-  "category": "Chat",
-  "price": "¥3/¥15 per 1M",
-  "worth_it_pct": 47,
-  "total_votes": 377,
-  "released": "2026-06-23"
- },
- {
-  "name": "Eleven v4",
-  "slug": "eleven-v4",
-  "category": "Audio",
-  "price": "$0.08/1K chars (v4) · $0.04/1K (v4 Turbo)",
-  "worth_it_pct": 56,
-  "total_votes": 599,
-  "released": "2026-09-30"
- },
- {
-  "name": "FLUX 3",
-  "slug": "flux-3",
-  "category": "Image",
-  "price": "$0.048/image",
-  "worth_it_pct": 21,
-  "total_votes": 507,
-  "released": "2026-10-01"
- },
- {
-  "name": "Gemini 3.8 Flash TTS",
-  "slug": "gemini-3-8-flash-tts",
-  "category": "Audio",
-  "price": "Pay-per-character (see Google pricing)",
-  "worth_it_pct": 31,
-  "total_votes": 240,
-  "released": "2026-09-22"
- },
- {
-  "name": "Gemini 4 Argon",
-  "slug": "gemini-4-argon",
-  "category": "Chat",
-  "price": "$2/$10 每百万 tokens（12月1日起 $4/$20，cached $0.20）",
-  "worth_it_pct": 47,
-  "total_votes": 776,
-  "released": "2026-10-13"
- },
- {
-  "name": "Gemini 4 Carbon",
-  "slug": "gemini-4-carbon",
-  "category": "Chat",
-  "price": "$2/$10 per 1M (→$4/$20 Dec 1)",
-  "worth_it_pct": 43,
-  "total_votes": 418,
-  "released": "2026-11-10"
- },
- {
-  "name": "Gemini 4 Hydrogen",
-  "slug": "gemini-4-hydrogen",
-  "category": "Chat",
-  "price": "$1.50/$7.50 per 1M (flat to 1M)",
-  "worth_it_pct": 57,
-  "total_votes": 826,
-  "released": "2026-11-12"
- },
- {
-  "name": "Gemini 4 Neon",
-  "slug": "gemini-4-neon",
-  "category": "Chat",
-  "price": "$3/$15 per 1M (cached $0.15)",
-  "worth_it_pct": 66,
-  "total_votes": 865,
-  "released": "2026-11-19"
- },
- {
-  "name": "Gemini Agent",
-  "slug": "gemini-agent",
-  "category": "Agent",
-  "price": "Private preview",
-  "worth_it_pct": 27,
-  "total_votes": 838,
-  "released": "2026-10-08"
- },
- {
-  "name": "Gemini Omni 1.2 Flash",
-  "slug": "gemini-omni-1-2-flash",
-  "category": "Video",
-  "price": "$0.07/s (720p video)",
-  "worth_it_pct": 25,
-  "total_votes": 364,
-  "released": "2026-11-05"
- },
- {
-  "name": "GitHub Copilot",
-  "slug": "github-copilot",
-  "category": "Agent",
-  "price": "Pro $10/mo · Pro+ $39/mo",
-  "worth_it_pct": 24,
-  "total_votes": 561,
-  "released": "2022-06-21"
- },
- {
-  "name": "GLM-5.3",
-  "slug": "glm-5-3",
-  "category": "Chat",
-  "price": "$1.4/$4.4 per 1M",
-  "worth_it_pct": 56,
-  "total_votes": 567,
-  "released": "2026-08-19"
- },
- {
-  "name": "GLM-5.3 Flash",
-  "slug": "glm-5-3-flash",
-  "category": "Chat",
-  "price": "$0.03/$0.08 per 1M tokens",
-  "worth_it_pct": 48,
-  "total_votes": 444,
-  "released": "2026-08-26"
- },
- {
-  "name": "GLM-5.4",
-  "slug": "glm-5-4",
-  "category": "Chat",
-  "price": "Coding Plan subscription (1.5x quota)",
-  "worth_it_pct": 45,
-  "total_votes": 275,
-  "released": "2026-11-23"
- },
- {
-  "name": "GPT 6.1 Sol",
-  "slug": "gpt-6-1-sol",
-  "category": "Chat",
-  "price": "$2/$10 per 1M tokens",
-  "worth_it_pct": 54,
-  "total_votes": 605,
-  "released": "2026-09-29"
- },
- {
-  "name": "GPT Image 2.6",
-  "slug": "gpt-image-2-6",
-  "category": "Image",
-  "price": "$0.02–$0.19/image",
-  "worth_it_pct": 36,
-  "total_votes": 368,
-  "released": "2026-11-04"
- },
- {
-  "name": "GPT-6 Astra",
-  "slug": "gpt-6-astra",
-  "category": "Chat",
-  "price": "$10/$50 per 1M tokens",
-  "worth_it_pct": 48,
-  "total_votes": 850,
-  "released": "2026-09-08"
- },
- {
-  "name": "GPT-6 Cyber",
-  "slug": "gpt-6-cyber",
-  "category": "Chat",
-  "price": "$20/$100 per 1M tokens",
-  "worth_it_pct": 32,
-  "total_votes": 442,
-  "released": "2026-11-05"
- },
- {
-  "name": "GPT-6.1 Terra",
-  "slug": "gpt-6-1-terra",
-  "category": "Chat",
-  "price": "$1/$5 per 1M tokens",
-  "worth_it_pct": 61,
-  "total_votes": 511,
-  "released": "2026-10-26"
- },
- {
-  "name": "GPT-6.2 Astra",
-  "slug": "gpt-6-2-astra",
-  "category": "Chat",
-  "price": "$8/$40 per 1M (cached $0.40)",
-  "worth_it_pct": 42,
-  "total_votes": 576,
-  "released": "2026-11-17"
- },
- {
-  "name": "GPT-6.2 Sol",
-  "slug": "gpt-6-2-sol",
-  "category": "Chat",
-  "price": "$2/$10 per 1M (cached $0.10)",
-  "worth_it_pct": 57,
-  "total_votes": 645,
-  "released": "2026-11-17"
- },
- {
-  "name": "Grok 4.7",
-  "slug": "grok-4-7",
-  "category": "Chat",
-  "price": "$30/mo (SuperGrok Premium); free tier",
-  "worth_it_pct": 33,
-  "total_votes": 493,
-  "released": "2026-09-28"
- },
- {
-  "name": "Grok Bot",
-  "slug": "grok-bot",
-  "category": "Agent",
-  "price": "Included with SuperGrok ($30/mo)",
-  "worth_it_pct": 60,
-  "total_votes": 290,
-  "released": "2026-11-11"
- },
- {
-  "name": "Hailuo 2.3",
-  "slug": "hailuo-2-3",
-  "category": "Video",
-  "price": "unknown",
-  "worth_it_pct": 50,
-  "total_votes": 287,
-  "released": "2025-10-28"
- },
- {
-  "name": "Happy Horse 1.0",
-  "slug": "happyhorse-1-0",
-  "category": "Video",
-  "price": "$0.06/s (720p)",
-  "worth_it_pct": 25,
-  "total_votes": 726,
-  "released": "2026-04-30"
- },
- {
-  "name": "Happy Horse 1.1",
-  "slug": "happy-horse-1-1",
-  "category": "Video",
-  "price": "$0.06/s (720p)",
-  "worth_it_pct": 43,
-  "total_votes": 323,
-  "released": "2026-06-22"
- },
- {
-  "name": "HeyGen Avatar 6",
-  "slug": "heygen-avatar-6",
-  "category": "Video",
-  "price": "$0.10/s (API)",
-  "worth_it_pct": 56,
-  "total_votes": 300,
-  "released": "2026-11-17"
- },
- {
-  "name": "Hunyuan Hy4",
-  "slug": "hunyuan-hy4",
-  "category": "Chat",
-  "price": "¥6/¥18 per 1M ($0.83/$2.50)",
-  "worth_it_pct": 45,
-  "total_votes": 706,
-  "released": "2026-11-04"
- },
- {
-  "name": "Hunyuan Hy4 Flash",
-  "slug": "hunyuan-hy4-flash",
-  "category": "Chat",
-  "price": "¥0.5/¥2 per 1M tokens",
-  "worth_it_pct": 52,
-  "total_votes": 223,
-  "released": "2026-11-16"
- },
- {
-  "name": "IBM Granite 4.2",
-  "slug": "ibm-granite-4-2",
-  "category": "Chat",
-  "price": "$0.05/$0.10 per 1M (hosted)",
-  "worth_it_pct": 47,
-  "total_votes": 207,
-  "released": "2026-08-25"
- },
- {
-  "name": "Inkling 2 Mini",
-  "slug": "inkling-2-mini",
-  "category": "Chat",
-  "price": "Open-source (Apache 2.0)",
-  "worth_it_pct": 43,
-  "total_votes": 323,
-  "released": "2026-11-20"
- },
- {
-  "name": "Kimi Code",
-  "slug": "kimi-code",
-  "category": "Agent",
-  "price": "$15–$159/mo",
-  "worth_it_pct": 38,
-  "total_votes": 657,
-  "released": "2026-01-28"
- },
- {
-  "name": "Kimi K2.7 Code",
-  "slug": "kimi-k2-7-code",
-  "category": "Coding",
-  "price": "$0.95/$4.00 per 1M tokens",
-  "worth_it_pct": 47,
-  "total_votes": 316,
-  "released": "2026-06-12"
- },
- {
-  "name": "Kimi K3.1 Pro",
-  "slug": "kimi-k3-1-pro",
-  "category": "Chat",
-  "price": "$2/$10 per 1M",
-  "worth_it_pct": 43,
-  "total_votes": 627,
-  "released": "2026-10-24"
- },
- {
-  "name": "Kling 4.0",
-  "slug": "kling-4-0",
-  "category": "Video",
-  "price": "$0.157/s (720p)",
-  "worth_it_pct": 43,
-  "total_votes": 480,
-  "released": "2026-10-15"
- },
- {
-  "name": "Kling Omni O3",
-  "slug": "kling-omni-o3",
-  "category": "Video",
-  "price": "unknown",
-  "worth_it_pct": 50,
-  "total_votes": 150,
-  "released": "2026-02-05"
- },
- {
-  "name": "LTX-2.5",
-  "slug": "ltx-2-5",
-  "category": "Video",
-  "price": "Open weights · API $0.09/s (720p fast)",
-  "worth_it_pct": 51,
-  "total_votes": 661,
-  "released": "2026-08-11"
- },
- {
-  "name": "MAGI-2",
-  "slug": "magi-2",
-  "category": "Video",
-  "price": "1080p ¥0.5/s",
-  "worth_it_pct": 51,
-  "total_votes": 584,
-  "released": "2026-11-25"
- },
- {
-  "name": "Manus AI",
-  "slug": "manus-ai",
-  "category": "Agent",
-  "price": "From $20/mo (credit)",
-  "worth_it_pct": 54,
-  "total_votes": 469,
-  "released": "2025-03-06"
- },
- {
-  "name": "Meta Muse",
-  "slug": "meta-muse",
-  "category": "Agent",
-  "price": "Free · Power $20/mo",
-  "worth_it_pct": 46,
-  "total_votes": 778,
-  "released": "2026-09-08"
- },
- {
-  "name": "Microsoft Phi-4",
-  "slug": "microsoft-phi-4",
-  "category": "Chat",
-  "price": "$0.13/$0.50 per 1M (Azure)",
-  "worth_it_pct": 54,
-  "total_votes": 220,
-  "released": "2024-12-12"
- },
- {
-  "name": "Midjourney V8",
-  "slug": "midjourney-v8",
-  "category": "Image",
-  "price": "From $10/mo",
-  "worth_it_pct": 49,
-  "total_votes": 429,
-  "released": "2026-03-17"
- },
- {
-  "name": "MiniMax H3",
-  "slug": "minimax-h3",
-  "category": "Video",
-  "price": "$0.08/s (768P) · $0.13/s (2K)",
-  "worth_it_pct": 51,
-  "total_votes": 691,
-  "released": "2026-07-31"
- },
- {
-  "name": "MiniMax H3 Image",
-  "slug": "minimax-h3-image",
-  "category": "Image",
-  "price": "Open weights · API $2.3/$3.8 per 1M tokens",
-  "worth_it_pct": 52,
-  "total_votes": 703,
-  "released": "2026-11-10"
- },
- {
-  "name": "MiniMax M3.1 Flash",
-  "slug": "minimax-m3-1-flash",
-  "category": "Chat",
-  "price": "$0.15/$0.60 per 1M",
-  "worth_it_pct": 51,
-  "total_votes": 390,
-  "released": "2026-10-19"
+  "worth_votes": 56,
+  "not_worth_votes": 22,
+  "review_count": 7,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-09-30",
+  "tags": [
+   "Embeddings",
+   "Multimodal",
+   "RAG",
+   "Enterprise"
+  ],
+  "description": "Cohere's frontier multimodal embedding family (Pro and Fast tiers), with major gains over Embed 4 on visually rich documents, financial filings, parsed PDFs and code.",
+  "url": "https://highworth.ai/en/models/cohere-embed-5"
  },
  {
   "name": "MiniMax Speech 2.8",
@@ -644,71 +48,19 @@
   "category": "Audio",
   "price": "¥3.5/10K chars",
   "worth_it_pct": 71,
-  "total_votes": 560,
-  "released": "2026-01-23"
- },
- {
-  "name": "Mistral Large 4",
-  "slug": "mistral",
-  "category": "Chat",
-  "price": "$0.70/$2.10 per 1M",
-  "worth_it_pct": 54,
-  "total_votes": 318,
-  "released": "2026-10-06"
- },
- {
-  "name": "Muse Wonder Full",
-  "slug": "muse-wonder-full",
-  "category": "Chat",
-  "price": "$50/mo",
-  "worth_it_pct": 58,
-  "total_votes": 323,
-  "released": "2026-10-13"
- },
- {
-  "name": "Nano Banana 2.1",
-  "slug": "nano-banana-2-1",
-  "category": "Image",
-  "price": "$0.134/image (1K/2K) · $0.24/image (4K)",
-  "worth_it_pct": 59,
-  "total_votes": 574,
-  "released": "2026-10-06"
- },
- {
-  "name": "Nemotron 3.5 Super VL",
-  "slug": "nemotron-3-5-super-vl",
-  "category": "Chat",
-  "price": "$0.15/$0.50 per 1M",
-  "worth_it_pct": 33,
-  "total_votes": 369,
-  "released": "2026-10-15"
- },
- {
-  "name": "OpenAI dots",
-  "slug": "openai-dots",
-  "category": "Agent",
-  "price": "Included in Pro ($100–500/mo)",
-  "worth_it_pct": 49,
-  "total_votes": 668,
-  "released": "2026-09-29"
- },
- {
-  "name": "Perplexity",
-  "slug": "perplexity",
-  "category": "Agent",
-  "price": "Free · Pro $20/mo · Max $200/mo",
-  "worth_it_pct": 39,
-  "total_votes": 570,
-  "released": "2022-12-07"
- },
- {
-  "name": "Qoder CN",
-  "slug": "qoder-cn",
-  "category": "Agent",
-  "price": "¥59/¥169/mo",
-  "worth_it_pct": 30,
-  "total_votes": 485,
-  "released": "2026-05-20"
+  "worth_votes": 399,
+  "not_worth_votes": 161,
+  "review_count": 31,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-01-23",
+  "tags": [
+   "Audio",
+   "Chinese"
+  ],
+  "description": "MiniMax's TTS voice model — high-fidelity cloning, studio-grade expression, first-class Asian language support.",
+  "url": "https://highworth.ai/en/models/minimax-speech-2-8"
  },
  {
   "name": "Qwen 3.8 Flash",
@@ -716,98 +68,24 @@
   "category": "Chat",
   "price": "$0.11 / $0.38 per 1M tokens",
   "worth_it_pct": 70,
-  "total_votes": 502,
-  "released": "2026-08-26"
- },
- {
-  "name": "Qwen 3.8 Max",
-  "slug": "qwen-3-8-max",
-  "category": "Chat",
-  "price": "$2/$6 per 1M tokens",
-  "worth_it_pct": 65,
-  "total_votes": 334,
-  "released": "2026-08-03"
- },
- {
-  "name": "Qwen Image 3.0",
-  "slug": "qwen-image-3-0",
-  "category": "Image",
-  "price": "unknown",
-  "worth_it_pct": 32,
-  "total_votes": 113,
-  "released": "2026-07-21"
- },
- {
-  "name": "Qwen3 Coder Next",
-  "slug": "qwen3-coder-next",
-  "category": "Coding",
-  "price": "$0.12/$0.60 per 1M",
-  "worth_it_pct": 45,
-  "total_votes": 284,
-  "released": "2026-02-04"
- },
- {
-  "name": "Qwen4-Max",
-  "slug": "qwen-4-max",
-  "category": "Chat",
-  "price": "$0.075/M input (cache hit)",
-  "worth_it_pct": 41,
-  "total_votes": 433,
-  "released": "2026-11-16"
- },
- {
-  "name": "Reflection Beam",
-  "slug": "reflection-beam",
-  "category": "Chat",
-  "price": "$0.40/$1.20 per 1M",
-  "worth_it_pct": 46,
-  "total_votes": 290,
-  "released": "2026-10-16"
- },
- {
-  "name": "Runway Gen-4.5",
-  "slug": "runway-gen-4-5",
-  "category": "Video",
-  "price": "$0.12/sec",
-  "worth_it_pct": 48,
-  "total_votes": 684,
-  "released": "2025-12-01"
- },
- {
-  "name": "Sakana Fugu Ultra v2",
-  "slug": "sakana-fugu-ultra-v2",
-  "category": "Chat",
-  "price": "$5.00/$30.00 per 1M",
-  "worth_it_pct": 17,
-  "total_votes": 52,
-  "released": "2026-09-11"
- },
- {
-  "name": "Seedance 2.5",
-  "slug": "seedance-2-5",
-  "category": "Video",
-  "price": "$10.70/1M video tokens",
-  "worth_it_pct": 50,
-  "total_votes": 702,
-  "released": "2026-07-31"
- },
- {
-  "name": "Seedance 2.5 Flash",
-  "slug": "seedance-2-5-flash",
-  "category": "Video",
-  "price": "¥0.99/s (720P)",
-  "worth_it_pct": 30,
-  "total_votes": 564,
-  "released": "2026-11-12"
- },
- {
-  "name": "Seedream 4.0",
-  "slug": "seedream-4-0",
-  "category": "Image",
-  "price": "$0.03/image",
-  "worth_it_pct": 66,
-  "total_votes": 249,
-  "released": "2025-09-09"
+  "worth_votes": 352,
+  "not_worth_votes": 150,
+  "review_count": 47,
+  "input_price_usd": 0.11,
+  "output_price_usd": 0.38,
+  "context_window": 1000000,
+  "released": "2026-08-26",
+  "tags": [
+   "Open-source",
+   "Multimodal",
+   "Long context",
+   "value",
+   "Coding",
+   "Agentic",
+   "Flash"
+  ],
+  "description": "Alibaba's fast, cheap open-weight multimodal model (Qwen 3.8 family) with 1M context, deep thinking, and agentic coding — the budget Flash sibling to Qwen 3.8 Max.",
+  "url": "https://highworth.ai/en/models/qwen-3-8-flash"
  },
  {
   "name": "Seedream 5.5",
@@ -815,17 +93,254 @@
   "category": "Image",
   "price": "$0.03/image",
   "worth_it_pct": 68,
-  "total_votes": 308,
-  "released": "2026-11-09"
+  "worth_votes": 209,
+  "not_worth_votes": 99,
+  "review_count": 28,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-11-09",
+  "tags": [
+   "Image generation",
+   "Image editing",
+   "Text rendering",
+   "4K"
+  ],
+  "description": "ByteDance's flagship image model — unified text-to-image + image editing, up to 4K, strong character consistency.",
+  "url": "https://highworth.ai/en/models/seedream-5-5"
  },
  {
-  "name": "StepFun Step 5 Preview",
-  "slug": "stepfun-step-5-preview",
+  "name": "Gemini 4 Neon",
+  "slug": "gemini-4-neon",
   "category": "Chat",
-  "price": "$1.00/$2.70 per 1M",
-  "worth_it_pct": 39,
-  "total_votes": 242,
-  "released": "2026-09-20"
+  "price": "$3/$15 per 1M (cached $0.15)",
+  "worth_it_pct": 66,
+  "worth_votes": 567,
+  "not_worth_votes": 298,
+  "review_count": 48,
+  "input_price_usd": 3,
+  "output_price_usd": 15,
+  "context_window": 1000000,
+  "released": "2026-11-19",
+  "tags": [
+   "Multimodal",
+   "Long context",
+   "Coding",
+   "Fast"
+  ],
+  "description": "Google's fast Gemini 4 reasoning model for software engineering, knowledge work and science — multimodal, 1M context.",
+  "url": "https://highworth.ai/en/models/gemini-4-neon"
+ },
+ {
+  "name": "Seedream 4.0",
+  "slug": "seedream-4-0",
+  "category": "Image",
+  "price": "$0.03/image",
+  "worth_it_pct": 66,
+  "worth_votes": 164,
+  "not_worth_votes": 85,
+  "review_count": 18,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2025-09-09",
+  "tags": [
+   "Image generation"
+  ],
+  "description": "ByteDance's Seedream 4.0 image generation model — the previous generation before 5.5.",
+  "url": "https://highworth.ai/en/models/seedream-4-0"
+ },
+ {
+  "name": "Qwen 3.8 Max",
+  "slug": "qwen-3-8-max",
+  "category": "Chat",
+  "price": "$2/$6 per 1M tokens",
+  "worth_it_pct": 65,
+  "worth_votes": 217,
+  "not_worth_votes": 117,
+  "review_count": 28,
+  "input_price_usd": 2.0,
+  "output_price_usd": 6.0,
+  "context_window": 1000000,
+  "released": "2026-08-03",
+  "tags": [
+   "MoE",
+   "Multimodal",
+   "Long context",
+   "Coding",
+   "Open-source"
+  ],
+  "description": "Alibaba's flagship 2.4T-parameter MoE model (95B active) with a 1M-token context, native image/video understanding, and strong agentic coding; first Max-class Qwen with open weights.",
+  "url": "https://highworth.ai/en/models/qwen-3-8-max"
+ },
+ {
+  "name": "Cohere Embed 4",
+  "slug": "cohere-embed-4",
+  "category": "Retrieval",
+  "price": "$0.12/1M tokens",
+  "worth_it_pct": 65,
+  "worth_votes": 85,
+  "not_worth_votes": 46,
+  "review_count": 10,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2025-04-15",
+  "tags": [
+   "Embeddings",
+   "Multimodal",
+   "RAG"
+  ],
+  "description": "Cohere's multimodal embedding model, generating embeddings from text, images, or both in a single API call.",
+  "url": "https://highworth.ai/en/models/cohere-embed-4"
+ },
+ {
+  "name": "DeepSeek V4.1 Flash",
+  "slug": "deepseek-v4-1-flash",
+  "category": "Chat",
+  "price": "$0.15/$0.60 per 1M",
+  "worth_it_pct": 64,
+  "worth_votes": 232,
+  "not_worth_votes": 131,
+  "review_count": 46,
+  "input_price_usd": 0.15,
+  "output_price_usd": 0.6,
+  "context_window": null,
+  "released": "2026-09-10",
+  "tags": [
+   "Open-source",
+   "Flash"
+  ],
+  "description": "DeepSeek's open 485B-parameter Flash variant of V4.1.",
+  "url": "https://highworth.ai/en/models/deepseek-v4-1-flash"
+ },
+ {
+  "name": "Cohere Rerank 5",
+  "slug": "cohere-rerank-5",
+  "category": "Retrieval",
+  "price": "$2/1K searches",
+  "worth_it_pct": 64,
+  "worth_votes": 130,
+  "not_worth_votes": 72,
+  "review_count": 23,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-10-21",
+  "tags": [
+   "Web search",
+   "RAG",
+   "enterprise"
+  ],
+  "description": "Cohere's reranking model for RAG relevance and enterprise search — now at Rerank 5 (pro/fast).",
+  "url": "https://highworth.ai/en/models/cohere-rerank-5"
+ },
+ {
+  "name": "Claude Opus 5.5",
+  "slug": "claude-opus-5-5",
+  "category": "Chat",
+  "price": "$4/$20 per 1M tokens",
+  "worth_it_pct": 63,
+  "worth_votes": 465,
+  "not_worth_votes": 268,
+  "review_count": 53,
+  "input_price_usd": 4.0,
+  "output_price_usd": 20.0,
+  "context_window": null,
+  "released": "2026-09-22",
+  "tags": [
+   "frontier",
+   "Coding",
+   "Agentic",
+   "Reasoning"
+  ],
+  "description": "Best core correctness on coding, 40% cheaper than Opus 5",
+  "url": "https://highworth.ai/en/models/claude-opus-5-5"
+ },
+ {
+  "name": "GPT-6.1 Terra",
+  "slug": "gpt-6-1-terra",
+  "category": "Chat",
+  "price": "$1/$5 per 1M tokens",
+  "worth_it_pct": 61,
+  "worth_votes": 314,
+  "not_worth_votes": 197,
+  "review_count": 38,
+  "input_price_usd": 1.0,
+  "output_price_usd": 5.0,
+  "context_window": null,
+  "released": "2026-10-26",
+  "tags": [
+   "value",
+   "Vision",
+   "Agentic"
+  ],
+  "description": "OpenAI's budget mid-tier model at half the price of Sol — fast on vision and computer use.",
+  "url": "https://highworth.ai/en/models/gpt-6-1-terra"
+ },
+ {
+  "name": "Claude Code",
+  "slug": "claude-code",
+  "category": "Agent",
+  "price": "Included in Pro/Max/Ultra",
+  "worth_it_pct": 61,
+  "worth_votes": 216,
+  "not_worth_votes": 141,
+  "review_count": 45,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2025-05-22",
+  "tags": [
+   "Coding",
+   "CLI",
+   "Agentic",
+   "frontier"
+  ],
+  "description": "Highest quality — but hits rate limits mid-session",
+  "url": "https://highworth.ai/en/models/claude-code"
+ },
+ {
+  "name": "Grok Bot",
+  "slug": "grok-bot",
+  "category": "Agent",
+  "price": "Included with SuperGrok ($30/mo)",
+  "worth_it_pct": 60,
+  "worth_votes": 175,
+  "not_worth_votes": 115,
+  "review_count": 34,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-11-11",
+  "tags": [
+   "Agentic",
+   "Cloud",
+   "Multi-model"
+  ],
+  "description": "xAI's always-on AI teammate — a team of persistent agents, each on its own cloud computer (browser + filesystem + terminal), that sign into your tools and complete multi-step work autonomously. Integrates with Slack, Teams and video calls.",
+  "url": "https://highworth.ai/en/models/grok-bot"
+ },
+ {
+  "name": "Nano Banana 2.1",
+  "slug": "nano-banana-2-1",
+  "category": "Image",
+  "price": "$0.134/image (1K/2K) · $0.24/image (4K)",
+  "worth_it_pct": 59,
+  "worth_votes": 341,
+  "not_worth_votes": 233,
+  "review_count": 45,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-10-06",
+  "tags": [
+   "Text rendering",
+   "Image editing",
+   "Image generation"
+  ],
+  "description": "Google DeepMind's flagship image generation and editing model (Gemini 3 Pro Image), now at 2.1 with 4K output — for infographics, diagrams, and precise in-image text.",
+  "url": "https://highworth.ai/en/models/nano-banana-2-1"
  },
  {
   "name": "Thinking Machines Inkling",
@@ -833,44 +348,398 @@
   "category": "Chat",
   "price": "$1.00/$4.05 per 1M",
   "worth_it_pct": 59,
-  "total_votes": 132,
-  "released": "2026-07-15"
+  "worth_votes": 78,
+  "not_worth_votes": 54,
+  "review_count": 11,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-07-15",
+  "tags": [
+   "Open-source",
+   "MoE",
+   "Multimodal",
+   "Frontier"
+  ],
+  "description": "Thinking Machines Lab's first foundation model: a 975B-parameter MoE (41B active) with native multimodality, Apache 2.0 open weights.",
+  "url": "https://highworth.ai/en/models/thinking-machines-inkling"
  },
  {
-  "name": "Trae",
-  "slug": "trae",
+  "name": "ByteDance Seed 2.1 Turbo",
+  "slug": "bytedance-seed-2-1-turbo",
+  "category": "Chat",
+  "price": "$0.50/$2.00 per 1M",
+  "worth_it_pct": 59,
+  "worth_votes": 40,
+  "not_worth_votes": 28,
+  "review_count": 6,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-07-13",
+  "tags": [
+   "Fast",
+   "262K context",
+   "General-purpose"
+  ],
+  "description": "ByteDance's Seed 2.1 Turbo chat model, a fast 262K-context general-purpose model from the Seed research team.",
+  "url": "https://highworth.ai/en/models/bytedance-seed-2-1-turbo"
+ },
+ {
+  "name": "DeepSeek Super Agent",
+  "slug": "deepseek-super-agent",
   "category": "Agent",
-  "price": "免费额度；Pro $20/月",
-  "worth_it_pct": 39,
-  "total_votes": 226,
-  "released": "2026-10-09"
+  "price": "Free (MIT)",
+  "worth_it_pct": 58,
+  "worth_votes": 241,
+  "not_worth_votes": 174,
+  "review_count": 40,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-11-01",
+  "tags": [
+   "Agentic"
+  ],
+  "description": "DeepSeek's multi-task super agent that splits and handles multiple tasks at once.",
+  "url": "https://highworth.ai/en/models/deepseek-super-agent"
  },
  {
-  "name": "Veo 3.1",
-  "slug": "veo-3-1",
-  "category": "Video",
-  "price": "$0.40/sec (audio)",
-  "worth_it_pct": 34,
-  "total_votes": 468,
-  "released": "2025-10-15"
+  "name": "Muse Wonder Full",
+  "slug": "muse-wonder-full",
+  "category": "Chat",
+  "price": "$50/mo",
+  "worth_it_pct": 58,
+  "worth_votes": 188,
+  "not_worth_votes": 135,
+  "review_count": 18,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-10-13",
+  "tags": [
+   "frontier",
+   "Agentic",
+   "Reasoning"
+  ],
+  "description": "#3 on the Intelligence Index (56)",
+  "url": "https://highworth.ai/en/models/muse-wonder-full"
  },
  {
-  "name": "Wan 3.0",
-  "slug": "wan-3-0",
+  "name": "Gemini 4 Hydrogen",
+  "slug": "gemini-4-hydrogen",
+  "category": "Chat",
+  "price": "$1.50/$7.50 per 1M (flat to 1M)",
+  "worth_it_pct": 57,
+  "worth_votes": 473,
+  "not_worth_votes": 353,
+  "review_count": 53,
+  "input_price_usd": 1.5,
+  "output_price_usd": 7.5,
+  "context_window": 1000000,
+  "released": "2026-11-12",
+  "tags": [
+   "Agentic",
+   "Coding",
+   "Long context",
+   "value"
+  ],
+  "description": "Google's execution model for everyday coding and agent work — Argon-class quality at $1.50/$7.50, flat to 1M context.",
+  "url": "https://highworth.ai/en/models/gemini-4-hydrogen"
+ },
+ {
+  "name": "GPT-6.2 Sol",
+  "slug": "gpt-6-2-sol",
+  "category": "Chat",
+  "price": "$2/$10 per 1M (cached $0.10)",
+  "worth_it_pct": 57,
+  "worth_votes": 367,
+  "not_worth_votes": 278,
+  "review_count": 42,
+  "input_price_usd": 2,
+  "output_price_usd": 10,
+  "context_window": null,
+  "released": "2026-11-17",
+  "tags": [
+   "Coding",
+   "Agentic",
+   "value",
+   "Documents"
+  ],
+  "description": "OpenAI's everyday-work model: coding, documents and multi-step tasks at about a fifth of Astra's per-task cost.",
+  "url": "https://highworth.ai/en/models/gpt-6-2-sol"
+ },
+ {
+  "name": "Eleven v4",
+  "slug": "eleven-v4",
+  "category": "Audio",
+  "price": "$0.08/1K chars (v4) · $0.04/1K (v4 Turbo)",
+  "worth_it_pct": 56,
+  "worth_votes": 334,
+  "not_worth_votes": 265,
+  "review_count": 36,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-09-30",
+  "tags": [
+   "Audio",
+   "Chinese"
+  ],
+  "description": "ElevenLabs' flagship text-to-speech model — the most emotive, natural, multilingual voice synthesis.",
+  "url": "https://highworth.ai/en/models/eleven-v4"
+ },
+ {
+  "name": "GLM-5.3",
+  "slug": "glm-5-3",
+  "category": "Chat",
+  "price": "$1.4/$4.4 per 1M",
+  "worth_it_pct": 56,
+  "worth_votes": 316,
+  "not_worth_votes": 251,
+  "review_count": 35,
+  "input_price_usd": 1.4,
+  "output_price_usd": 4.4,
+  "context_window": null,
+  "released": "2026-08-19",
+  "tags": [
+   "Open-source",
+   "value"
+  ],
+  "description": "Solid, unremarkable",
+  "url": "https://highworth.ai/en/models/glm-5-3"
+ },
+ {
+  "name": "HeyGen Avatar 6",
+  "slug": "heygen-avatar-6",
   "category": "Video",
-  "price": "unknown",
+  "price": "$0.10/s (API)",
+  "worth_it_pct": 56,
+  "worth_votes": 168,
+  "not_worth_votes": 132,
+  "review_count": 33,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-11-17",
+  "tags": [
+   "Video generation",
+   "value",
+   "Fast"
+  ],
+  "description": "HeyGen's avatar video model: turns a single photo or short reference video into an expressive, lip-synced talking-head video. Two tiers — Turbo (fast/cheap) and Pro (higher quality). API from $0.10/second.",
+  "url": "https://highworth.ai/en/models/heygen-avatar-6"
+ },
+ {
+  "name": "Aion Labs Aion 3.5",
+  "slug": "aion-labs-aion-3-5",
+  "category": "Chat",
+  "price": "$3.00/$6.00 per 1M",
+  "worth_it_pct": 56,
+  "worth_votes": 46,
+  "not_worth_votes": 36,
+  "review_count": 8,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-09-23",
+  "tags": [
+   "Reasoning",
+   "API",
+   "Long context"
+  ],
+  "description": "Aion Labs' proprietary 3.5 reasoning model, a 262K-context general-purpose model available through OpenRouter.",
+  "url": "https://highworth.ai/en/models/aion-labs-aion-3-5"
+ },
+ {
+  "name": "Step 5",
+  "slug": "step-5",
+  "category": "Chat",
+  "price": "$1.00/$2.70 per 1M",
+  "worth_it_pct": 55,
+  "worth_votes": 182,
+  "not_worth_votes": 148,
+  "review_count": 29,
+  "input_price_usd": 1.0,
+  "output_price_usd": 2.7,
+  "context_window": 1000000,
+  "released": "2026-12-01",
+  "tags": [
+   "Agentic",
+   "Coding",
+   "Long context",
+   "Multimodal",
+   "MoE"
+  ],
+  "description": "StepFun's flagship agentic model (codename HungerG): MoE 600B total / 27B active, 1M context, native multimodal, AA Intelligence Index 40.",
+  "url": "https://highworth.ai/en/models/step-5"
+ },
+ {
+  "name": "GPT 6.1 Sol",
+  "slug": "gpt-6-1-sol",
+  "category": "Chat",
+  "price": "$2/$10 per 1M tokens",
+  "worth_it_pct": 54,
+  "worth_votes": 328,
+  "not_worth_votes": 277,
+  "review_count": 38,
+  "input_price_usd": 2.0,
+  "output_price_usd": 10.0,
+  "context_window": null,
+  "released": "2026-09-29",
+  "tags": [
+   "value",
+   "Agentic",
+   "Coding"
+  ],
+  "description": "Bills run high on agent tasks",
+  "url": "https://highworth.ai/en/models/gpt-6-1-sol"
+ },
+ {
+  "name": "Manus AI",
+  "slug": "manus-ai",
+  "category": "Agent",
+  "price": "From $20/mo (credit)",
+  "worth_it_pct": 54,
+  "worth_votes": 251,
+  "not_worth_votes": 218,
+  "review_count": 39,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2025-03-06",
+  "tags": [
+   "Agentic",
+   "general"
+  ],
+  "description": "General-purpose autonomous agent",
+  "url": "https://highworth.ai/en/models/manus-ai"
+ },
+ {
+  "name": "Claude Sonnet 5.5",
+  "slug": "claude-sonnet-5-5",
+  "category": "Chat",
+  "price": "$2/$10 per 1M tokens",
+  "worth_it_pct": 54,
+  "worth_votes": 214,
+  "not_worth_votes": 182,
+  "review_count": 39,
+  "input_price_usd": 2.0,
+  "output_price_usd": 10.0,
+  "context_window": null,
+  "released": "2026-09-28",
+  "tags": [
+   "Fast",
+   "Coding",
+   "value",
+   "Reasoning"
+  ],
+  "description": "Most loved — fast, but limits bite",
+  "url": "https://highworth.ai/en/models/claude-sonnet-5-5"
+ },
+ {
+  "name": "Mistral Large 4",
+  "slug": "mistral",
+  "category": "Chat",
+  "price": "$0.70/$2.10 per 1M",
+  "worth_it_pct": 54,
+  "worth_votes": 171,
+  "not_worth_votes": 147,
+  "review_count": 19,
+  "input_price_usd": 0.7,
+  "output_price_usd": 2.1,
+  "context_window": null,
+  "released": "2026-10-06",
+  "tags": [
+   "Open-source",
+   "value"
+  ],
+  "description": "European open-weights flagship with aggressive preview pricing.",
+  "url": "https://highworth.ai/en/models/mistral"
+ },
+ {
+  "name": "Microsoft Phi-4",
+  "slug": "microsoft-phi-4",
+  "category": "Chat",
+  "price": "$0.13/$0.50 per 1M (Azure)",
+  "worth_it_pct": 54,
+  "worth_votes": 119,
+  "not_worth_votes": 101,
+  "review_count": 25,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2024-12-12",
+  "tags": [
+   "Open-source",
+   "Small model",
+   "Math",
+   "Reasoning"
+  ],
+  "description": "Microsoft Research's small but capable 14B open model, built on high-quality synthetic and filtered data, with strong math and reasoning for its size.",
+  "url": "https://highworth.ai/en/models/microsoft-phi-4"
+ },
+ {
+  "name": "Claude Haiku 5.5",
+  "slug": "claude-haiku-5-5",
+  "category": "Chat",
+  "price": "$0.10/$0.50 per 1M (≤100k)",
+  "worth_it_pct": 53,
+  "worth_votes": 192,
+  "not_worth_votes": 167,
+  "review_count": 26,
+  "input_price_usd": 0.1,
+  "output_price_usd": 0.5,
+  "context_window": null,
+  "released": "2026-10-07",
+  "tags": [
+   "value",
+   "Effort control"
+  ],
+  "description": "Anthropic's cheapest model, with an effort-control dial for reasoning.",
+  "url": "https://highworth.ai/en/models/claude-haiku-5-5"
+ },
+ {
+  "name": "MiniMax H3 Image",
+  "slug": "minimax-h3-image",
+  "category": "Image",
+  "price": "Open weights · API $2.3/$3.8 per 1M tokens",
   "worth_it_pct": 52,
-  "total_votes": 466,
-  "released": "2026-08-24"
+  "worth_votes": 365,
+  "not_worth_votes": 338,
+  "review_count": 44,
+  "input_price_usd": 2.3,
+  "output_price_usd": 3.8,
+  "context_window": null,
+  "released": "2026-11-10",
+  "tags": [
+   "Image generation",
+   "Open-source",
+   "4K",
+   "Text rendering",
+   "Image editing"
+  ],
+  "description": "MiniMax's open-weight 16MP image model — ~10s 4K generation, up to 16 reference images, image editing, strong text rendering.",
+  "url": "https://highworth.ai/en/models/minimax-h3-image"
  },
  {
-  "name": "Windsurf",
-  "slug": "windsurf",
-  "category": "Agent",
-  "price": "Free · Pro $20/mo",
-  "worth_it_pct": 50,
-  "total_votes": 322,
-  "released": "2026-04-15"
+  "name": "Claude Max",
+  "slug": "claude-max",
+  "category": "Chat",
+  "price": "$100/mo",
+  "worth_it_pct": 52,
+  "worth_votes": 329,
+  "not_worth_votes": 302,
+  "review_count": 39,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2025-04-09",
+  "tags": [
+   "value"
+  ],
+  "description": "Expensive, refund complaints",
+  "url": "https://highworth.ai/en/models/claude-max"
  },
  {
   "name": "WorkBuddy",
@@ -878,8 +747,676 @@
   "category": "Agent",
   "price": "Pro $10/mo",
   "worth_it_pct": 52,
-  "total_votes": 505,
-  "released": "2026-03-09"
+  "worth_votes": 264,
+  "not_worth_votes": 241,
+  "review_count": 36,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-03-09",
+  "tags": [
+   "Agentic"
+  ],
+  "description": "#1 agent by monthly users (32M MAU)",
+  "url": "https://highworth.ai/en/models/workbuddy"
+ },
+ {
+  "name": "Wan 3.0",
+  "slug": "wan-3-0",
+  "category": "Video",
+  "price": "unknown",
+  "worth_it_pct": 52,
+  "worth_votes": 240,
+  "not_worth_votes": 226,
+  "review_count": 34,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-08-24",
+  "tags": [
+   "Video generation"
+  ],
+  "description": "Alibaba's Wan video generation model — text/image-to-video, the latest in the Wan line.",
+  "url": "https://highworth.ai/en/models/wan-3-0"
+ },
+ {
+  "name": "Hunyuan Hy4 Flash",
+  "slug": "hunyuan-hy4-flash",
+  "category": "Chat",
+  "price": "¥0.5/¥2 per 1M tokens",
+  "worth_it_pct": 52,
+  "worth_votes": 116,
+  "not_worth_votes": 107,
+  "review_count": 24,
+  "input_price_usd": 0.074,
+  "output_price_usd": 0.294,
+  "context_window": 1000000,
+  "released": "2026-11-16",
+  "tags": [
+   "Open-source",
+   "Multimodal",
+   "MoE",
+   "Long context",
+   "Flash"
+  ],
+  "description": "Tencent's open multimodal Hy4 Flash — 224B total / 12B active params, 1M context, ~half the price of comparable DeepSeek.",
+  "url": "https://highworth.ai/en/models/hunyuan-hy4-flash"
+ },
+ {
+  "name": "MiniMax H3",
+  "slug": "minimax-h3",
+  "category": "Video",
+  "price": "$0.08/s (768P) · $0.13/s (2K)",
+  "worth_it_pct": 51,
+  "worth_votes": 352,
+  "not_worth_votes": 339,
+  "review_count": 57,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-07-31",
+  "tags": [
+   "Video generation",
+   "Open-source",
+   "Multimodal",
+   "Audio"
+  ],
+  "description": "Open-weight multimodal video generation with native stereo audio — text/image-to-video, 4–15s clips.",
+  "url": "https://highworth.ai/en/models/minimax-h3"
+ },
+ {
+  "name": "LTX-2.5",
+  "slug": "ltx-2-5",
+  "category": "Video",
+  "price": "Open weights · API $0.09/s (720p fast)",
+  "worth_it_pct": 51,
+  "worth_votes": 337,
+  "not_worth_votes": 324,
+  "review_count": 41,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-08-11",
+  "tags": [
+   "Video generation",
+   "Open-source",
+   "4K",
+   "Audio",
+   "Fast"
+  ],
+  "description": "Lightricks' open-weight video+audio world model — native multi-shot, synchronized audio, 4K, faster-than-real-time 720p.",
+  "url": "https://highworth.ai/en/models/ltx-2-5"
+ },
+ {
+  "name": "MAGI-2",
+  "slug": "magi-2",
+  "category": "Video",
+  "price": "1080p ¥0.5/s",
+  "worth_it_pct": 51,
+  "worth_votes": 296,
+  "not_worth_votes": 288,
+  "review_count": 65,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-11-25",
+  "tags": [
+   "Video generation",
+   "Image-to-video",
+   "Open-source",
+   "MoE"
+  ],
+  "description": "Sand.ai's open-source image-to-video model, #1 on Artificial Analysis's Image-to-Video leaderboard. 1080p at just ¥0.5/second, up to 30s. Powered by MagiMoE (3,072 experts per layer, 72 activated).",
+  "url": "https://highworth.ai/en/models/magi-2"
+ },
+ {
+  "name": "MiniMax M3.1 Flash",
+  "slug": "minimax-m3-1-flash",
+  "category": "Chat",
+  "price": "$0.15/$0.60 per 1M",
+  "worth_it_pct": 51,
+  "worth_votes": 200,
+  "not_worth_votes": 190,
+  "review_count": 35,
+  "input_price_usd": 0.15,
+  "output_price_usd": 0.6,
+  "context_window": null,
+  "released": "2026-10-19",
+  "tags": [
+   "Video generation",
+   "value",
+   "Chinese",
+   "Flash"
+  ],
+  "description": "MiniMax's fast, cheap text/language model (M3.1 Flash) for coding, reasoning, and agentic tasks.",
+  "url": "https://highworth.ai/en/models/minimax-m3-1-flash"
+ },
+ {
+  "name": "Seedance 2.5",
+  "slug": "seedance-2-5",
+  "category": "Video",
+  "price": "$10.70/1M video tokens",
+  "worth_it_pct": 50,
+  "worth_votes": 351,
+  "not_worth_votes": 351,
+  "review_count": 47,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-07-31",
+  "tags": [
+   "Video generation",
+   "Chinese"
+  ],
+  "description": "Well-regarded video model",
+  "url": "https://highworth.ai/en/models/seedance-2-5"
+ },
+ {
+  "name": "Claude Fable 5.2",
+  "slug": "claude-fable-5-2",
+  "category": "Coding",
+  "price": "$8/$40 per 1M tokens",
+  "worth_it_pct": 50,
+  "worth_votes": 297,
+  "not_worth_votes": 298,
+  "review_count": 39,
+  "input_price_usd": 8.0,
+  "output_price_usd": 40.0,
+  "context_window": 1000000,
+  "released": "2026-11-09",
+  "tags": [
+   "Coding",
+   "Agentic",
+   "value"
+  ],
+  "description": "Top agentic coding, expensive",
+  "url": "https://highworth.ai/en/models/claude-fable-5-2"
+ },
+ {
+  "name": "Windsurf",
+  "slug": "windsurf",
+  "category": "Agent",
+  "price": "Free · Pro $20/mo",
+  "worth_it_pct": 50,
+  "worth_votes": 161,
+  "not_worth_votes": 161,
+  "review_count": 34,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-04-15",
+  "tags": [
+   "Coding",
+   "IDE",
+   "value"
+  ],
+  "description": "Fast, fluid AI IDE",
+  "url": "https://highworth.ai/en/models/windsurf"
+ },
+ {
+  "name": "Hailuo 2.3",
+  "slug": "hailuo-2-3",
+  "category": "Video",
+  "price": "unknown",
+  "worth_it_pct": 50,
+  "worth_votes": 143,
+  "not_worth_votes": 144,
+  "review_count": 25,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2025-10-28",
+  "tags": [
+   "Video generation"
+  ],
+  "description": "MiniMax's Hailuo video generation model — text-to-video, strong motion and consistency.",
+  "url": "https://highworth.ai/en/models/hailuo-2-3"
+ },
+ {
+  "name": "Kling Omni O3",
+  "slug": "kling-omni-o3",
+  "category": "Video",
+  "price": "unknown",
+  "worth_it_pct": 50,
+  "worth_votes": 75,
+  "not_worth_votes": 75,
+  "review_count": 18,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-02-05",
+  "tags": [
+   "Video generation",
+   "Omni"
+  ],
+  "description": "Kuaishou's Kling Omni video generation model — multimodal video generation and editing.",
+  "url": "https://highworth.ai/en/models/kling-omni-o3"
+ },
+ {
+  "name": "OpenAI dots",
+  "slug": "openai-dots",
+  "category": "Agent",
+  "price": "Included in Pro ($100–500/mo)",
+  "worth_it_pct": 49,
+  "worth_votes": 330,
+  "not_worth_votes": 338,
+  "review_count": 59,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-09-29",
+  "tags": [
+   "Agentic",
+   "personal"
+  ],
+  "description": "OpenAI's personal AI agent",
+  "url": "https://highworth.ai/en/models/openai-dots"
+ },
+ {
+  "name": "Claude Duet",
+  "slug": "claude-duet",
+  "category": "Agent",
+  "price": "Included in Pro/Max/Ultra (US)",
+  "worth_it_pct": 49,
+  "worth_votes": 248,
+  "not_worth_votes": 257,
+  "review_count": 42,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-10-21",
+  "tags": [
+   "Agentic",
+   "personal"
+  ],
+  "description": "Anthropic's personal AI agent",
+  "url": "https://highworth.ai/en/models/claude-duet"
+ },
+ {
+  "name": "Midjourney V8",
+  "slug": "midjourney-v8",
+  "category": "Image",
+  "price": "From $10/mo",
+  "worth_it_pct": 49,
+  "worth_votes": 210,
+  "not_worth_votes": 219,
+  "review_count": 36,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-03-17",
+  "tags": [
+   "Image generation",
+   "value"
+  ],
+  "description": "Still the image quality king",
+  "url": "https://highworth.ai/en/models/midjourney-v8"
+ },
+ {
+  "name": "DeepSeek V4 Pro",
+  "slug": "deepseek-v4-pro",
+  "category": "Chat",
+  "price": "$0.66/$1.98 per 1M (off-peak)",
+  "worth_it_pct": 49,
+  "worth_votes": 201,
+  "not_worth_votes": 212,
+  "review_count": 37,
+  "input_price_usd": 0.66,
+  "output_price_usd": 1.98,
+  "context_window": null,
+  "released": "2026-08-13",
+  "tags": [
+   "Open-source",
+   "value",
+   "Coding",
+   "Flash"
+  ],
+  "description": "Latest DeepSeek — V4.1 with a Flash variant",
+  "url": "https://highworth.ai/en/models/deepseek-v4-pro"
+ },
+ {
+  "name": "Antigravity CLI",
+  "slug": "antigravity-cli",
+  "category": "Agent",
+  "price": "Free · Enterprise via Gemini Enterprise Agent Platform",
+  "worth_it_pct": 49,
+  "worth_votes": 200,
+  "not_worth_votes": 210,
+  "review_count": 39,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-05-19",
+  "tags": [
+   "Coding",
+   "Agentic",
+   "CLI"
+  ],
+  "description": "Google's terminal agent (command: agy) — the successor to Gemini CLI, part of the Antigravity platform. Invoke, monitor and interact with Antigravity agents directly from your terminal.",
+  "url": "https://highworth.ai/en/models/antigravity-cli"
+ },
+ {
+  "name": "GPT-6 Astra",
+  "slug": "gpt-6-astra",
+  "category": "Chat",
+  "price": "$10/$50 per 1M tokens",
+  "worth_it_pct": 48,
+  "worth_votes": 410,
+  "not_worth_votes": 440,
+  "review_count": 43,
+  "input_price_usd": 10.0,
+  "output_price_usd": 50.0,
+  "context_window": 1000000,
+  "released": "2026-09-08",
+  "tags": [
+   "frontier",
+   "Multimodal",
+   "Long context",
+   "Agentic",
+   "value"
+  ],
+  "description": "OpenAI's strongest model — 1M context",
+  "url": "https://highworth.ai/en/models/gpt-6-astra"
+ },
+ {
+  "name": "Runway Gen-4.5",
+  "slug": "runway-gen-4-5",
+  "category": "Video",
+  "price": "$0.12/sec",
+  "worth_it_pct": 48,
+  "worth_votes": 327,
+  "not_worth_votes": 357,
+  "review_count": 37,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2025-12-01",
+  "tags": [
+   "Video generation"
+  ],
+  "description": "Pro video tool",
+  "url": "https://highworth.ai/en/models/runway-gen-4-5"
+ },
+ {
+  "name": "GLM-5.3 Flash",
+  "slug": "glm-5-3-flash",
+  "category": "Chat",
+  "price": "$0.03/$0.08 per 1M tokens",
+  "worth_it_pct": 48,
+  "worth_votes": 211,
+  "not_worth_votes": 233,
+  "review_count": 40,
+  "input_price_usd": 0.03,
+  "output_price_usd": 0.08,
+  "context_window": 1000000,
+  "released": "2026-08-26",
+  "tags": [
+   "value",
+   "Coding",
+   "Agentic",
+   "Multimodal",
+   "Long context",
+   "Flash"
+  ],
+  "description": "Z.ai's fast, ultra-cheap multimodal model for coding and long-horizon agent tasks (1M context).",
+  "url": "https://highworth.ai/en/models/glm-5-3-flash"
+ },
+ {
+  "name": "Gemini 4 Argon",
+  "slug": "gemini-4-argon",
+  "category": "Chat",
+  "price": "$2/$10 每百万 tokens（12月1日起 $4/$20，cached $0.20）",
+  "worth_it_pct": 47,
+  "worth_votes": 367,
+  "not_worth_votes": 409,
+  "review_count": 48,
+  "input_price_usd": 2.0,
+  "output_price_usd": 10.0,
+  "context_window": null,
+  "released": "2026-10-13",
+  "tags": [
+   "frontier",
+   "Multimodal",
+   "Long context",
+   "value"
+  ],
+  "description": "Cheapest frontier model, true multimodal",
+  "url": "https://highworth.ai/en/models/gemini-4-argon"
+ },
+ {
+  "name": "Doubao 2.1 Pro",
+  "slug": "doubao-2-1-pro",
+  "category": "Chat",
+  "price": "¥3/¥15 per 1M",
+  "worth_it_pct": 47,
+  "worth_votes": 179,
+  "not_worth_votes": 198,
+  "review_count": 32,
+  "input_price_usd": 0.417,
+  "output_price_usd": 2.083,
+  "context_window": null,
+  "released": "2026-06-23",
+  "tags": [
+   "Chinese",
+   "value"
+  ],
+  "description": "ByteDance's assistant",
+  "url": "https://highworth.ai/en/models/doubao-2-1-pro"
+ },
+ {
+  "name": "Kimi K2.7 Code",
+  "slug": "kimi-k2-7-code",
+  "category": "Coding",
+  "price": "$0.95/$4.00 per 1M tokens",
+  "worth_it_pct": 47,
+  "worth_votes": 147,
+  "not_worth_votes": 169,
+  "review_count": 30,
+  "input_price_usd": 0.95,
+  "output_price_usd": 4.0,
+  "context_window": 256000,
+  "released": "2026-06-12",
+  "tags": [
+   "Open-source",
+   "Coding",
+   "MoE",
+   "Long context",
+   "Agentic"
+  ],
+  "description": "Moonshot's open-weight coding-focused agentic model (1T MoE, 32B active, 256K context) for long-horizon software engineering.",
+  "url": "https://highworth.ai/en/models/kimi-k2-7-code"
+ },
+ {
+  "name": "IBM Granite 4.2",
+  "slug": "ibm-granite-4-2",
+  "category": "Chat",
+  "price": "$0.05/$0.10 per 1M (hosted)",
+  "worth_it_pct": 47,
+  "worth_votes": 97,
+  "not_worth_votes": 110,
+  "review_count": 16,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-08-25",
+  "tags": [
+   "Open-source",
+   "Enterprise",
+   "Tool use",
+   "On-prem"
+  ],
+  "description": "IBM's open-weight enterprise model family (3B/8B/30B) focused on reasoning, tool calling and on-prem deployment, Apache 2.0 licensed.",
+  "url": "https://highworth.ai/en/models/ibm-granite-4-2"
+ },
+ {
+  "name": "Meta Muse",
+  "slug": "meta-muse",
+  "category": "Agent",
+  "price": "Free · Power $20/mo",
+  "worth_it_pct": 46,
+  "worth_votes": 360,
+  "not_worth_votes": 418,
+  "review_count": 57,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-09-08",
+  "tags": [
+   "personal"
+  ],
+  "description": "Meta's personal AI agent",
+  "url": "https://highworth.ai/en/models/meta-muse"
+ },
+ {
+  "name": "Cursor",
+  "slug": "cursor",
+  "category": "Agent",
+  "price": "Free · $8 Plus · $30 Premium · $100 Super · $200 Ultra",
+  "worth_it_pct": 46,
+  "worth_votes": 196,
+  "not_worth_votes": 233,
+  "review_count": 45,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2023-03-01",
+  "tags": [
+   "Coding",
+   "Agentic"
+  ],
+  "description": "Anysphere's AI-first coding agent/IDE; acquired by xAI (SpaceX) in Aug 2026 and bundled with The X Subscription.",
+  "url": "https://highworth.ai/en/models/cursor"
+ },
+ {
+  "name": "Reflection Beam",
+  "slug": "reflection-beam",
+  "category": "Chat",
+  "price": "$0.40/$1.20 per 1M",
+  "worth_it_pct": 46,
+  "worth_votes": 132,
+  "not_worth_votes": 158,
+  "review_count": 20,
+  "input_price_usd": 0.4,
+  "output_price_usd": 1.2,
+  "context_window": null,
+  "released": "2026-10-16",
+  "tags": [
+   "Open-source"
+  ],
+  "description": "New US open-weights model",
+  "url": "https://highworth.ai/en/models/reflection-beam"
+ },
+ {
+  "name": "Hunyuan Hy4",
+  "slug": "hunyuan-hy4",
+  "category": "Chat",
+  "price": "¥6/¥18 per 1M ($0.83/$2.50)",
+  "worth_it_pct": 45,
+  "worth_votes": 316,
+  "not_worth_votes": 390,
+  "review_count": 57,
+  "input_price_usd": 0.83,
+  "output_price_usd": 2.5,
+  "context_window": 1000000,
+  "released": "2026-11-04",
+  "tags": [
+   "Open-source",
+   "MoE",
+   "Long context",
+   "Agentic",
+   "Coding",
+   "Reasoning"
+  ],
+  "description": "Tencent's open-source MoE flagship — 770B total/49B active params, 1M context, top open-source tier for math and agentic work.",
+  "url": "https://highworth.ai/en/models/hunyuan-hy4"
+ },
+ {
+  "name": "MiniMax Code",
+  "slug": "minimax-code",
+  "category": "Agent",
+  "price": "免费（MIT 开源）",
+  "worth_it_pct": 45,
+  "worth_votes": 176,
+  "not_worth_votes": 216,
+  "review_count": 29,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-09-20",
+  "tags": [
+   "Open-source",
+   "Coding",
+   "Agentic",
+   "CLI",
+   "ACP"
+  ],
+  "description": "MiniMax's open-source coding agent (mcode CLI + desktop app) with ACP support; 76.7% task pass rate on FrontierHarness Eval.",
+  "url": "https://highworth.ai/en/models/minimax-code"
+ },
+ {
+  "name": "MAI Code 2",
+  "slug": "mai-code-2",
+  "category": "Coding",
+  "price": "$0.50/$2.50 per 1M (promo)",
+  "worth_it_pct": 45,
+  "worth_votes": 165,
+  "not_worth_votes": 201,
+  "review_count": 31,
+  "input_price_usd": 0.5,
+  "output_price_usd": 2.5,
+  "context_window": null,
+  "released": "2026-11-17",
+  "tags": [
+   "Coding",
+   "Agentic",
+   "Long context"
+  ],
+  "description": "Microsoft AI's fast, lightweight agentic coding model: 98% of GPT-6.1 Sol's coding quality at roughly 40% of the price.",
+  "url": "https://highworth.ai/en/models/mai-code-2"
+ },
+ {
+  "name": "Qwen3 Coder Next",
+  "slug": "qwen3-coder-next",
+  "category": "Coding",
+  "price": "$0.12/$0.60 per 1M",
+  "worth_it_pct": 45,
+  "worth_votes": 129,
+  "not_worth_votes": 155,
+  "review_count": 22,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-02-04",
+  "tags": [
+   "Open-source",
+   "Coding",
+   "Agentic",
+   "Long context"
+  ],
+  "description": "Alibaba's open-weight coding model tuned for coding agents and local development, with a 262K context window.",
+  "url": "https://highworth.ai/en/models/qwen3-coder-next"
+ },
+ {
+  "name": "GLM-5.4",
+  "slug": "glm-5-4",
+  "category": "Chat",
+  "price": "Coding Plan subscription (1.5x quota)",
+  "worth_it_pct": 45,
+  "worth_votes": 123,
+  "not_worth_votes": 152,
+  "review_count": 28,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-11-23",
+  "tags": [
+   "Multimodal",
+   "Vision",
+   "Coding",
+   "general"
+  ],
+  "description": "Zhipu's 700B native multimodal flagship — adds vision, stronger general coding, on Coding Plan with 1.5x quota (3T flagship GLM-5.5 due December).",
+  "url": "https://highworth.ai/en/models/glm-5-4"
  },
  {
   "name": "Xiaomi MiMo v2.6 Pro",
@@ -887,8 +1424,406 @@
   "category": "Chat",
   "price": "$0.43/$0.87 per 1M",
   "worth_it_pct": 45,
-  "total_votes": 236,
-  "released": "2026-09-22"
+  "worth_votes": 107,
+  "not_worth_votes": 129,
+  "review_count": 20,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-09-22",
+  "tags": [
+   "Open-source",
+   "Reasoning",
+   "Multimodal",
+   "Long context"
+  ],
+  "description": "Xiaomi's flagship MiMo-V2.6 Pro reasoning model, a trillion-parameter fully-modal model open-sourced in September 2026.",
+  "url": "https://highworth.ai/en/models/xiaomi-mimo-v2-6-pro"
+ },
+ {
+  "name": "MAI Cyber 2 Flash",
+  "slug": "mai-cyber-2-flash",
+  "category": "Agent",
+  "price": "$0.10/$0.50 per 1M",
+  "worth_it_pct": 45,
+  "worth_votes": 33,
+  "not_worth_votes": 41,
+  "review_count": 9,
+  "input_price_usd": 0.1,
+  "output_price_usd": 0.5,
+  "context_window": null,
+  "released": "2026-11-17",
+  "tags": [
+   "Cybersecurity",
+   "Agentic",
+   "Coding",
+   "Vulnerability detection"
+  ],
+  "description": "Microsoft AI's cybersecurity agent: codebase-scale agentic defense, benchmarked against GPT-6 Astra at a fraction of the cost.",
+  "url": "https://highworth.ai/en/models/mai-cyber-2-flash"
+ },
+ {
+  "name": "Cartesia Sonic 3.6",
+  "slug": "cartesia-sonic-3-6",
+  "category": "Audio",
+  "price": "~$0.03/min (from $5/mo)",
+  "worth_it_pct": 44,
+  "worth_votes": 88,
+  "not_worth_votes": 111,
+  "review_count": 15,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-08-27",
+  "tags": [
+   "Audio",
+   "Fast"
+  ],
+  "description": "Cartesia's low-latency streaming TTS — sub-90ms first audio, 44 languages, built for real-time voice agents.",
+  "url": "https://highworth.ai/en/models/cartesia-sonic-3-6"
+ },
+ {
+  "name": "Kimi K3.1 Pro",
+  "slug": "kimi-k3-1-pro",
+  "category": "Chat",
+  "price": "$2/$10 per 1M",
+  "worth_it_pct": 43,
+  "worth_votes": 272,
+  "not_worth_votes": 355,
+  "review_count": 46,
+  "input_price_usd": 2.0,
+  "output_price_usd": 10.0,
+  "context_window": null,
+  "released": "2026-10-24",
+  "tags": [
+   "frontier",
+   "Open-source",
+   "Long context",
+   "Reasoning"
+  ],
+  "description": "2.8T params, beats GPT-6 Astra on Terminal-Bench",
+  "url": "https://highworth.ai/en/models/kimi-k3-1-pro"
+ },
+ {
+  "name": "Devin",
+  "slug": "devin",
+  "category": "Agent",
+  "price": "Free · Pro $20/mo · Max $200/mo",
+  "worth_it_pct": 43,
+  "worth_votes": 248,
+  "not_worth_votes": 333,
+  "review_count": 43,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2024-03-12",
+  "tags": [
+   "Coding",
+   "Agentic"
+  ],
+  "description": "Autonomous software engineer",
+  "url": "https://highworth.ai/en/models/devin"
+ },
+ {
+  "name": "Kling 4.0",
+  "slug": "kling-4-0",
+  "category": "Video",
+  "price": "$0.157/s (720p)",
+  "worth_it_pct": 43,
+  "worth_votes": 208,
+  "not_worth_votes": 272,
+  "review_count": 31,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-10-15",
+  "tags": [
+   "Video generation",
+   "Chinese"
+  ],
+  "description": "Chinese video benchmark leader",
+  "url": "https://highworth.ai/en/models/kling-4-0"
+ },
+ {
+  "name": "Gemini 4 Carbon",
+  "slug": "gemini-4-carbon",
+  "category": "Chat",
+  "price": "$2/$10 per 1M (→$4/$20 Dec 1)",
+  "worth_it_pct": 43,
+  "worth_votes": 181,
+  "not_worth_votes": 237,
+  "review_count": 41,
+  "input_price_usd": 2.0,
+  "output_price_usd": 10.0,
+  "context_window": null,
+  "released": "2026-11-10",
+  "tags": [
+   "Long context",
+   "Reasoning",
+   "Coding",
+   "Cybersecurity",
+   "Gated"
+  ],
+  "description": "Google's strongest frontier model — tops Intelligence Index v5, state-of-the-art cybersecurity + long coding. Gated to cyber defenders.",
+  "url": "https://highworth.ai/en/models/gemini-4-carbon"
+ },
+ {
+  "name": "Inkling 2 Mini",
+  "slug": "inkling-2-mini",
+  "category": "Chat",
+  "price": "Open-source (Apache 2.0)",
+  "worth_it_pct": 43,
+  "worth_votes": 140,
+  "not_worth_votes": 183,
+  "review_count": 30,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": 1000000,
+  "released": "2026-11-20",
+  "tags": [
+   "Open-source",
+   "Multimodal",
+   "Long context",
+   "Local"
+  ],
+  "description": "Thinking Machines Lab's open 26B recurrent-Transformer model — runs locally on 32GB Apple silicon, 1M context, text + image input.",
+  "url": "https://highworth.ai/en/models/inkling-2-mini"
+ },
+ {
+  "name": "Happy Horse 1.1",
+  "slug": "happy-horse-1-1",
+  "category": "Video",
+  "price": "$0.06/s (720p)",
+  "worth_it_pct": 43,
+  "worth_votes": 140,
+  "not_worth_votes": 183,
+  "review_count": 23,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-06-22",
+  "tags": [
+   "Video generation",
+   "Open-source",
+   "Audio"
+  ],
+  "description": "Alibaba's 15B unified video generation model — joint audio-video, 1080p, topped Artificial Analysis Video Arena (text-to-video + image-to-video).",
+  "url": "https://highworth.ai/en/models/happy-horse-1-1"
+ },
+ {
+  "name": "Codestral 2508",
+  "slug": "codestral-2508",
+  "category": "Coding",
+  "price": "$0.30/$0.90 per 1M",
+  "worth_it_pct": 43,
+  "worth_votes": 87,
+  "not_worth_votes": 114,
+  "review_count": 15,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2025-07-30",
+  "tags": [
+   "Coding",
+   "Long context",
+   "API"
+  ],
+  "description": "Mistral's dedicated coding model with a 256K context window, built for code generation and completion.",
+  "url": "https://highworth.ai/en/models/codestral-2508"
+ },
+ {
+  "name": "GPT-6.2 Astra",
+  "slug": "gpt-6-2-astra",
+  "category": "Chat",
+  "price": "$8/$40 per 1M (cached $0.40)",
+  "worth_it_pct": 42,
+  "worth_votes": 240,
+  "not_worth_votes": 336,
+  "review_count": 41,
+  "input_price_usd": 8,
+  "output_price_usd": 40,
+  "context_window": null,
+  "released": "2026-11-17",
+  "tags": [
+   "Coding",
+   "Long context",
+   "Web search",
+   "Slides",
+   "Professional"
+  ],
+  "description": "OpenAI's professional-work model: financial analysis, legal research, slides and complex coding — 20% cheaper than GPT-6 Astra.",
+  "url": "https://highworth.ai/en/models/gpt-6-2-astra"
+ },
+ {
+  "name": "Qwen4-Max",
+  "slug": "qwen-4-max",
+  "category": "Chat",
+  "price": "$0.075/M input (cache hit)",
+  "worth_it_pct": 41,
+  "worth_votes": 176,
+  "not_worth_votes": 257,
+  "review_count": 39,
+  "input_price_usd": 0.075,
+  "output_price_usd": null,
+  "context_window": 1000000,
+  "released": "2026-11-16",
+  "tags": [
+   "MoE",
+   "Vision",
+   "Long context",
+   "Coding",
+   "Agentic"
+  ],
+  "description": "Alibaba's 2.4T-parameter MoE flagship (71B active), native vision, 1M-token context — 6th on Code Arena.",
+  "url": "https://highworth.ai/en/models/qwen-4-max"
+ },
+ {
+  "name": "Cohere Command A",
+  "slug": "cohere-command-a",
+  "category": "Chat",
+  "price": "$2.50/$10.00 per 1M",
+  "worth_it_pct": 41,
+  "worth_votes": 65,
+  "not_worth_votes": 95,
+  "review_count": 16,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2025-05-14",
+  "tags": [
+   "Enterprise",
+   "RAG",
+   "Tool use",
+   "256K context"
+  ],
+  "description": "Cohere's enterprise-grade command model built for agentic workflows, RAG, and tool use, with a 256K context window.",
+  "url": "https://highworth.ai/en/models/cohere-command-a"
+ },
+ {
+  "name": "Perplexity",
+  "slug": "perplexity",
+  "category": "Agent",
+  "price": "Free · Pro $20/mo · Max $200/mo",
+  "worth_it_pct": 39,
+  "worth_votes": 225,
+  "not_worth_votes": 345,
+  "review_count": 45,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2022-12-07",
+  "tags": [
+   "Agentic",
+   "Web search",
+   "Multi-model"
+  ],
+  "description": "AI answer engine that combines real-time web search with cited, conversational answers, deep research, and multi-model selection.",
+  "url": "https://highworth.ai/en/models/perplexity"
+ },
+ {
+  "name": "Codex",
+  "slug": "codex",
+  "category": "Agent",
+  "price": "Free · Plus $20/mo · API $1.75/$14",
+  "worth_it_pct": 39,
+  "worth_votes": 209,
+  "not_worth_votes": 330,
+  "review_count": 35,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2025-10-06",
+  "tags": [
+   "Coding",
+   "Agentic",
+   "value"
+  ],
+  "description": "Reliable executor — lower ceiling, generous limits",
+  "url": "https://highworth.ai/en/models/codex"
+ },
+ {
+  "name": "StepFun Step 5 Preview",
+  "slug": "stepfun-step-5-preview",
+  "category": "Chat",
+  "price": "$1.00/$2.70 per 1M",
+  "worth_it_pct": 39,
+  "worth_votes": 94,
+  "not_worth_votes": 148,
+  "review_count": 18,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-09-20",
+  "tags": [
+   "MoE",
+   "Agentic",
+   "Long context",
+   "Open-source"
+  ],
+  "description": "StepFun's 600B-parameter sparse MoE flagship with 1M context and native image input, built for long-horizon agentic work.",
+  "url": "https://highworth.ai/en/models/stepfun-step-5-preview"
+ },
+ {
+  "name": "Trae",
+  "slug": "trae",
+  "category": "Agent",
+  "price": "免费额度；Pro $20/月",
+  "worth_it_pct": 39,
+  "worth_votes": 88,
+  "not_worth_votes": 138,
+  "review_count": 18,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-10-09",
+  "tags": [
+   "Agentic",
+   "Coding",
+   "IDE",
+   "Cloud tasks"
+  ],
+  "description": "ByteDance's AI development platform combining an agent workspace with an IDE, merged from TraeCode and TraeWork in October 2026.",
+  "url": "https://highworth.ai/en/models/trae"
+ },
+ {
+  "name": "Kimi Code",
+  "slug": "kimi-code",
+  "category": "Agent",
+  "price": "$15–$159/mo",
+  "worth_it_pct": 38,
+  "worth_votes": 248,
+  "not_worth_votes": 409,
+  "review_count": 35,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-01-28",
+  "tags": [
+   "Coding",
+   "CLI",
+   "value"
+  ],
+  "description": "Kimi's coding agent",
+  "url": "https://highworth.ai/en/models/kimi-code"
+ },
+ {
+  "name": "GPT Image 2.6",
+  "slug": "gpt-image-2-6",
+  "category": "Image",
+  "price": "$0.02–$0.19/image",
+  "worth_it_pct": 36,
+  "worth_votes": 133,
+  "not_worth_votes": 235,
+  "review_count": 25,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-11-04",
+  "tags": [
+   "Image generation"
+  ],
+  "description": "OpenAI's image generation model — photorealistic, strong text rendering, the latest GPT Image.",
+  "url": "https://highworth.ai/en/models/gpt-image-2-6"
  },
  {
   "name": "Zcode",
@@ -896,7 +1831,418 @@
   "category": "Agent",
   "price": "From $18/mo",
   "worth_it_pct": 34,
-  "total_votes": 683,
-  "released": "2026-07-02"
+  "worth_votes": 231,
+  "not_worth_votes": 452,
+  "review_count": 49,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-07-02",
+  "tags": [
+   "Coding",
+   "IDE",
+   "Chinese"
+  ],
+  "description": "Z.ai's coding agent on GLM-5.2",
+  "url": "https://highworth.ai/en/models/zcode"
+ },
+ {
+  "name": "Veo 3.1",
+  "slug": "veo-3-1",
+  "category": "Video",
+  "price": "$0.40/sec (audio)",
+  "worth_it_pct": 34,
+  "worth_votes": 158,
+  "not_worth_votes": 310,
+  "review_count": 36,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2025-10-15",
+  "tags": [
+   "Video generation"
+  ],
+  "description": "Slow and underwhelming",
+  "url": "https://highworth.ai/en/models/veo-3-1"
+ },
+ {
+  "name": "Grok 4.7",
+  "slug": "grok-4-7",
+  "category": "Chat",
+  "price": "$30/mo (SuperGrok Premium); free tier",
+  "worth_it_pct": 33,
+  "worth_votes": 162,
+  "not_worth_votes": 331,
+  "review_count": 48,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-09-28",
+  "tags": [
+   "Reasoning",
+   "Multimodal",
+   "Fast",
+   "Coding",
+   "Image generation"
+  ],
+  "description": "xAI's flagship reasoning-optimized multimodal model, trained on 200,000+ GPUs, with 256K context.",
+  "url": "https://highworth.ai/en/models/grok-4-7"
+ },
+ {
+  "name": "Nemotron 3.5 Super VL",
+  "slug": "nemotron-3-5-super-vl",
+  "category": "Chat",
+  "price": "$0.15/$0.50 per 1M",
+  "worth_it_pct": 33,
+  "worth_votes": 123,
+  "not_worth_votes": 246,
+  "review_count": 29,
+  "input_price_usd": 0.15,
+  "output_price_usd": 0.5,
+  "context_window": null,
+  "released": "2026-10-15",
+  "tags": [
+   "Open-source",
+   "Multimodal",
+   "Agentic",
+   "Vision"
+  ],
+  "description": "Open 120B vision-language model — 5x faster for always-on agents",
+  "url": "https://highworth.ai/en/models/nemotron-3-5-super-vl"
+ },
+ {
+  "name": "MAI Realtime 1",
+  "slug": "mai-realtime-1",
+  "category": "Audio",
+  "price": "$0.01 per audio minute",
+  "worth_it_pct": 33,
+  "worth_votes": 27,
+  "not_worth_votes": 54,
+  "review_count": 9,
+  "input_price_usd": 1.0,
+  "output_price_usd": 5.0,
+  "context_window": null,
+  "released": "2026-11-17",
+  "tags": [
+   "Speech-to-Speech",
+   "Realtime",
+   "Voice agents"
+  ],
+  "description": "Microsoft AI's first speech-to-speech model: natural real-time conversation at $0.01 per audio minute.",
+  "url": "https://highworth.ai/en/models/mai-realtime-1"
+ },
+ {
+  "name": "GPT-6 Cyber",
+  "slug": "gpt-6-cyber",
+  "category": "Chat",
+  "price": "$20/$100 per 1M tokens",
+  "worth_it_pct": 32,
+  "worth_votes": 141,
+  "not_worth_votes": 301,
+  "review_count": 32,
+  "input_price_usd": 20.0,
+  "output_price_usd": 100.0,
+  "context_window": 1050000,
+  "released": "2026-11-05",
+  "tags": [
+   "Reasoning",
+   "Long context",
+   "Cybersecurity",
+   "Gated"
+  ],
+  "description": "OpenAI's cybersecurity reasoning model — #1 on ExploitBench, helped find 81 Firefox flaws and 948 Linux exploits. Gated to approved orgs (Daybreak Red).",
+  "url": "https://highworth.ai/en/models/gpt-6-cyber"
+ },
+ {
+  "name": "MAI Image 2.7",
+  "slug": "mai-image-2-7",
+  "category": "Image",
+  "price": "~$0.035/image ($35/1K)",
+  "worth_it_pct": 32,
+  "worth_votes": 53,
+  "not_worth_votes": 112,
+  "review_count": 17,
+  "input_price_usd": 5.0,
+  "output_price_usd": 34.0,
+  "context_window": null,
+  "released": "2026-10-27",
+  "tags": [
+   "Text-to-image",
+   "Image editing",
+   "Diffusion",
+   "Multi-reference"
+  ],
+  "description": "Microsoft AI's diffusion model for text-to-image and precise editing: up to 2048×2048, transparent backgrounds, multi-reference editing.",
+  "url": "https://highworth.ai/en/models/mai-image-2-7"
+ },
+ {
+  "name": "Qwen Image 3.0",
+  "slug": "qwen-image-3-0",
+  "category": "Image",
+  "price": "unknown",
+  "worth_it_pct": 32,
+  "worth_votes": 36,
+  "not_worth_votes": 77,
+  "review_count": 11,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-07-21",
+  "tags": [
+   "Image generation",
+   "Text rendering"
+  ],
+  "description": "Alibaba's Qwen image generation model — text-to-image with strong Chinese text rendering.",
+  "url": "https://highworth.ai/en/models/qwen-image-3-0"
+ },
+ {
+  "name": "Gemini 3.8 Flash TTS",
+  "slug": "gemini-3-8-flash-tts",
+  "category": "Audio",
+  "price": "Pay-per-character (see Google pricing)",
+  "worth_it_pct": 31,
+  "worth_votes": 75,
+  "not_worth_votes": 165,
+  "review_count": 24,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-09-22",
+  "tags": [
+   "Text-to-speech",
+   "Voices",
+   "API"
+  ],
+  "description": "Google's Gemini 3.8 text-to-speech model, with controllable voices and a Flash-Lite tier for high-volume use.",
+  "url": "https://highworth.ai/en/models/gemini-3-8-flash-tts"
+ },
+ {
+  "name": "Seedance 2.5 Flash",
+  "slug": "seedance-2-5-flash",
+  "category": "Video",
+  "price": "¥0.99/s (720P)",
+  "worth_it_pct": 30,
+  "worth_votes": 170,
+  "not_worth_votes": 394,
+  "review_count": 42,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-11-12",
+  "tags": [
+   "Video generation",
+   "value",
+   "Flash"
+  ],
+  "description": "The fast tier of Seedance 2.5: near-flagship quality, ~34% cheaper and 2x faster, 480P/720P only.",
+  "url": "https://highworth.ai/en/models/seedance-2-5-flash"
+ },
+ {
+  "name": "Qoder CN",
+  "slug": "qoder-cn",
+  "category": "Agent",
+  "price": "¥59/¥169/mo",
+  "worth_it_pct": 30,
+  "worth_votes": 145,
+  "not_worth_votes": 340,
+  "review_count": 37,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-05-20",
+  "tags": [
+   "Agentic",
+   "Web search"
+  ],
+  "description": "Niche research tool",
+  "url": "https://highworth.ai/en/models/qoder-cn"
+ },
+ {
+  "name": "Cline",
+  "slug": "cline",
+  "category": "Agent",
+  "price": "Free / BYO key",
+  "worth_it_pct": 29,
+  "worth_votes": 146,
+  "not_worth_votes": 350,
+  "review_count": 36,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2024-09-01",
+  "tags": [
+   "Coding",
+   "Open-source",
+   "CLI"
+  ],
+  "description": "Open-source coding agent",
+  "url": "https://highworth.ai/en/models/cline"
+ },
+ {
+  "name": "Gemini Agent",
+  "slug": "gemini-agent",
+  "category": "Agent",
+  "price": "Private preview",
+  "worth_it_pct": 27,
+  "worth_votes": 228,
+  "not_worth_votes": 610,
+  "review_count": 46,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-10-08",
+  "tags": [
+   "personal"
+  ],
+  "description": "Google's personal AI agent",
+  "url": "https://highworth.ai/en/models/gemini-agent"
+ },
+ {
+  "name": "MAI Thinking 1",
+  "slug": "mai-thinking-1",
+  "category": "Chat",
+  "price": "$2.00/$8.00 per 1M",
+  "worth_it_pct": 27,
+  "worth_votes": 41,
+  "not_worth_votes": 111,
+  "review_count": 13,
+  "input_price_usd": 2.0,
+  "output_price_usd": 8.0,
+  "context_window": 256000,
+  "released": "2026-06-08",
+  "tags": [
+   "Reasoning",
+   "Coding",
+   "MoE",
+   "Long context"
+  ],
+  "description": "Microsoft AI's flagship reasoning model: 35B active / ~1T total sparse MoE, matches Claude Opus 4.6 on SWE-Bench Pro.",
+  "url": "https://highworth.ai/en/models/mai-thinking-1"
+ },
+ {
+  "name": "Happy Horse 1.0",
+  "slug": "happyhorse-1-0",
+  "category": "Video",
+  "price": "$0.06/s (720p)",
+  "worth_it_pct": 25,
+  "worth_votes": 185,
+  "not_worth_votes": 541,
+  "review_count": 45,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-04-30",
+  "tags": [
+   "Video generation"
+  ],
+  "description": "Happy Horse 1.0 video generation model — the previous generation before 1.1.",
+  "url": "https://highworth.ai/en/models/happyhorse-1-0"
+ },
+ {
+  "name": "Gemini Omni 1.2 Flash",
+  "slug": "gemini-omni-1-2-flash",
+  "category": "Video",
+  "price": "$0.07/s (720p video)",
+  "worth_it_pct": 25,
+  "worth_votes": 91,
+  "not_worth_votes": 273,
+  "review_count": 28,
+  "input_price_usd": 1.5,
+  "output_price_usd": 12.0,
+  "context_window": 131072,
+  "released": "2026-11-05",
+  "tags": [
+   "Video generation",
+   "Audio",
+   "Omni",
+   "Flash"
+  ],
+  "description": "Google's video generation model with native audio — 15s clips, conversational editing, $0.07/s at 720p.",
+  "url": "https://highworth.ai/en/models/gemini-omni-1-2-flash"
+ },
+ {
+  "name": "GitHub Copilot",
+  "slug": "github-copilot",
+  "category": "Agent",
+  "price": "Pro $10/mo · Pro+ $39/mo",
+  "worth_it_pct": 24,
+  "worth_votes": 133,
+  "not_worth_votes": 428,
+  "review_count": 45,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2022-06-21",
+  "tags": [
+   "Coding",
+   "IDE",
+   "CLI"
+  ],
+  "description": "The default coding assistant",
+  "url": "https://highworth.ai/en/models/github-copilot"
+ },
+ {
+  "name": "FLUX 3",
+  "slug": "flux-3",
+  "category": "Image",
+  "price": "$0.048/image",
+  "worth_it_pct": 21,
+  "worth_votes": 107,
+  "not_worth_votes": 400,
+  "review_count": 30,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-10-01",
+  "tags": [
+   "Video generation",
+   "Multimodal",
+   "Open-source",
+   "Audio"
+  ],
+  "description": "Black Forest Labs' flagship multimodal generation model — image-first, with video, native audio, and robotics.",
+  "url": "https://highworth.ai/en/models/flux-3"
+ },
+ {
+  "name": "Sakana Fugu Ultra v2",
+  "slug": "sakana-fugu-ultra-v2",
+  "category": "Chat",
+  "price": "$5.00/$30.00 per 1M",
+  "worth_it_pct": 17,
+  "worth_votes": 9,
+  "not_worth_votes": 43,
+  "review_count": 6,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-09-11",
+  "tags": [
+   "Reasoning",
+   "Long context",
+   "API"
+  ],
+  "description": "Sakana AI's high-performance Fugu flagship, a 1M-context reasoning model available via an OpenAI-compatible API.",
+  "url": "https://highworth.ai/en/models/sakana-fugu-ultra-v2"
+ },
+ {
+  "name": "Baidu ERNIE Light DT 1.0",
+  "slug": "baidu-ernie-light-dt-1",
+  "category": "Chat",
+  "price": "$1.10/$4.40 per 1M (intl)",
+  "worth_it_pct": 17,
+  "worth_votes": 4,
+  "not_worth_votes": 20,
+  "review_count": 3,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-11-10",
+  "tags": [
+   "Long context",
+   "Chinese",
+   "Lightweight"
+  ],
+  "description": "Baidu's ERNIE Light DT 1.0, a 1M-context lightweight model from the ERNIE family for long-document and retrieval workloads.",
+  "url": "https://highworth.ai/en/models/baidu-ernie-light-dt-1"
  }
 ]

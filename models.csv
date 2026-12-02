@@ -1,101 +1,107 @@
-name,slug,category,price,worth_it_pct,total_votes,released
-Aion Labs Aion 3.5,aion-labs-aion-3-5,Chat,$3.00/$6.00 per 1M,56,82,2026-09-23
-Antigravity CLI,antigravity-cli,Agent,Free · Enterprise via Gemini Enterprise Agent Platform,49,410,2026-05-19
-Baidu ERNIE 5.5 Flash Preview,baidu-ernie-5-5-flash-preview,Chat,$0.28/$1.13 每百万 tokens (cached $0.028),0,0,2026-11-10
-Baidu ERNIE Light DT 1.0,baidu-ernie-light-dt-1,Chat,$1.10/$4.40 per 1M (intl),17,24,2026-11-10
-ByteDance Seed 2.1 Turbo,bytedance-seed-2-1-turbo,Chat,$0.50/$2.00 per 1M,59,68,2026-07-13
-Cartesia Sonic 3.6,cartesia-sonic-3-6,Audio,~$0.03/min (from $5/mo),44,199,2026-08-27
-Claude Code,claude-code,Agent,Included in Pro/Max/Ultra,61,357,2025-05-22
-Claude Duet,claude-duet,Agent,Included in Pro/Max/Ultra (US),49,505,2026-10-21
-Claude Fable 5.2,claude-fable-5-2,Coding,$8/$40 per 1M tokens,50,595,2026-11-09
-Claude Haiku 5.5,claude-haiku-5-5,Chat,$0.10/$0.50 per 1M (≤100k),53,359,2026-10-07
-Claude Max,claude-max,Chat,$100/mo,52,631,2025-04-09
-Claude Opus 5.5,claude-opus-5-5,Chat,$4/$20 per 1M tokens,63,733,2026-09-22
-Claude Sonnet 5.5,claude-sonnet-5-5,Chat,$2/$10 per 1M tokens,54,396,2026-09-28
-Cline,cline,Agent,Free / BYO key,29,496,2024-09-01
-Codestral 2508,codestral-2508,Coding,$0.30/$0.90 per 1M,43,201,2025-07-30
-Codex,codex,Agent,Free · Plus $20/mo · API $1.75/$14,39,539,2025-10-06
-Cohere Command A,cohere-command-a,Chat,$2.50/$10.00 per 1M,41,160,2025-05-14
-Cohere Embed 4,cohere-embed-4,Retrieval,$0.12/1M tokens,65,131,2025-04-15
-Cohere Embed 5,cohere-embed-5,Retrieval,$0.08/1M tokens (Fast),72,78,2026-09-30
-Cohere Rerank 5,cohere-rerank-5,Retrieval,$2/1K searches,64,202,2026-10-21
-Cursor,cursor,Agent,Free · $8 Plus · $30 Premium · $100 Super · $200 Ultra,46,429,2023-03-01
-DeepSeek Harness,deepseek-harness,Agent,Free (open-source),73,483,2026-01-15
-DeepSeek Super Agent,deepseek-super-agent,Agent,Free (MIT),58,415,2026-11-01
-DeepSeek V4 Pro,deepseek-v4-pro,Chat,$0.66/$1.98 per 1M (off-peak),49,413,2026-08-13
-DeepSeek V4.1 Flash,deepseek-v4-1-flash,Chat,$0.15/$0.60 per 1M,64,363,2026-09-10
-Devin,devin,Agent,Free · Pro $20/mo · Max $200/mo,43,581,2024-03-12
-Doubao 2.1 Pro,doubao-2-1-pro,Chat,¥3/¥15 per 1M,47,377,2026-06-23
-Eleven v4,eleven-v4,Audio,$0.08/1K chars (v4) · $0.04/1K (v4 Turbo),56,599,2026-09-30
-FLUX 3,flux-3,Image,$0.048/image,21,507,2026-10-01
-Gemini 3.8 Flash TTS,gemini-3-8-flash-tts,Audio,Pay-per-character (see Google pricing),31,240,2026-09-22
-Gemini 4 Argon,gemini-4-argon,Chat,$2/$10 每百万 tokens（12月1日起 $4/$20，cached $0.20）,47,776,2026-10-13
-Gemini 4 Carbon,gemini-4-carbon,Chat,$2/$10 per 1M (→$4/$20 Dec 1),43,418,2026-11-10
-Gemini 4 Hydrogen,gemini-4-hydrogen,Chat,$1.50/$7.50 per 1M (flat to 1M),57,826,2026-11-12
-Gemini 4 Neon,gemini-4-neon,Chat,$3/$15 per 1M (cached $0.15),66,865,2026-11-19
-Gemini Agent,gemini-agent,Agent,Private preview,27,838,2026-10-08
-Gemini Omni 1.2 Flash,gemini-omni-1-2-flash,Video,$0.07/s (720p video),25,364,2026-11-05
-GitHub Copilot,github-copilot,Agent,Pro $10/mo · Pro+ $39/mo,24,561,2022-06-21
-GLM-5.3,glm-5-3,Chat,$1.4/$4.4 per 1M,56,567,2026-08-19
-GLM-5.3 Flash,glm-5-3-flash,Chat,$0.03/$0.08 per 1M tokens,48,444,2026-08-26
-GLM-5.4,glm-5-4,Chat,Coding Plan subscription (1.5x quota),45,275,2026-11-23
-GPT 6.1 Sol,gpt-6-1-sol,Chat,$2/$10 per 1M tokens,54,605,2026-09-29
-GPT Image 2.6,gpt-image-2-6,Image,$0.02–$0.19/image,36,368,2026-11-04
-GPT-6 Astra,gpt-6-astra,Chat,$10/$50 per 1M tokens,48,850,2026-09-08
-GPT-6 Cyber,gpt-6-cyber,Chat,$20/$100 per 1M tokens,32,442,2026-11-05
-GPT-6.1 Terra,gpt-6-1-terra,Chat,$1/$5 per 1M tokens,61,511,2026-10-26
-GPT-6.2 Astra,gpt-6-2-astra,Chat,$8/$40 per 1M (cached $0.40),42,576,2026-11-17
-GPT-6.2 Sol,gpt-6-2-sol,Chat,$2/$10 per 1M (cached $0.10),57,645,2026-11-17
-Grok 4.7,grok-4-7,Chat,$30/mo (SuperGrok Premium); free tier,33,493,2026-09-28
-Grok Bot,grok-bot,Agent,Included with SuperGrok ($30/mo),60,290,2026-11-11
-Hailuo 2.3,hailuo-2-3,Video,unknown,50,287,2025-10-28
-Happy Horse 1.0,happyhorse-1-0,Video,$0.06/s (720p),25,726,2026-04-30
-Happy Horse 1.1,happy-horse-1-1,Video,$0.06/s (720p),43,323,2026-06-22
-HeyGen Avatar 6,heygen-avatar-6,Video,$0.10/s (API),56,300,2026-11-17
-Hunyuan Hy4,hunyuan-hy4,Chat,¥6/¥18 per 1M ($0.83/$2.50),45,706,2026-11-04
-Hunyuan Hy4 Flash,hunyuan-hy4-flash,Chat,¥0.5/¥2 per 1M tokens,52,223,2026-11-16
-IBM Granite 4.2,ibm-granite-4-2,Chat,$0.05/$0.10 per 1M (hosted),47,207,2026-08-25
-Inkling 2 Mini,inkling-2-mini,Chat,Open-source (Apache 2.0),43,323,2026-11-20
-Kimi Code,kimi-code,Agent,$15–$159/mo,38,657,2026-01-28
-Kimi K2.7 Code,kimi-k2-7-code,Coding,$0.95/$4.00 per 1M tokens,47,316,2026-06-12
-Kimi K3.1 Pro,kimi-k3-1-pro,Chat,$2/$10 per 1M,43,627,2026-10-24
-Kling 4.0,kling-4-0,Video,$0.157/s (720p),43,480,2026-10-15
-Kling Omni O3,kling-omni-o3,Video,unknown,50,150,2026-02-05
-LTX-2.5,ltx-2-5,Video,Open weights · API $0.09/s (720p fast),51,661,2026-08-11
-MAGI-2,magi-2,Video,1080p ¥0.5/s,51,584,2026-11-25
-Manus AI,manus-ai,Agent,From $20/mo (credit),54,469,2025-03-06
-Meta Muse,meta-muse,Agent,Free · Power $20/mo,46,778,2026-09-08
-Microsoft Phi-4,microsoft-phi-4,Chat,$0.13/$0.50 per 1M (Azure),54,220,2024-12-12
-Midjourney V8,midjourney-v8,Image,From $10/mo,49,429,2026-03-17
-MiniMax H3,minimax-h3,Video,$0.08/s (768P) · $0.13/s (2K),51,691,2026-07-31
-MiniMax H3 Image,minimax-h3-image,Image,Open weights · API $2.3/$3.8 per 1M tokens,52,703,2026-11-10
-MiniMax M3.1 Flash,minimax-m3-1-flash,Chat,$0.15/$0.60 per 1M,51,390,2026-10-19
-MiniMax Speech 2.8,minimax-speech-2-8,Audio,¥3.5/10K chars,71,560,2026-01-23
-Mistral Large 4,mistral,Chat,$0.70/$2.10 per 1M,54,318,2026-10-06
-Muse Wonder Full,muse-wonder-full,Chat,$50/mo,58,323,2026-10-13
-Nano Banana 2.1,nano-banana-2-1,Image,$0.134/image (1K/2K) · $0.24/image (4K),59,574,2026-10-06
-Nemotron 3.5 Super VL,nemotron-3-5-super-vl,Chat,$0.15/$0.50 per 1M,33,369,2026-10-15
-OpenAI dots,openai-dots,Agent,Included in Pro ($100–500/mo),49,668,2026-09-29
-Perplexity,perplexity,Agent,Free · Pro $20/mo · Max $200/mo,39,570,2022-12-07
-Qoder CN,qoder-cn,Agent,¥59/¥169/mo,30,485,2026-05-20
-Qwen 3.8 Flash,qwen-3-8-flash,Chat,$0.11 / $0.38 per 1M tokens,70,502,2026-08-26
-Qwen 3.8 Max,qwen-3-8-max,Chat,$2/$6 per 1M tokens,65,334,2026-08-03
-Qwen Image 3.0,qwen-image-3-0,Image,unknown,32,113,2026-07-21
-Qwen3 Coder Next,qwen3-coder-next,Coding,$0.12/$0.60 per 1M,45,284,2026-02-04
-Qwen4-Max,qwen-4-max,Chat,$0.075/M input (cache hit),41,433,2026-11-16
-Reflection Beam,reflection-beam,Chat,$0.40/$1.20 per 1M,46,290,2026-10-16
-Runway Gen-4.5,runway-gen-4-5,Video,$0.12/sec,48,684,2025-12-01
-Sakana Fugu Ultra v2,sakana-fugu-ultra-v2,Chat,$5.00/$30.00 per 1M,17,52,2026-09-11
-Seedance 2.5,seedance-2-5,Video,$10.70/1M video tokens,50,702,2026-07-31
-Seedance 2.5 Flash,seedance-2-5-flash,Video,¥0.99/s (720P),30,564,2026-11-12
-Seedream 4.0,seedream-4-0,Image,$0.03/image,66,249,2025-09-09
-Seedream 5.5,seedream-5-5,Image,$0.03/image,68,308,2026-11-09
-StepFun Step 5 Preview,stepfun-step-5-preview,Chat,$1.00/$2.70 per 1M,39,242,2026-09-20
-Thinking Machines Inkling,thinking-machines-inkling,Chat,$1.00/$4.05 per 1M,59,132,2026-07-15
-Trae,trae,Agent,免费额度；Pro $20/月,39,226,2026-10-09
-Veo 3.1,veo-3-1,Video,$0.40/sec (audio),34,468,2025-10-15
-Wan 3.0,wan-3-0,Video,unknown,52,466,2026-08-24
-Windsurf,windsurf,Agent,Free · Pro $20/mo,50,322,2026-04-15
-WorkBuddy,workbuddy,Agent,Pro $10/mo,52,505,2026-03-09
-Xiaomi MiMo v2.6 Pro,xiaomi-mimo-v2-6-pro,Chat,$0.43/$0.87 per 1M,45,236,2026-09-22
-Zcode,zcode,Agent,From $18/mo,34,683,2026-07-02
+name,slug,category,price,worth_pct,worth_votes,not_worth_votes,reviews,input_price_usd,output_price_usd,context_window,released,tags,description,url
+DeepSeek Harness,deepseek-harness,Agent,Free (open-source),73,352,131,45,,,,2026-01-15,Open-source; CLI; framework,Open-source agent framework — everything is a plugin,https://deepseek-harness.github.io/deepseek-harness/en/guide/quickstart
+Cohere Embed 5,cohere-embed-5,Retrieval,$0.08/1M tokens (Fast),72,56,22,7,,,,2026-09-30,Embeddings; Multimodal; RAG; Enterprise,"Cohere's frontier multimodal embedding family (Pro and Fast tiers), with major gains over Embed 4 on visually rich documents, financial filings, parsed PDFs and code.",https://cohere.com/blog/embed-5
+MiniMax Speech 2.8,minimax-speech-2-8,Audio,¥3.5/10K chars,71,399,161,31,,,,2026-01-23,Audio; Chinese,"MiniMax's TTS voice model — high-fidelity cloning, studio-grade expression, first-class Asian language support.",https://www.minimax.io/news/minimax-speech-28
+Qwen 3.8 Flash,qwen-3-8-flash,Chat,$0.11 / $0.38 per 1M tokens,70,352,150,47,0.11,0.38,1000000,2026-08-26,Open-source; Multimodal; Long context; value; Coding; Agentic; Flash,"Alibaba's fast, cheap open-weight multimodal model (Qwen 3.8 family) with 1M context, deep thinking, and agentic coding — the budget Flash sibling to Qwen 3.8 Max.",https://www.qwencloud.com/models/qwen3.8-flash
+Seedream 5.5,seedream-5-5,Image,$0.03/image,68,209,99,28,,,,2026-11-09,Image generation; Image editing; Text rendering; 4K,"ByteDance's flagship image model — unified text-to-image + image editing, up to 4K, strong character consistency.",https://seedreamimage.com
+Gemini 4 Neon,gemini-4-neon,Chat,$3/$15 per 1M (cached $0.15),66,567,298,48,3,15,1000000,2026-11-19,Multimodal; Long context; Coding; Fast,"Google's fast Gemini 4 reasoning model for software engineering, knowledge work and science — multimodal, 1M context.",https://ai.google.dev/gemini-api/docs/whats-new-gemini-4-neon
+Seedream 4.0,seedream-4-0,Image,$0.03/image,66,164,85,18,,,,2025-09-09,Image generation,ByteDance's Seedream 4.0 image generation model — the previous generation before 5.5.,https://seedreamimage.com
+Qwen 3.8 Max,qwen-3-8-max,Chat,$2/$6 per 1M tokens,65,217,117,28,2.0,6.0,1000000,2026-08-03,MoE; Multimodal; Long context; Coding; Open-source,"Alibaba's flagship 2.4T-parameter MoE model (95B active) with a 1M-token context, native image/video understanding, and strong agentic coding; first Max-class Qwen with open weights.",https://www.qwencloud.com/models/qwen3.8-max
+Cohere Embed 4,cohere-embed-4,Retrieval,$0.12/1M tokens,65,85,46,10,,,,2025-04-15,Embeddings; Multimodal; RAG,"Cohere's multimodal embedding model, generating embeddings from text, images, or both in a single API call.",https://cohere.com/embed
+DeepSeek V4.1 Flash,deepseek-v4-1-flash,Chat,$0.15/$0.60 per 1M,64,232,131,46,0.15,0.6,,2026-09-10,Open-source; Flash,DeepSeek's open 485B-parameter Flash variant of V4.1.,https://api-docs.deepseek.com/quick_start/pricing/
+Cohere Rerank 5,cohere-rerank-5,Retrieval,$2/1K searches,64,130,72,23,,,,2026-10-21,Web search; RAG; enterprise,Cohere's reranking model for RAG relevance and enterprise search — now at Rerank 5 (pro/fast).,https://cohere.com/pricing
+Claude Opus 5.5,claude-opus-5-5,Chat,$4/$20 per 1M tokens,63,465,268,53,4.0,20.0,,2026-09-22,frontier; Coding; Agentic; Reasoning,"Best core correctness on coding, 40% cheaper than Opus 5",https://platform.claude.com/docs/en/about-claude/pricing
+GPT-6.1 Terra,gpt-6-1-terra,Chat,$1/$5 per 1M tokens,61,314,197,38,1.0,5.0,,2026-10-26,value; Vision; Agentic,OpenAI's budget mid-tier model at half the price of Sol — fast on vision and computer use.,https://developers.openai.com/api/docs/pricing
+Claude Code,claude-code,Agent,Included in Pro/Max/Ultra,61,216,141,45,,,,2025-05-22,Coding; CLI; Agentic; frontier,Highest quality — but hits rate limits mid-session,https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-max-or-ultra-plan
+Grok Bot,grok-bot,Agent,Included with SuperGrok ($30/mo),60,175,115,34,,,,2026-11-11,Agentic; Cloud; Multi-model,"xAI's always-on AI teammate — a team of persistent agents, each on its own cloud computer (browser + filesystem + terminal), that sign into your tools and complete multi-step work autonomously. Integrates with Slack, Teams and video calls.",https://x.ai/news/grok-bot-1-0
+Nano Banana 2.1,nano-banana-2-1,Image,$0.134/image (1K/2K) · $0.24/image (4K),59,341,233,45,,,,2026-10-06,Text rendering; Image editing; Image generation,"Google DeepMind's flagship image generation and editing model (Gemini 3 Pro Image), now at 2.1 with 4K output — for infographics, diagrams, and precise in-image text.",https://blog.google/technology/ai/nano-banana-pro/
+Thinking Machines Inkling,thinking-machines-inkling,Chat,$1.00/$4.05 per 1M,59,78,54,11,,,,2026-07-15,Open-source; MoE; Multimodal; Frontier,"Thinking Machines Lab's first foundation model: a 975B-parameter MoE (41B active) with native multimodality, Apache 2.0 open weights.",https://thinkingmachines.ai/
+ByteDance Seed 2.1 Turbo,bytedance-seed-2-1-turbo,Chat,$0.50/$2.00 per 1M,59,40,28,6,,,,2026-07-13,Fast; 262K context; General-purpose,"ByteDance's Seed 2.1 Turbo chat model, a fast 262K-context general-purpose model from the Seed research team.",https://www.volcengine.com/
+DeepSeek Super Agent,deepseek-super-agent,Agent,Free (MIT),58,241,174,40,,,,2026-11-01,Agentic,DeepSeek's multi-task super agent that splits and handles multiple tasks at once.,https://github.com/deepseek-ai/dsh-superagent-prototype
+Muse Wonder Full,muse-wonder-full,Chat,$50/mo,58,188,135,18,,,,2026-10-13,frontier; Agentic; Reasoning,#3 on the Intelligence Index (56),https://research.meta.ai/blog/muse-wonder
+Gemini 4 Hydrogen,gemini-4-hydrogen,Chat,$1.50/$7.50 per 1M (flat to 1M),57,473,353,53,1.5,7.5,1000000,2026-11-12,Agentic; Coding; Long context; value,"Google's execution model for everyday coding and agent work — Argon-class quality at $1.50/$7.50, flat to 1M context.",https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/
+GPT-6.2 Sol,gpt-6-2-sol,Chat,$2/$10 per 1M (cached $0.10),57,367,278,42,2,10,,2026-11-17,Coding; Agentic; value; Documents,"OpenAI's everyday-work model: coding, documents and multi-step tasks at about a fifth of Astra's per-task cost.",https://openai.com/
+Eleven v4,eleven-v4,Audio,$0.08/1K chars (v4) · $0.04/1K (v4 Turbo),56,334,265,36,,,,2026-09-30,Audio; Chinese,"ElevenLabs' flagship text-to-speech model — the most emotive, natural, multilingual voice synthesis.",https://elevenlabs.io/pricing/api
+GLM-5.3,glm-5-3,Chat,$1.4/$4.4 per 1M,56,316,251,35,1.4,4.4,,2026-08-19,Open-source; value,"Solid, unremarkable",https://docs.z.ai/guides/overview/pricing
+HeyGen Avatar 6,heygen-avatar-6,Video,$0.10/s (API),56,168,132,33,,,,2026-11-17,Video generation; value; Fast,"HeyGen's avatar video model: turns a single photo or short reference video into an expressive, lip-synced talking-head video. Two tiers — Turbo (fast/cheap) and Pro (higher quality). API from $0.10/second.",https://www.heygen.com
+Aion Labs Aion 3.5,aion-labs-aion-3-5,Chat,$3.00/$6.00 per 1M,56,46,36,8,,,,2026-09-23,Reasoning; API; Long context,"Aion Labs' proprietary 3.5 reasoning model, a 262K-context general-purpose model available through OpenRouter.",https://openrouter.ai/aion-labs/aion-3.5
+Step 5,step-5,Chat,$1.00/$2.70 per 1M,55,182,148,29,1.0,2.7,1000000,2026-12-01,Agentic; Coding; Long context; Multimodal; MoE,"StepFun's flagship agentic model (codename HungerG): MoE 600B total / 27B active, 1M context, native multimodal, AA Intelligence Index 40.",https://platform.stepfun.com/
+GPT 6.1 Sol,gpt-6-1-sol,Chat,$2/$10 per 1M tokens,54,328,277,38,2.0,10.0,,2026-09-29,value; Agentic; Coding,Bills run high on agent tasks,https://developers.openai.com/api/docs/pricing
+Manus AI,manus-ai,Agent,From $20/mo (credit),54,251,218,39,,,,2025-03-06,Agentic; general,General-purpose autonomous agent,https://manus.im/pricing
+Claude Sonnet 5.5,claude-sonnet-5-5,Chat,$2/$10 per 1M tokens,54,214,182,39,2.0,10.0,,2026-09-28,Fast; Coding; value; Reasoning,"Most loved — fast, but limits bite",https://platform.claude.com/docs/en/about-claude/pricing
+Mistral Large 4,mistral,Chat,$0.70/$2.10 per 1M,54,171,147,19,0.7,2.1,,2026-10-06,Open-source; value,European open-weights flagship with aggressive preview pricing.,https://docs.mistral.ai/models/mistral-large-4
+Microsoft Phi-4,microsoft-phi-4,Chat,$0.13/$0.50 per 1M (Azure),54,119,101,25,,,,2024-12-12,Open-source; Small model; Math; Reasoning,"Microsoft Research's small but capable 14B open model, built on high-quality synthetic and filtered data, with strong math and reasoning for its size.",https://huggingface.co/microsoft/phi-4
+Claude Haiku 5.5,claude-haiku-5-5,Chat,$0.10/$0.50 per 1M (≤100k),53,192,167,26,0.1,0.5,,2026-10-07,value; Effort control,"Anthropic's cheapest model, with an effort-control dial for reasoning.",https://platform.claude.com/docs/en/about-claude/pricing
+MiniMax H3 Image,minimax-h3-image,Image,Open weights · API $2.3/$3.8 per 1M tokens,52,365,338,44,2.3,3.8,,2026-11-10,Image generation; Open-source; 4K; Text rendering; Image editing,"MiniMax's open-weight 16MP image model — ~10s 4K generation, up to 16 reference images, image editing, strong text rendering.",https://huggingface.co/MiniMaxAI/MiniMax-H3-Image
+Claude Max,claude-max,Chat,$100/mo,52,329,302,39,,,,2025-04-09,value,"Expensive, refund complaints",https://support.claude.com/en/articles/11049741-what-is-the-max-plan
+WorkBuddy,workbuddy,Agent,Pro $10/mo,52,264,241,36,,,,2026-03-09,Agentic,#1 agent by monthly users (32M MAU),https://www.workbuddy.ai/docs/workbuddy/pricing
+Wan 3.0,wan-3-0,Video,unknown,52,240,226,34,,,,2026-08-24,Video generation,"Alibaba's Wan video generation model — text/image-to-video, the latest in the Wan line.",https://tongyi.aliyun.com
+Hunyuan Hy4 Flash,hunyuan-hy4-flash,Chat,¥0.5/¥2 per 1M tokens,52,116,107,24,0.074,0.294,1000000,2026-11-16,Open-source; Multimodal; MoE; Long context; Flash,"Tencent's open multimodal Hy4 Flash — 224B total / 12B active params, 1M context, ~half the price of comparable DeepSeek.",https://cloud.tencent.com/product/hunyuan
+MiniMax H3,minimax-h3,Video,$0.08/s (768P) · $0.13/s (2K),51,352,339,57,,,,2026-07-31,Video generation; Open-source; Multimodal; Audio,"Open-weight multimodal video generation with native stereo audio — text/image-to-video, 4–15s clips.",https://www.minimax.io/news/minimax-h3-open-source
+LTX-2.5,ltx-2-5,Video,Open weights · API $0.09/s (720p fast),51,337,324,41,,,,2026-08-11,Video generation; Open-source; 4K; Audio; Fast,"Lightricks' open-weight video+audio world model — native multi-shot, synchronized audio, 4K, faster-than-real-time 720p.",https://huggingface.co/Lightricks/LTX-2.5
+MAGI-2,magi-2,Video,1080p ¥0.5/s,51,296,288,65,,,,2026-11-25,Video generation; Image-to-video; Open-source; MoE,"Sand.ai's open-source image-to-video model, #1 on Artificial Analysis's Image-to-Video leaderboard. 1080p at just ¥0.5/second, up to 30s. Powered by MagiMoE (3,072 experts per layer, 72 activated).",https://sand.ai
+MiniMax M3.1 Flash,minimax-m3-1-flash,Chat,$0.15/$0.60 per 1M,51,200,190,35,0.15,0.6,,2026-10-19,Video generation; value; Chinese; Flash,"MiniMax's fast, cheap text/language model (M3.1 Flash) for coding, reasoning, and agentic tasks.",https://minimax-cac98058.mintlify.dev/docs/pricing/overview
+Seedance 2.5,seedance-2-5,Video,$10.70/1M video tokens,50,351,351,47,,,,2026-07-31,Video generation; Chinese,Well-regarded video model,https://docs.byteplus.com/vi/docs/modelark/model-pricing
+Claude Fable 5.2,claude-fable-5-2,Coding,$8/$40 per 1M tokens,50,297,298,39,8.0,40.0,1000000,2026-11-09,Coding; Agentic; value,"Top agentic coding, expensive",https://platform.claude.com/docs/en/about-claude/pricing
+Windsurf,windsurf,Agent,Free · Pro $20/mo,50,161,161,34,,,,2026-04-15,Coding; IDE; value,"Fast, fluid AI IDE",https://windsurf.com/pricing
+Hailuo 2.3,hailuo-2-3,Video,unknown,50,143,144,25,,,,2025-10-28,Video generation,"MiniMax's Hailuo video generation model — text-to-video, strong motion and consistency.",https://hailuoai.video
+Kling Omni O3,kling-omni-o3,Video,unknown,50,75,75,18,,,,2026-02-05,Video generation; Omni,Kuaishou's Kling Omni video generation model — multimodal video generation and editing.,https://klingai.com
+OpenAI dots,openai-dots,Agent,Included in Pro ($100–500/mo),49,330,338,59,,,,2026-09-29,Agentic; personal,OpenAI's personal AI agent,https://openai.com/index/introducing-dots/
+Claude Duet,claude-duet,Agent,Included in Pro/Max/Ultra (US),49,248,257,42,,,,2026-10-21,Agentic; personal,Anthropic's personal AI agent,https://claude.com/product/claude-duet
+Midjourney V8,midjourney-v8,Image,From $10/mo,49,210,219,36,,,,2026-03-17,Image generation; value,Still the image quality king,https://www.midjourney.com
+DeepSeek V4 Pro,deepseek-v4-pro,Chat,$0.66/$1.98 per 1M (off-peak),49,201,212,37,0.66,1.98,,2026-08-13,Open-source; value; Coding; Flash,Latest DeepSeek — V4.1 with a Flash variant,https://api-docs.deepseek.com/quick_start/pricing/
+Antigravity CLI,antigravity-cli,Agent,Free · Enterprise via Gemini Enterprise Agent Platform,49,200,210,39,,,,2026-05-19,Coding; Agentic; CLI,"Google's terminal agent (command: agy) — the successor to Gemini CLI, part of the Antigravity platform. Invoke, monitor and interact with Antigravity agents directly from your terminal.",https://antigravity.google/
+GPT-6 Astra,gpt-6-astra,Chat,$10/$50 per 1M tokens,48,410,440,43,10.0,50.0,1000000,2026-09-08,frontier; Multimodal; Long context; Agentic; value,OpenAI's strongest model — 1M context,https://developers.openai.com/api/docs/pricing
+Runway Gen-4.5,runway-gen-4-5,Video,$0.12/sec,48,327,357,37,,,,2025-12-01,Video generation,Pro video tool,https://docs.dev.runwayml.com/guides/pricing/
+GLM-5.3 Flash,glm-5-3-flash,Chat,$0.03/$0.08 per 1M tokens,48,211,233,40,0.03,0.08,1000000,2026-08-26,value; Coding; Agentic; Multimodal; Long context; Flash,"Z.ai's fast, ultra-cheap multimodal model for coding and long-horizon agent tasks (1M context).",https://z.ai
+Gemini 4 Argon,gemini-4-argon,Chat,$2/$10 每百万 tokens（12月1日起 $4/$20，cached $0.20）,47,367,409,48,2.0,10.0,,2026-10-13,frontier; Multimodal; Long context; value,"Cheapest frontier model, true multimodal",https://ai.google.dev/gemini-api/docs/pricing
+Doubao 2.1 Pro,doubao-2-1-pro,Chat,¥3/¥15 per 1M,47,179,198,32,0.417,2.083,,2026-06-23,Chinese; value,ByteDance's assistant,https://docs.volcengine.com/docs/ark/model-pricing
+Kimi K2.7 Code,kimi-k2-7-code,Coding,$0.95/$4.00 per 1M tokens,47,147,169,30,0.95,4.0,256000,2026-06-12,Open-source; Coding; MoE; Long context; Agentic,"Moonshot's open-weight coding-focused agentic model (1T MoE, 32B active, 256K context) for long-horizon software engineering.",https://platform.moonshot.cn
+IBM Granite 4.2,ibm-granite-4-2,Chat,$0.05/$0.10 per 1M (hosted),47,97,110,16,,,,2026-08-25,Open-source; Enterprise; Tool use; On-prem,"IBM's open-weight enterprise model family (3B/8B/30B) focused on reasoning, tool calling and on-prem deployment, Apache 2.0 licensed.",https://huggingface.co/ibm-granite/granite-4.2-8b
+Meta Muse,meta-muse,Agent,Free · Power $20/mo,46,360,418,57,,,,2026-09-08,personal,Meta's personal AI agent,https://www.meta.com/help/subscriptions/1021145227643680/
+Cursor,cursor,Agent,Free · $8 Plus · $30 Premium · $100 Super · $200 Ultra,46,196,233,45,,,,2023-03-01,Coding; Agentic,Anysphere's AI-first coding agent/IDE; acquired by xAI (SpaceX) in Aug 2026 and bundled with The X Subscription.,https://cursor.com
+Reflection Beam,reflection-beam,Chat,$0.40/$1.20 per 1M,46,132,158,20,0.4,1.2,,2026-10-16,Open-source,New US open-weights model,https://reflection.ai/blog/introducing-beam
+Hunyuan Hy4,hunyuan-hy4,Chat,¥6/¥18 per 1M ($0.83/$2.50),45,316,390,57,0.83,2.5,1000000,2026-11-04,Open-source; MoE; Long context; Agentic; Coding; Reasoning,"Tencent's open-source MoE flagship — 770B total/49B active params, 1M context, top open-source tier for math and agentic work.",https://cloud.tencent.com/product/hunyuan
+MiniMax Code,minimax-code,Agent,免费（MIT 开源）,45,176,216,29,,,,2026-09-20,Open-source; Coding; Agentic; CLI; ACP,MiniMax's open-source coding agent (mcode CLI + desktop app) with ACP support; 76.7% task pass rate on FrontierHarness Eval.,https://code.minimax.cn/
+MAI Code 2,mai-code-2,Coding,$0.50/$2.50 per 1M (promo),45,165,201,31,0.5,2.5,,2026-11-17,Coding; Agentic; Long context,"Microsoft AI's fast, lightweight agentic coding model: 98% of GPT-6.1 Sol's coding quality at roughly 40% of the price.",https://microsoft.ai/models/mai-code-2/
+Qwen3 Coder Next,qwen3-coder-next,Coding,$0.12/$0.60 per 1M,45,129,155,22,,,,2026-02-04,Open-source; Coding; Agentic; Long context,"Alibaba's open-weight coding model tuned for coding agents and local development, with a 262K context window.",https://qwen.ai/
+GLM-5.4,glm-5-4,Chat,Coding Plan subscription (1.5x quota),45,123,152,28,,,,2026-11-23,Multimodal; Vision; Coding; general,"Zhipu's 700B native multimodal flagship — adds vision, stronger general coding, on Coding Plan with 1.5x quota (3T flagship GLM-5.5 due December).",https://z.ai
+Xiaomi MiMo v2.6 Pro,xiaomi-mimo-v2-6-pro,Chat,$0.43/$0.87 per 1M,45,107,129,20,,,,2026-09-22,Open-source; Reasoning; Multimodal; Long context,"Xiaomi's flagship MiMo-V2.6 Pro reasoning model, a trillion-parameter fully-modal model open-sourced in September 2026.",https://mimo.mi.com/
+MAI Cyber 2 Flash,mai-cyber-2-flash,Agent,$0.10/$0.50 per 1M,45,33,41,9,0.1,0.5,,2026-11-17,Cybersecurity; Agentic; Coding; Vulnerability detection,"Microsoft AI's cybersecurity agent: codebase-scale agentic defense, benchmarked against GPT-6 Astra at a fraction of the cost.",https://microsoft.ai/models/mai-cyber-2-flash/
+Cartesia Sonic 3.6,cartesia-sonic-3-6,Audio,~$0.03/min (from $5/mo),44,88,111,15,,,,2026-08-27,Audio; Fast,"Cartesia's low-latency streaming TTS — sub-90ms first audio, 44 languages, built for real-time voice agents.",https://cartesia.ai
+Kimi K3.1 Pro,kimi-k3-1-pro,Chat,$2/$10 per 1M,43,272,355,46,2.0,10.0,,2026-10-24,frontier; Open-source; Long context; Reasoning,"2.8T params, beats GPT-6 Astra on Terminal-Bench",https://platform.kimi.ai/docs/pricing/chat
+Devin,devin,Agent,Free · Pro $20/mo · Max $200/mo,43,248,333,43,,,,2024-03-12,Coding; Agentic,Autonomous software engineer,https://devin.ai/pricing
+Kling 4.0,kling-4-0,Video,$0.157/s (720p),43,208,272,31,,,,2026-10-15,Video generation; Chinese,Chinese video benchmark leader,https://kling.ai/document-api/pricing/base/video
+Gemini 4 Carbon,gemini-4-carbon,Chat,$2/$10 per 1M (→$4/$20 Dec 1),43,181,237,41,2.0,10.0,,2026-11-10,Long context; Reasoning; Coding; Cybersecurity; Gated,"Google's strongest frontier model — tops Intelligence Index v5, state-of-the-art cybersecurity + long coding. Gated to cyber defenders.",https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/
+Inkling 2 Mini,inkling-2-mini,Chat,Open-source (Apache 2.0),43,140,183,30,,,1000000,2026-11-20,Open-source; Multimodal; Long context; Local,"Thinking Machines Lab's open 26B recurrent-Transformer model — runs locally on 32GB Apple silicon, 1M context, text + image input.",https://www.thinkingmachines.ai/
+Happy Horse 1.1,happy-horse-1-1,Video,$0.06/s (720p),43,140,183,23,,,,2026-06-22,Video generation; Open-source; Audio,"Alibaba's 15B unified video generation model — joint audio-video, 1080p, topped Artificial Analysis Video Arena (text-to-video + image-to-video).",https://www.alibabacloud.com/help/en/model-studio/happyhorse-1-0-r2v
+Codestral 2508,codestral-2508,Coding,$0.30/$0.90 per 1M,43,87,114,15,,,,2025-07-30,Coding; Long context; API,"Mistral's dedicated coding model with a 256K context window, built for code generation and completion.",https://mistral.ai/
+GPT-6.2 Astra,gpt-6-2-astra,Chat,$8/$40 per 1M (cached $0.40),42,240,336,41,8,40,,2026-11-17,Coding; Long context; Web search; Slides; Professional,"OpenAI's professional-work model: financial analysis, legal research, slides and complex coding — 20% cheaper than GPT-6 Astra.",https://openai.com/
+Qwen4-Max,qwen-4-max,Chat,$0.075/M input (cache hit),41,176,257,39,0.075,,1000000,2026-11-16,MoE; Vision; Long context; Coding; Agentic,"Alibaba's 2.4T-parameter MoE flagship (71B active), native vision, 1M-token context — 6th on Code Arena.",https://www.alibabacloud.com/blog/alibaba-unveils-qwen4-max-new-ai-teammate-for-work-creativity-and-discovery_603783
+Cohere Command A,cohere-command-a,Chat,$2.50/$10.00 per 1M,41,65,95,16,,,,2025-05-14,Enterprise; RAG; Tool use; 256K context,"Cohere's enterprise-grade command model built for agentic workflows, RAG, and tool use, with a 256K context window.",https://cohere.com/command
+Perplexity,perplexity,Agent,Free · Pro $20/mo · Max $200/mo,39,225,345,45,,,,2022-12-07,Agentic; Web search; Multi-model,"AI answer engine that combines real-time web search with cited, conversational answers, deep research, and multi-model selection.",https://www.perplexity.ai
+Codex,codex,Agent,Free · Plus $20/mo · API $1.75/$14,39,209,330,35,,,,2025-10-06,Coding; Agentic; value,"Reliable executor — lower ceiling, generous limits",https://chatgpt.com/codex/pricing/
+StepFun Step 5 Preview,stepfun-step-5-preview,Chat,$1.00/$2.70 per 1M,39,94,148,18,,,,2026-09-20,MoE; Agentic; Long context; Open-source,"StepFun's 600B-parameter sparse MoE flagship with 1M context and native image input, built for long-horizon agentic work.",https://stepfun.com/
+Trae,trae,Agent,免费额度；Pro $20/月,39,88,138,18,,,,2026-10-09,Agentic; Coding; IDE; Cloud tasks,"ByteDance's AI development platform combining an agent workspace with an IDE, merged from TraeCode and TraeWork in October 2026.",https://www.trae.ai/
+Kimi Code,kimi-code,Agent,$15–$159/mo,38,248,409,35,,,,2026-01-28,Coding; CLI; value,Kimi's coding agent,https://www.kimi.ai/membership/pricing
+GPT Image 2.6,gpt-image-2-6,Image,$0.02–$0.19/image,36,133,235,25,,,,2026-11-04,Image generation,"OpenAI's image generation model — photorealistic, strong text rendering, the latest GPT Image.",https://platform.openai.com/docs/guides/image-generation
+Zcode,zcode,Agent,From $18/mo,34,231,452,49,,,,2026-07-02,Coding; IDE; Chinese,Z.ai's coding agent on GLM-5.2,https://docs.z.ai/devpack/overview
+Veo 3.1,veo-3-1,Video,$0.40/sec (audio),34,158,310,36,,,,2025-10-15,Video generation,Slow and underwhelming,https://ai.google.dev/gemini-api/docs/pricing
+Grok 4.7,grok-4-7,Chat,$30/mo (SuperGrok Premium); free tier,33,162,331,48,,,,2026-09-28,Reasoning; Multimodal; Fast; Coding; Image generation,"xAI's flagship reasoning-optimized multimodal model, trained on 200,000+ GPUs, with 256K context.",https://grok.com
+Nemotron 3.5 Super VL,nemotron-3-5-super-vl,Chat,$0.15/$0.50 per 1M,33,123,246,29,0.15,0.5,,2026-10-15,Open-source; Multimodal; Agentic; Vision,Open 120B vision-language model — 5x faster for always-on agents,https://build.nvidia.com/nvidia/nemotron-3.5-super-vl-120b-a12b
+MAI Realtime 1,mai-realtime-1,Audio,$0.01 per audio minute,33,27,54,9,1.0,5.0,,2026-11-17,Speech-to-Speech; Realtime; Voice agents,Microsoft AI's first speech-to-speech model: natural real-time conversation at $0.01 per audio minute.,https://microsoft.ai/models/mai-realtime-1/
+GPT-6 Cyber,gpt-6-cyber,Chat,$20/$100 per 1M tokens,32,141,301,32,20.0,100.0,1050000,2026-11-05,Reasoning; Long context; Cybersecurity; Gated,"OpenAI's cybersecurity reasoning model — #1 on ExploitBench, helped find 81 Firefox flaws and 948 Linux exploits. Gated to approved orgs (Daybreak Red).",https://deploymentsafety.openai.com/gpt-6-cyber
+MAI Image 2.7,mai-image-2-7,Image,~$0.035/image ($35/1K),32,53,112,17,5.0,34.0,,2026-10-27,Text-to-image; Image editing; Diffusion; Multi-reference,"Microsoft AI's diffusion model for text-to-image and precise editing: up to 2048×2048, transparent backgrounds, multi-reference editing.",https://microsoft.ai/models/mai-image-2-7/
+Qwen Image 3.0,qwen-image-3-0,Image,unknown,32,36,77,11,,,,2026-07-21,Image generation; Text rendering,Alibaba's Qwen image generation model — text-to-image with strong Chinese text rendering.,https://www.alibabacloud.com/product/tongyi
+Gemini 3.8 Flash TTS,gemini-3-8-flash-tts,Audio,Pay-per-character (see Google pricing),31,75,165,24,,,,2026-09-22,Text-to-speech; Voices; API,"Google's Gemini 3.8 text-to-speech model, with controllable voices and a Flash-Lite tier for high-volume use.",https://ai.google.dev/gemini-api/docs/speech-generation
+Seedance 2.5 Flash,seedance-2-5-flash,Video,¥0.99/s (720P),30,170,394,42,,,,2026-11-12,Video generation; value; Flash,"The fast tier of Seedance 2.5: near-flagship quality, ~34% cheaper and 2x faster, 480P/720P only.",https://www.volcengine.com/
+Qoder CN,qoder-cn,Agent,¥59/¥169/mo,30,145,340,37,,,,2026-05-20,Agentic; Web search,Niche research tool,https://www.alibabacloud.com/help/en/lingma/billing-description
+Cline,cline,Agent,Free / BYO key,29,146,350,36,,,,2024-09-01,Coding; Open-source; CLI,Open-source coding agent,https://cline.bot/pricing
+Gemini Agent,gemini-agent,Agent,Private preview,27,228,610,46,,,,2026-10-08,personal,Google's personal AI agent,https://cloud.google.com/gemini-enterprise
+MAI Thinking 1,mai-thinking-1,Chat,$2.00/$8.00 per 1M,27,41,111,13,2.0,8.0,256000,2026-06-08,Reasoning; Coding; MoE; Long context,"Microsoft AI's flagship reasoning model: 35B active / ~1T total sparse MoE, matches Claude Opus 4.6 on SWE-Bench Pro.",https://microsoft.ai/models/mai-thinking-1/
+Happy Horse 1.0,happyhorse-1-0,Video,$0.06/s (720p),25,185,541,45,,,,2026-04-30,Video generation,Happy Horse 1.0 video generation model — the previous generation before 1.1.,https://www.alibabacloud.com/help/en/model-studio/happyhorse-1-0-r2v
+Gemini Omni 1.2 Flash,gemini-omni-1-2-flash,Video,$0.07/s (720p video),25,91,273,28,1.5,12.0,131072,2026-11-05,Video generation; Audio; Omni; Flash,"Google's video generation model with native audio — 15s clips, conversational editing, $0.07/s at 720p.",https://ai.google.dev/gemini-api/docs/models/gemini-omni-flash
+GitHub Copilot,github-copilot,Agent,Pro $10/mo · Pro+ $39/mo,24,133,428,45,,,,2022-06-21,Coding; IDE; CLI,The default coding assistant,https://github.com/features/copilot/plans
+FLUX 3,flux-3,Image,$0.048/image,21,107,400,30,,,,2026-10-01,Video generation; Multimodal; Open-source; Audio,"Black Forest Labs' flagship multimodal generation model — image-first, with video, native audio, and robotics.",https://bfl.ai/pricing
+Sakana Fugu Ultra v2,sakana-fugu-ultra-v2,Chat,$5.00/$30.00 per 1M,17,9,43,6,,,,2026-09-11,Reasoning; Long context; API,"Sakana AI's high-performance Fugu flagship, a 1M-context reasoning model available via an OpenAI-compatible API.",https://sakana.ai/fugu-max-release/
+Baidu ERNIE Light DT 1.0,baidu-ernie-light-dt-1,Chat,$1.10/$4.40 per 1M (intl),17,4,20,3,,,,2026-11-10,Long context; Chinese; Lightweight,"Baidu's ERNIE Light DT 1.0, a 1M-context lightweight model from the ERNIE family for long-document and retrieval workloads.",https://cloud.baidu.com/
