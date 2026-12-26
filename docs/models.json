@@ -27,8 +27,8 @@
   "category": "Video",
   "price": "$8/mo",
   "worth_it_pct": 65,
-  "worth_votes": 410,
-  "not_worth_votes": 220,
+  "worth_votes": 409,
+  "not_worth_votes": 221,
   "review_count": 63,
   "input_price_usd": null,
   "output_price_usd": null,
@@ -1773,28 +1773,6 @@
   "url": "https://highworth.ai/en/models/sensenova-realita"
  },
  {
-  "name": "ByteDance Seed 2.2 Turbo",
-  "slug": "bytedance-seed-2-2-turbo",
-  "category": "Chat",
-  "price": "¥3/¥15 per 1M tokens",
-  "worth_it_pct": 47,
-  "worth_votes": 47,
-  "not_worth_votes": 52,
-  "review_count": 12,
-  "input_price_usd": 0.441,
-  "output_price_usd": 2.206,
-  "context_window": 1024000,
-  "released": "2026-12-16",
-  "tags": [
-   "Multimodal",
-   "Reasoning",
-   "1024K context",
-   "Audio"
-  ],
-  "description": "ByteDance's flagship multimodal LLM — text, image, video and audio input, 1024K context, strong coding and agentic performance.",
-  "url": "https://highworth.ai/en/models/bytedance-seed-2-2-turbo"
- },
- {
   "name": "Amazon Ergo 1.0",
   "slug": "amazon-ergo-1-0",
   "category": "Coding",
@@ -1864,6 +1842,30 @@
   ],
   "description": "Tencent's open-source MoE flagship — 770B total/49B active params, 1M context, top open-source tier for math and agentic work.",
   "url": "https://highworth.ai/en/models/hunyuan-hy4"
+ },
+ {
+  "name": "Kimi K3.2 Flash",
+  "slug": "kimi-k3-2-flash",
+  "category": "Chat",
+  "price": "$0.30/$1.20 per 1M (cached $0.006)",
+  "worth_it_pct": 46,
+  "worth_votes": 230,
+  "not_worth_votes": 270,
+  "review_count": 50,
+  "input_price_usd": 0.3,
+  "output_price_usd": 1.2,
+  "context_window": 1000000,
+  "released": "2026-12-22",
+  "tags": [
+   "Long context",
+   "Multimodal",
+   "Fast",
+   "Reasoning",
+   "Coding",
+   "API"
+  ],
+  "description": "Moonshot's first Flash model — 1M context, image/video input, cheap and fast",
+  "url": "https://highworth.ai/en/models/kimi-k3-2-flash"
  },
  {
   "name": "Gemini Helium",
@@ -2018,6 +2020,28 @@
   "url": "https://highworth.ai/en/models/cohere-command-a"
  },
  {
+  "name": "ByteDance Seed 2.2 Turbo",
+  "slug": "bytedance-seed-2-2-turbo",
+  "category": "Chat",
+  "price": "¥3/¥15 per 1M tokens",
+  "worth_it_pct": 45,
+  "worth_votes": 45,
+  "not_worth_votes": 54,
+  "review_count": 12,
+  "input_price_usd": 0.441,
+  "output_price_usd": 2.206,
+  "context_window": 1024000,
+  "released": "2026-12-16",
+  "tags": [
+   "Multimodal",
+   "Reasoning",
+   "1024K context",
+   "Audio"
+  ],
+  "description": "ByteDance's flagship multimodal LLM — text, image, video and audio input, 1024K context, strong coding and agentic performance.",
+  "url": "https://highworth.ai/en/models/bytedance-seed-2-2-turbo"
+ },
+ {
   "name": "MAI Cyber 2 Flash",
   "slug": "mai-cyber-2-flash",
   "category": "Agent",
@@ -2087,8 +2111,8 @@
   "category": "Agent",
   "price": "Free · Pro $20/mo · Max $200/mo",
   "worth_it_pct": 44,
-  "worth_votes": 355,
-  "not_worth_votes": 445,
+  "worth_votes": 354,
+  "not_worth_votes": 446,
   "review_count": 80,
   "input_price_usd": null,
   "output_price_usd": null,
@@ -2208,6 +2232,30 @@
   "url": "https://highworth.ai/en/models/gemini-3-8-flash-tts"
  },
  {
+  "name": "GPT-Ada",
+  "slug": "gpt-ada",
+  "category": "Chat",
+  "price": "unknown (Voyager partners only)",
+  "worth_it_pct": 44,
+  "worth_votes": 53,
+  "not_worth_votes": 67,
+  "review_count": 12,
+  "input_price_usd": null,
+  "output_price_usd": null,
+  "context_window": null,
+  "released": "2026-12-21",
+  "tags": [
+   "Frontier",
+   "Research",
+   "Chip design",
+   "Software engineering",
+   "Robotics",
+   "Restricted access"
+  ],
+  "description": "OpenAI's frontier model for Voyager partners — chip design, physics, robotics, games",
+  "url": "https://highworth.ai/en/models/gpt-ada"
+ },
+ {
   "name": "ByteDance Seed 2.1 Turbo",
   "slug": "bytedance-seed-2-1-turbo",
   "category": "Chat",
@@ -2234,8 +2282,8 @@
   "category": "Chat",
   "price": "$1.4/$4.4 per 1M (cached $0.26)",
   "worth_it_pct": 43,
-  "worth_votes": 392,
-  "not_worth_votes": 520,
+  "worth_votes": 390,
+  "not_worth_votes": 522,
   "review_count": 94,
   "input_price_usd": 1.4,
   "output_price_usd": 4.4,
@@ -2659,8 +2707,8 @@
   "category": "Image",
   "price": "$0.048/image",
   "worth_it_pct": 37,
-  "worth_votes": 241,
-  "not_worth_votes": 409,
+  "worth_votes": 240,
+  "not_worth_votes": 410,
   "review_count": 65,
   "input_price_usd": null,
   "output_price_usd": null,

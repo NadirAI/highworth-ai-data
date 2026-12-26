@@ -5,7 +5,7 @@
 [![GitHub stars](https://img.shields.io/github/stars/NadirAI/highworth-ai-data?style=social)](https://github.com/NadirAI/highworth-ai-data/stargazers)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24710023.svg)](https://doi.org/10.5281/zenodo.24710023)
-[![Models](https://img.shields.io/badge/models-129-7c3aed.svg)](#files)
+[![Models](https://img.shields.io/badge/models-131-7c3aed.svg)](#files)
 [![Languages](https://img.shields.io/badge/readme-4-7c3aed.svg)](#other-languages)
 
 This repository is a public snapshot of the model dataset behind [highworth.ai](https://highworth.ai) — a
