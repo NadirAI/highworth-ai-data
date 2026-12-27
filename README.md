@@ -132,3 +132,7 @@ to [highworth.ai](https://highworth.ai) required.
 ## Star history
 
 [![Star History Chart](https://api.star-history.com/svg?repos=NadirAI/highworth-ai-data&type=Date)](https://star-history.com/#NadirAI/highworth-ai-data&Date)
+
+## Quarterly report
+
+- Q4 2026: https://highworth.ai/en/reports/q4-2026
