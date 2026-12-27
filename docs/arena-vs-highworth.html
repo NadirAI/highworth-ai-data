@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arena asks which answer is better. Highworth asks whether it was worth using. · Highworth AI</title>
+<meta name="description" content="We matched Arena&#x27;s December text leaderboard with 8,561 Highworth user reviews. The rank correlation across 28 matched models is -0.02. Only one model is on both overall top-20 lists.">
+<link rel="canonical" href="https://dev.to/amber_li_b5d56b3d448b7c85/arena-asks-which-answer-is-better-highworth-asks-whether-it-was-worth-using-4fg5">
+<meta property="og:title" content="Arena asks which answer is better. Highworth asks whether it was worth using.">
+<meta property="og:description" content="We matched Arena&#x27;s December text leaderboard with 8,561 Highworth user reviews. The rank correlation across 28 matched models is -0.02. Only one model is on both overall top-20 lists.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://dev.to/amber_li_b5d56b3d448b7c85/arena-asks-which-answer-is-better-highworth-asks-whether-it-was-worth-using-4fg5">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Arena asks which answer is better. Highworth asks whether it was worth using.", "description": "We matched Arena's December text leaderboard with 8,561 Highworth user reviews. The rank correlation across 28 matched models is -0.02. Only one model is on both overall top-20 lists.", "datePublished": "2026-12-27", "dateModified": "2026-12-27", "author": {"@type": "Organization", "name": "Highworth AI", "url": "https://highworth.ai"}, "publisher": {"@type": "Organization", "name": "Highworth AI", "url": "https://highworth.ai"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://dev.to/amber_li_b5d56b3d448b7c85/arena-asks-which-answer-is-better-highworth-asks-whether-it-was-worth-using-4fg5"}, "isBasedOn": ["https://highworth.ai/en/reports/q4-2026", "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset"], "license": "https://creativecommons.org/licenses/by/4.0/"}</script>
+<style>*{box-sizing:border-box}
+body{margin:0;font:17px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;color:#18181b;background:#fafafa}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+header{background:linear-gradient(135deg,#faf5ff 0%,#fff 60%);border-bottom:1px solid #e4e4e7;padding:48px 0 32px}
+.badge{display:inline-block;background:#f3e8ff;color:#7c3aed;font-size:12px;font-weight:700;letter-spacing:.04em;padding:5px 11px;border-radius:999px;margin-bottom:16px}
+h1{font-size:38px;line-height:1.16;margin:0 0 14px;letter-spacing:-.02em}
+.sub{font-size:17px;color:#52525b;max-width:660px;margin:0 0 20px}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+nav a{font-size:13px;font-weight:600;text-decoration:none;color:#18181b;background:#fff;border:1px solid #e4e4e7;padding:7px 13px;border-radius:999px}
+nav a.on{background:#18181b;color:#fff;border-color:#18181b}
+article{padding:34px 0 8px}
+article h2{font-size:24px;line-height:1.25;margin:36px 0 10px;letter-spacing:-.01em}
+article p{margin:0 0 16px}
+article a{color:#6d28d9}
+article table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #e4e4e7;border-radius:10px;overflow:hidden;font-size:14px;margin:18px 0}
+article th{text-align:left;padding:10px 12px;background:#f4f4f5;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:#71717a;font-weight:600}
+article td{padding:10px 12px;border-top:1px solid #e4e4e7;vertical-align:top}
+article strong{font-weight:700}
+.note{font-size:13px;color:#71717a;border-top:1px solid #e4e4e7;padding-top:14px;margin-top:30px}
+footer{font-size:13px;color:#71717a;border-top:1px solid #e4e4e7;margin-top:30px;padding:22px 0 40px}
+footer a{color:#6d28d9}</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="badge">ARTICLE · 27 DEC 2026</div>
+<h1>Arena asks which answer is better. Highworth asks whether it was worth using.</h1>
+<p class="sub">We put Arena's December text leaderboard next to 8,561 real user reviews. Only one model makes both overall top-20 lists.</p>
+<nav>
+<a href="./">Open dataset</a>
+<a href="chat.html">Chat models</a>
+<a href="agents.html">Agents &amp; coding</a>
+<a href="https://highworth.ai/en/pricing">API pricing</a>
+<a href="https://highworth.ai/en/trust">Why trust us</a>
+<a href="benchmarks-vs-worth-it.html">Benchmarks vs worth-it</a>
+</nav>
+</div></header>
+<main class="wrap">
+<article>
+<p>There is a question I keep getting: which AI leaderboard should I trust? My answer is usually a shrug and a follow-up: trust it for what?</p>
+<p>Arena (formerly LMArena and Chatbot Arena) and Highworth AI both publish ranked lists of AI models. They are not measuring the same thing. On 24 December 2026, Arena's text leaderboard had <strong>GPT-6.3 Astra (Max)</strong> at number one, with a 1,547.5 Elo rating from 5,330 votes. In our Q4 dataset the same model has a <strong>51.0% worth-it score</strong> from 193 reviews. On the chat list, that puts it 18th.</p>
+<p>Neither number is wrong. That gap is the whole story.</p>
+<h2>What Arena measures</h2>
+<p>Arena shows two anonymous answers to a prompt and asks which one is better. Thousands of those votes become an Elo score. It is a preference signal: which answer a self-selected voter preferred, on the prompts that were sampled, in a blind comparison.</p>
+<p>That design has real strengths. The votes are blind, the samples are large, and the leaderboard is broken into categories: coding, math, creative writing, multi-turn, language slices, vision, web development, image, video. The dataset I used here is the <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset">Arena leaderboard dataset</a> on Hugging Face. The text snapshot is dated 24 December 2026; the image board is from 16 December, video from 22 December, and webdev and agent from 23 December.</p>
+<p>The caveat is that a preference vote is a moment, not a relationship. You can pick an answer because it's better formatted, because it's longer, because it got the code right on this prompt. You don't have to live with the model, pay for the tokens, or hit the same bug again the next day.</p>
+<p>Arena's own confidence intervals show how fine the grain really is. The text number one is 1,547.5, 95% CI 1,537.6–1,557.4. Number two is 1,539.1, 1,532.8–1,545.5. Those two intervals overlap. So do the intervals for two, three and four. The top four are a cluster, not a clear hierarchy.</p>
+<h2>What Highworth measures</h2>
+<p>Highworth collects public posts about AI models: Reddit, Hacker News, V2EX, Bilibili, YouTube, GitHub, Hugging Face, official developer forums, blogs and a few smaller places. In Q4 2026 that was <strong>8,561 reviews of 131 models across 35 channels</strong>. Each review is a verbatim quote linked to the post it came from. The worth-it score is the share of a model's reviews that call it worth it, with mixed reviews counted as half.</p>
+<p>We don't blindly average the quotes. Different communities have different baselines. This quarter GitHub issues averaged 34.5% worth-it and YouTube 55.7%. We shrink each channel toward its own baseline and give GitHub issues 0.3 weight. The score also has a prior (15 reviews for the all-time figure, 10 for the weekly one), so two glowing comments can't produce a 100% model. There's a 95% interval on every model page.</p>
+<p>This is a post-use signal. Reviewers know which model they're talking about, and they're usually talking about their own work: the bill, the retry loop, the tool call that broke. It is also not blind and not a random sample. People who post are not a census of users. We pay contributors $1–$50 per accepted review, we disclose that, and it doesn't change a score. But the bias is real.</p>
+<p>So: Arena is a preference poll. Highworth is a post-use survey. Both can be right.</p>
+<h2>The top 20s barely overlap</h2>
+<p>Here is the part that surprised me. Of Arena's text top 20, only four models appear in Highworth's top 20 chat models (using the same 30-review floor we use in our reports): Gemini 4 Neon, Claude Opus 5.5, Gemini 4 Argon and GPT-6.3 Astra. If you compare Arena's top 20 to Highworth's all-category top 20, the overlap is <strong>one model</strong> — Gemini 4 Neon.</p>
+<p>Eight of Arena's top 20 have an exact base-model match in our Q4 data:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;">Arena rank</th>
+<th>Model (Arena name)</th>
+<th style="text-align: right;">Arena Elo</th>
+<th style="text-align: right;">Arena votes</th>
+<th style="text-align: right;">Highworth worth-it</th>
+<th style="text-align: right;">Reviews</th>
+<th style="text-align: right;">Chat rank</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">1</td>
+<td>GPT-6.3 Astra (Max)</td>
+<td style="text-align: right;">1,547.5</td>
+<td style="text-align: right;">5,330</td>
+<td style="text-align: right;">51.0%</td>
+<td style="text-align: right;">193</td>
+<td style="text-align: right;">18</td>
+</tr>
+<tr>
+<td style="text-align: right;">2</td>
+<td>Gemini 4 Carbon (High)</td>
+<td style="text-align: right;">1,539.1</td>
+<td style="text-align: right;">14,039</td>
+<td style="text-align: right;">44.4%</td>
+<td style="text-align: right;">105</td>
+<td style="text-align: right;">40</td>
+</tr>
+<tr>
+<td style="text-align: right;">3</td>
+<td>Gemini 4 Argon (High)</td>
+<td style="text-align: right;">1,531.5</td>
+<td style="text-align: right;">44,244</td>
+<td style="text-align: right;">51.6%</td>
+<td style="text-align: right;">91</td>
+<td style="text-align: right;">17</td>
+</tr>
+<tr>
+<td style="text-align: right;">4</td>
+<td>Gemini 4 Neon (xHigh)</td>
+<td style="text-align: right;">1,527.9</td>
+<td style="text-align: right;">16,030</td>
+<td style="text-align: right;">57.8%</td>
+<td style="text-align: right;">129</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr>
+<td style="text-align: right;">6</td>
+<td>Claude Opus 5.5 (High)</td>
+<td style="text-align: right;">1,509.9</td>
+<td style="text-align: right;">25,067</td>
+<td style="text-align: right;">54.9%</td>
+<td style="text-align: right;">123</td>
+<td style="text-align: right;">13</td>
+</tr>
+<tr>
+<td style="text-align: right;">10</td>
+<td>Gemini Helium (xHigh)</td>
+<td style="text-align: right;">1,503.9</td>
+<td style="text-align: right;">5,512</td>
+<td style="text-align: right;">46.3%</td>
+<td style="text-align: right;">51</td>
+<td style="text-align: right;">32</td>
+</tr>
+<tr>
+<td style="text-align: right;">15</td>
+<td>MiMo-V2.6-Pro</td>
+<td style="text-align: right;">1,492.4</td>
+<td style="text-align: right;">4,021</td>
+<td style="text-align: right;">45.0%</td>
+<td style="text-align: right;">65</td>
+<td style="text-align: right;">38</td>
+</tr>
+<tr>
+<td style="text-align: right;">20</td>
+<td>Qwen3.8-Max</td>
+<td style="text-align: right;">1,486.9</td>
+<td style="text-align: right;">50,856</td>
+<td style="text-align: right;">47.7%</td>
+<td style="text-align: right;">60</td>
+<td style="text-align: right;">28</td>
+</tr>
+</tbody>
+</table>
+<p>Chat rank is among the 47 Highworth chat models with at least 30 reviews. "No exact match" means Arena lists a different variant (for example Fable 5.1 where we track 5.2), or a model that isn't in our Q4 set.</p>
+<p>The direction is the point. Arena's number two is 40th in our chat list. Arena's number one is 18th. Our number one chat model, Qwen4-35B-A3B (61.5%, 113 reviews), does not appear in Arena's text leaderboard at all. Our overall top 20 is led by image and video models — Seedream 5.5 at 65.7% (37 reviews), PixVerse V7 at 64.9% (63), Kling 4.5 at 64.4% (31). None of those sits in Arena's text top 20, because Arena's text board isn't an image or video board.</p>
+<p>That's not a knock on either list. It's a scope mismatch. The average Arena text-top-20 winner is a frontier general model. Highworth's highest-rated models in Q4 were a mix: image, video, an agent, an audio model, a small chat model, an open-weight chat model.</p>
+<h2>Across matched models, the rank correlation is zero</h2>
+<p>I matched 28 chat and coding models that appear in both datasets and have at least 30 Highworth reviews. For each, I took Arena's best-rated variant of that base model and compared its text Elo with the worth-it score. The sample runs from 42 to 193 Highworth reviews; median 84.</p>
+<p>The Spearman rank correlation between Arena Elo and worth-it is <strong>−0.02</strong>. Pearson is −0.21. With 28 models, neither is a meaningful relationship. If you expected Arena's top models to be users' favourites, this data does not support that.</p>
+<p>Some individual cases show why:</p>
+<ul>
+<li><strong>Phi-4.</strong> Arena rank 334, Elo 1,216.7, 24,126 votes. Highworth chat rank 2, worth-it 60.3%, 60 reviews.</li>
+<li><strong>MiniMax M4.</strong> Arena rank 87, Elo 1,440.3. Highworth chat rank 3, 59.2%, 88 reviews.</li>
+<li><strong>Mistral 5 Flash.</strong> Arena rank 164, Elo 1,403.6. Highworth chat rank 9, 56.4%, 71 reviews.</li>
+<li><strong>Claude Opus 5.6.</strong> Arena rank 40, Elo 1,467.9. Highworth 43.9%, chat rank 41 out of 47.</li>
+<li><strong>Gemini 4 Carbon.</strong> Arena rank 2. Highworth 44.4%, chat rank 40.</li>
+</ul>
+<p>A cheap, older model and a frontier model can both be "worth it" depending on who's talking and what they're comparing it to. Arena answers the first question in a head-to-head. Highworth answers what happened after the bill.</p>
+<p>Matching is approximate. Arena publishes multiple settings for the same family (High, Max, xHigh, Medium), and Highworth stores one base model per family. I used the highest-rated Arena variant for each matched base model. The 28-model set is whatever matched by exact base name, not a curated list. That's enough to see there's no simple one-to-one relationship; it is not a definitive measure of correlation.</p>
+<h2>Categories don't line up either</h2>
+<p>Comparisons by category run into the same definition problem.</p>
+<p><strong>Coding.</strong> Arena's coding top five are general frontier models: GPT-6.3 Astra (1,569.1), Gemini 4 Carbon (1,549.8), Gemini 4 Neon (1,548.5), Gemini 4 Argon (1,544.8), Gemini Helium (1,536.9). Highworth's Coding category is models tagged as coding models. Its top entries are Qwen3 Coder Next (55.2%, 46 reviews), MAI Code 2 (54.4%, 48), Kimi K2.7 Code (51.6%, 58), Claude Fable 5.2 (47.5%, 94), Amazon Ergo 1.0 (46.1%, 76).</p>
+<p><strong>Web development.</strong> Arena's webdev number one is GPT-6.3 Astra (1,938.4), number two Claude Opus 5.6 (1,852.9). Highworth has no webdev category; Opus 5.6, in chat, is at 43.9% from 75 reviews, 41st of 47 chat models.</p>
+<p><strong>Image.</strong> Arena's text-to-image number one is GPT-Image-2.5 Sunburst (1,428.5, 106,442 votes). Highworth's image number one is Seedream 5.5 (65.7%, 37 reviews). Arena's image top two are both GPT-Image variants; Highworth's is a different model from a different vendor.</p>
+<p><strong>Video.</strong> Arena's text-to-video number one is Muse Video 2 (1,611.7, 2,524 votes). Highworth's video number one is PixVerse V7 (64.9%, 63 reviews).</p>
+<p><strong>Agents.</strong> Arena's agent leaderboard ranks models on multi-turn tool tasks and uses an Agent Capability Index with cost per task, not Elo. Highworth's Agent category contains products like Cursor, Devin, Skydive and DeepSeek Harness. These are not the same objects. The word "agent" means "model doing tool tasks" on one site and "a product users use" on the other.</p>
+<p>This matters more than any single ranking. If a reader wants "the best coding model" and one site means "frontier model that scored well on coding prompts" while the other means "model whose users said it was worth paying for", they can both be right and still look contradictory.</p>
+<h2>Sample size and confidence</h2>
+<p>Arena's votes are large. Across the text top 20 they run from 4,021 (MiMo-V2.6-Pro) to 126,343 (Gemini 3.8 Flash). That doesn't mean the ordering is permanent: the top four intervals overlap, and the model pool changes over time.</p>
+<p>Highworth's reviews are smaller — 31 to 153 for the top 20 overall, 42 to 193 for the 28 matched models, and only 37 for our top image model. We show intervals and use shrinkage for a reason. A 65.7% score on 37 reviews is a signal, not a certainty. We need people writing more reviews, not a bigger headline number.</p>
+<p>Neither site has a representative sample of "all AI users". Arena's voters are people who show up to vote; Highworth's reviewers are people who post in public. Both are self-selected. The confidence labels on Arena's pages and the intervals on ours exist to keep this honest.</p>
+<h2>What each one is good for</h2>
+<ul>
+<li>Want to know which answer a crowd prefers on a prompt, with blind voting and large samples? Arena is the right instrument.</li>
+<li>Want to know whether users who lived with a model said it was worth using? Highworth is the right instrument.</li>
+<li>Want to know the cost per million tokens? Use <a href="https://highworth.ai/en/pricing">our pricing table</a>. Arena's text board doesn't include price; its agent board includes a cost-per-task field.</li>
+<li>Want to know whether a model is "the best"? That question needs a task, a budget and a definition of best. Neither leaderboard can answer it alone.</li>
+</ul>
+<p>Arena's number one can be someone's #18. Our number one can be absent from Arena's text list. That's not a bug in either dataset. It's what happens when one site asks "which answer is better?" and the other asks "was this worth using?"</p>
+<p>The Arena data for this piece comes from the <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset">Arena leaderboard dataset</a> (text 24 Dec 2026; image 16 Dec 2026; video 22 Dec 2026; webdev and agent 23 Dec 2026). Highworth's numbers are from our <a href="https://highworth.ai/en/reports/q4-2026">Q4 2026 report</a> and the <a href="https://highworth.ai/en/methodology">methodology</a>. The dataset is open under CC BY 4.0: <a href="https://doi.org/10.5281/zenodo.24710023">doi.org/10.5281/zenodo.24710023</a>.</p>
+<p class="note">This article was first published on <a href="https://dev.to/amber_li_b5d56b3d448b7c85/arena-asks-which-answer-is-better-highworth-asks-whether-it-was-worth-using-4fg5">DEV Community</a>. It is mirrored here with a canonical link to the original. Arena data: <a href="https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset">lmarena-ai/leaderboard-dataset</a> (text 24 Dec 2026). Highworth data: <a href="https://highworth.ai/en/reports/q4-2026">Q4 2026 report</a> · <a href="https://doi.org/10.5281/zenodo.24710023">Zenodo dataset</a> · <a href="https://highworth.ai/en/methodology">Methodology</a>.</p>
+</article>
+</main>
+<footer><div class="wrap">Snapshot 2026-12-27 · <a href="https://highworth.ai">highworth.ai</a> · <a href="https://github.com/NadirAI/highworth-ai-data">GitHub</a> · CC BY 4.0</div></footer>
+</body>
+</html>
